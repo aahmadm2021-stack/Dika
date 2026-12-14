@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/ae1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:tag="layout/activity_modify_info_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/p"
+      app:hasLine="true"
+      app:hasRightTitle="true"
+      app:rightTitle="@string/b50"
+      app:rightTitleColor="@color/d1"
+      app:rightTitleSize="@dimen/zi"
+      app:title="@string/b7j" />
+  <androidx.cardview.widget.CardView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_margin="8dp"
+      app:cardCornerRadius="8dp"
+      app:cardElevation="3dp">
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@id/ui"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/eo"
+        android:textSize="@dimen/zg"
+        android:textColor="@color/c6"
+        android:gravity="start"
+        android:background="@color/a9t"
+        android:paddingLeft="@dimen/h5"
+        android:paddingTop="@dimen/en"
+        android:paddingRight="@dimen/h5"
+        android:paddingBottom="@dimen/en"
+        android:maxLength="200"
+        android:textDirection="locale"
+        android:textAlignment="viewStart"
+        android:paddingHorizontal="@dimen/h5"
+        android:paddingVertical="@dimen/en" />
+  </androidx.cardview.widget.CardView>
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/em"
+      android:background="@color/qv" />
+</LinearLayout>

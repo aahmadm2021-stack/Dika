@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:tag="layout/activity_message_setting_0"
+    android:background="@color/a9t">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/p"
+      app:hasRightTitle="true"
+      app:rightTitle="@string/b50"
+      app:rightTitleColor="@color/a4m"
+      app:rightTitleSize="@dimen/gm"
+      app:title="@string/bem" />
+  <TextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/fp"
+      android:textColor="@color/a8v"
+      android:background="@color/jm"
+      android:paddingLeft="@dimen/fy"
+      android:paddingTop="@dimen/en"
+      android:paddingRight="@dimen/fy"
+      android:paddingBottom="@dimen/en"
+      android:text="@string/abp"
+      android:paddingHorizontal="@dimen/fy"
+      android:paddingVertical="@dimen/en" />
+  <LinearLayout
+      android:id="@id/afe"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:gravity="center_vertical"
+      android:paddingLeft="@dimen/fy"
+      android:paddingTop="@dimen/ha"
+      android:paddingRight="@dimen/fy"
+      android:paddingBottom="@dimen/ha"
+      android:paddingHorizontal="@dimen/fy"
+      android:paddingVertical="@dimen/ha">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/fp"
+        android:textColor="@color/a8u"
+        android:text="@string/abm"
+        android:layout_weight="1" />
+    <ImageView
+        android:id="@id/a8f"
+        android:layout_width="@dimen/gm"
+        android:layout_height="@dimen/gm"
+        android:src="@drawable/ik" />
+  </LinearLayout>
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/em"
+      android:background="@color/mu"
+      android:layout_marginLeft="@dimen/fy"
+      android:layout_marginRight="@dimen/fy"
+      android:layout_marginHorizontal="@dimen/fy" />
+  <LinearLayout
+      android:id="@id/afk"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:gravity="center_vertical"
+      android:paddingLeft="@dimen/fy"
+      android:paddingTop="@dimen/ha"
+      android:paddingRight="@dimen/fy"
+      android:paddingBottom="@dimen/ha"
+      android:paddingHorizontal="@dimen/fy"
+      android:paddingVertical="@dimen/ha">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/fp"
+        android:textColor="@color/a8u"
+        android:text="@string/abo"
+        android:layout_weight="1" />
+    <ImageView
+        android:id="@id/a9w"
+        android:layout_width="@dimen/gm"
+        android:layout_height="@dimen/gm"
+        android:src="@drawable/ik" />
+  </LinearLayout>
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/em"
+      android:background="@color/mu"
+      android:layout_marginLeft="@dimen/fy"
+      android:layout_marginRight="@dimen/fy"
+      android:layout_marginHorizontal="@dimen/fy" />
+  <LinearLayout
+      android:id="@id/afj"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:gravity="center_vertical"
+      android:paddingLeft="@dimen/fy"
+      android:paddingTop="@dimen/ha"
+      android:paddingRight="@dimen/fy"
+      android:paddingBottom="@dimen/ha"
+      android:paddingHorizontal="@dimen/fy"
+      android:paddingVertical="@dimen/ha">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/fp"
+        android:textColor="@color/a8u"
+        android:text="@string/abn"
+        android:layout_weight="1" />
+    <ImageView
+        android:id="@id/iv_follow"
+        android:layout_width="@dimen/gm"
+        android:layout_height="@dimen/gm"
+        android:src="@drawable/ik" />
+  </LinearLayout>
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@color/og"
+      android:layout_weight="1" />
+</LinearLayout>

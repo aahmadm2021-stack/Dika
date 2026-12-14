@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:tag="layout/activity_give_goods_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/p"
+      app:title="@string/b60" />
+  <com.dika.mobile.ui.widget.magicindicator.MagicIndicator
+      android:id="@id/zy"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/kk" />
+  <com.dika.mobile.ui.widget.RtlViewPagerFixed
+      android:id="@id/bg1"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+</LinearLayout>

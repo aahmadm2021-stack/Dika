@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AppCompatTextView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textSize="@dimen/f5"
+    android:textColor="@color/a8v"
+    android:gravity="center_horizontal"
+    android:paddingLeft="@dimen/fy"
+    android:paddingTop="@dimen/g8"
+    android:paddingRight="@dimen/fy"
+    android:paddingBottom="@dimen/g8"
+    android:text="@string/akc"
+    android:textDirection="locale"
+    android:paddingHorizontal="@dimen/fy"
+    android:paddingVertical="@dimen/g8" />

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_login_main_0"
+    android:background="@color/a4m">
+  <com.opensource.svgaplayer.SVGAImageView
+      android:id="@id/axu"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:autoPlay="false"
+      app:clearsAfterStop="false"
+      app:fillMode="i"
+      app:layout_constraintDimensionRatio="1:1"
+      app:layout_constraintTop_toTopOf="ani"
+      app:loopCount="1" />
+  <TextView
+      android:id="@id/b4g"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/fp"
+      android:textColor="@color/a9t"
+      android:gravity="center"
+      android:paddingLeft="@dimen/en"
+      android:paddingTop="@dimen/lg"
+      android:paddingRight="@dimen/en"
+      android:paddingBottom="@dimen/lg"
+      android:layout_marginTop="@dimen/l2"
+      android:text="@string/bhh"
+      android:layout_marginEnd="@dimen/en"
+      android:paddingHorizontal="@dimen/en"
+      android:paddingVertical="@dimen/lg"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintTop_toTopOf="ani" />
+  <FrameLayout
+      android:id="@id/a_l"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/l2"
+      android:background="@drawable/d0"
+      android:layout_marginBottom="@dimen/io"
+      app:layout_constraintBottom_toTopOf="@id/a_m"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintWidth_max="@dimen/iw">
+    <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+        android:layout_width="@dimen/io"
+        android:layout_height="@dimen/io"
+        android:layout_gravity="start|center_vertical"
+        android:src="@mipmap/lm"
+        android:contentDescription="@null"
+        android:layout_marginStart="@dimen/iz"
+        app:layout_constraintBottom_toBottomOf="ani"
+        app:layout_constraintTop_toTopOf="ani" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/g8"
+        android:textStyle="bold"
+        android:textColor="@color/c6"
+        android:layout_gravity="center"
+        android:text="@string/a87"
+        android:layout_marginStart="@dimen/h5" />
+  </FrameLayout>
+  <FrameLayout
+      android:id="@id/a_m"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/l2"
+      android:background="@drawable/di"
+      android:visibility="visible"
+      android:layout_marginBottom="@dimen/ma"
+      app:layout_constraintBottom_toTopOf="@id/b3g"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintWidth_max="@dimen/iw">
+    <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+        android:layout_width="@dimen/io"
+        android:layout_height="@dimen/io"
+        android:layout_gravity="start|center_vertical"
+        android:src="@mipmap/ln"
+        android:contentDescription="@null"
+        android:layout_marginStart="@dimen/iz" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/g8"
+        android:textStyle="bold"
+        android:textColor="@color/a9t"
+        android:layout_gravity="center"
+        android:text="@string/a8f"
+        android:layout_marginStart="@dimen/h5" />
+  </FrameLayout>
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/b3g"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/en"
+      android:textColor="@color/i9"
+      android:gravity="center"
+      android:layout_marginLeft="@dimen/fy"
+      android:layout_marginRight="@dimen/fy"
+      android:layout_marginBottom="@dimen/k6"
+      android:text="@string/b5"
+      android:layout_marginHorizontal="@dimen/fy"
+      app:layout_constraintBottom_toBottomOf="ani"
+      app:layout_constraintHorizontal_chainStyle="ane" />
+</androidx.constraintlayout.widget.ConstraintLayout>

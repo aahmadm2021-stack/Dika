@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_find_activity_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/p"
+      app:hasLine="true"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintTop_toTopOf="ani"
+      app:title="@string/vh" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/hl"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/kh"
+      android:layout_marginLeft="@dimen/h5"
+      android:layout_marginTop="@dimen/ku"
+      android:layout_marginRight="@dimen/h5"
+      android:layout_marginHorizontal="@dimen/h5"
+      app:d_radius="@dimen/ha"
+      app:drawableType="avb"
+      app:layout_constraintTop_toBottomOf="@id/toolbar"
+      app:solidColor="@color/jm" />
+  <View
+      android:id="@id/hm"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/ju"
+      android:background="@drawable/e3"
+      android:visibility="invisible"
+      android:layout_marginLeft="@dimen/iy"
+      android:layout_marginRight="@dimen/iy"
+      android:layout_marginHorizontal="@dimen/iy"
+      app:layout_constraintBottom_toBottomOf="@id/hl"
+      app:layout_constraintEnd_toStartOf="@id/hn"
+      app:layout_constraintStart_toStartOf="@id/hl"
+      app:layout_constraintTop_toTopOf="@id/hl" />
+  <View
+      android:id="@id/hn"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/ju"
+      android:background="@drawable/e3"
+      android:visibility="invisible"
+      android:layout_marginLeft="@dimen/iy"
+      android:layout_marginRight="@dimen/iy"
+      android:layout_marginHorizontal="@dimen/iy"
+      app:layout_constraintBottom_toBottomOf="@id/hl"
+      app:layout_constraintEnd_toEndOf="@id/hl"
+      app:layout_constraintStart_toEndOf="@id/hm"
+      app:layout_constraintTop_toTopOf="@id/hl" />
+  <ImageView
+      android:id="@id/a48"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      android:layout_marginBottom="7dp"
+      android:src="@mipmap/a55"
+      app:layout_constraintBottom_toBottomOf="@id/baj"
+      app:layout_constraintEnd_toEndOf="@id/baj"
+      app:layout_constraintStart_toStartOf="@id/baj" />
+  <ImageView
+      android:id="@id/a49"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      android:layout_marginBottom="7dp"
+      android:src="@mipmap/a55"
+      app:layout_constraintBottom_toBottomOf="@id/bak"
+      app:layout_constraintEnd_toEndOf="@id/bak"
+      app:layout_constraintStart_toStartOf="@id/bak" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/baj"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/ju"
+      android:textSize="@dimen/gm"
+      android:textColor="@color/a8u"
+      android:gravity="center"
+      android:layout_marginLeft="@dimen/iy"
+      android:layout_marginRight="@dimen/iy"
+      android:text="@string/vq"
+      android:textAllCaps="false"
+      android:layout_marginHorizontal="@dimen/iy"
+      app:layout_constraintBottom_toBottomOf="@id/hl"
+      app:layout_constraintEnd_toStartOf="@id/hn"
+      app:layout_constraintStart_toStartOf="@id/hl"
+      app:layout_constraintTop_toTopOf="@id/hl" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/bak"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/ju"
+      android:textSize="@dimen/g8"
+      android:textColor="@color/a8v"
+      android:gravity="center"
+      android:layout_marginLeft="@dimen/iy"
+      android:layout_marginRight="@dimen/iy"
+      android:text="@string/vr"
+      android:textAllCaps="false"
+      android:layout_marginHorizontal="@dimen/iy"
+      app:layout_constraintBottom_toBottomOf="@id/hl"
+      app:layout_constraintEnd_toEndOf="@id/hl"
+      app:layout_constraintStart_toEndOf="@id/hm"
+      app:layout_constraintTop_toTopOf="@id/hl" />
+  <com.dika.mobile.ui.widget.RtlViewPagerFixed
+      android:id="@id/bfy"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/el"
+      android:layout_marginTop="@dimen/gg"
+      android:overScrollMode="never"
+      app:layout_constraintBottom_toBottomOf="ani"
+      app:layout_constraintTop_toBottomOf="@id/hl" />
+</androidx.constraintlayout.widget.ConstraintLayout>

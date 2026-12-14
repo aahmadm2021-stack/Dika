@@ -1,0 +1,6260 @@
+{
+  "packageName": "com.dika.mobile",
+  "switchDispatchers": [
+    {
+      "owner": "ङछॿश.shouldDumpInternalState",
+      "cases": [
+        -645125871,
+        100470631,
+        472614934,
+        1159329357,
+        1455016274
+      ],
+      "handlers": [],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ञड़ख़ॡ.onClick",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "handlers": [
+        "VisitorsListFragment.ऌफ़ओर",
+        "UserInfoMedalListFragment.ऌफ़ओर",
+        "रझॵऋ.onReloadData",
+        "UserInfoGiftListFragment.ऌफ़ओर",
+        "UserInfoDressUpListFragment.एवहक",
+        "षग़य़ख.getDialogManager",
+        "षग़य़ख.showDialogFragment",
+        "GiftWallStateEditActivity.ऐॡऋध"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ओथऱछ.onFail",
+      "cases": [
+        0,
+        1
+      ],
+      "handlers": [
+        "षग़य़ख.onSuccess",
+        "षग़य़ख.ओथऱछ"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ओथऱछ.onSuccess",
+      "cases": [
+        0,
+        1
+      ],
+      "handlers": [
+        "षग़य़ख.onSuccess",
+        "ञड़ख़ॡ.षग़य़ख",
+        "षग़य़ख.ओथऱछ"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "षग़य़ख.onReceive",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        -1886648615,
+        -54942926,
+        948344062,
+        1019184907
+      ],
+      "handlers": [
+        "CommonWebViewActivity.ऑओञऴ",
+        "ॺलऎऑ.इॡॵग"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "DressUpPresenter.getDressUpData",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "handlers": [
+        "DressUpPresenter.getDressUpModel"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "DressUpPresenter.giveGift",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "handlers": [
+        "DressUpPresenter.getDressUpModel"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ओथऱछ.invoke",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "handlers": [],
+      "jsonKeys": []
+    },
+    {
+      "owner": "षग़य़ख.onFinish",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "handlers": [
+        "ओथऱछ.dismiss",
+        "GiftPagerSelector.ढऒॶख़",
+        "GiftPagerSelector.ङछॿश",
+        "ळउॷठ.dismiss",
+        "AudioPkInvitedUserDialog.ॡरख़ण",
+        "SplashActivity.खतमज़",
+        "SplashActivity.ॽपझम",
+        "RoomGameFuncDialog.ओॠग़ऊ"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "षग़य़ख.onTick",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "handlers": [
+        "AudioPkInvitedUserDialog.ॡरख़ण",
+        "RoomLevelDialog.ॡरख़ण",
+        "VideoLiveTaskDialog.ॡरख़ण",
+        "SplashActivity.खतमज़",
+        "RoomGameFuncDialog.ओॠग़ऊ"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ईॽॺड.ञचसव",
+      "cases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "handlers": [
+        "IVideoCall.joinMatchPool"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ईॽॺड.फवॵअ",
+      "cases": [
+        1,
+        34,
+        41,
+        53,
+        68,
+        72,
+        96,
+        102,
+        120,
+        126,
+        130,
+        132,
+        137,
+        158,
+        9,
+        10,
+        11,
+        12,
+        100022,
+        100023,
+        100024,
+        100025,
+        100026,
+        100027
+      ],
+      "handlers": [
+        "RoomEvent.getEvent",
+        "RoomEvent.getAccount",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.isOwner",
+        "ईॽॺड.toast",
+        "AvRoomDataManager.isOnMic",
+        "AvRoomDataManager.getMicPosition",
+        "RoomEvent.getRoomInfo"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "AudioRoomDetailFragment.कछऔऎ",
+      "cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "handlers": [
+        "RoomFunctionBean.getFunctionType",
+        "IMNetEaseManager.get",
+        "IMNetEaseManager.exitRoom",
+        "ईॽॺड.finish",
+        "AudioRoomDetailFragment.ऌफ़ओर",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.getCurrentRoomInfo",
+        "RoomInfo.getRoomId"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "AudioRoomDetailFragment.फवॵअ",
+      "cases": [
+        9,
+        10,
+        11,
+        12,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "handlers": [
+        "RoomEvent.getEvent",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.getCurrentRoomMovieInfo",
+        "RoomMovieInfo.getId",
+        "RoomEvent.getMovieSeekProcess",
+        "RoomMovieInfo.getDuration",
+        "BaseRoomDetailPresenter.ऐसधर",
+        "RoomEvent.getMovieTotalProcess"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "इॡॵग.onClick",
+      "cases": [
+        0,
+        1
+      ],
+      "handlers": [
+        "BaseRoomDetailPresenter.ऊॽऄर"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ओथऱछ.run",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "handlers": [
+        "TestDomainActivity.ऐॡऋध",
+        "GiftTickLevelView.ऍरछय",
+        "GiftTickLevelView.ङछॿश",
+        "CommonWebViewActivity.कळढ़ध",
+        "ऍरछय.invoke",
+        "AudioMicroView.setRoomApplyUpMic"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ञड़ख़ॡ.onClick",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "handlers": [
+        "AudioRoomDetailFragment.ॸघऊभ",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.setMinimize",
+        "ईॽॺड.finish",
+        "AudioPkHelper.hasInitiatePk",
+        "ईॽॺड.toast",
+        "IMNetEaseManager.get",
+        "IMNetEaseManager.exitRoom"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "रझॵऋ.onClick",
+      "cases": [
+        0,
+        1,
+        2
+      ],
+      "handlers": [
+        "RoomMicInfo.isMicMute",
+        "BaseRoomDetailPresenter.णढ़ॾऒ"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ॺलऎऑ.onClick",
+      "cases": [
+        0,
+        1,
+        2
+      ],
+      "handlers": [
+        "IMChatRoomMember.getLongAccount"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ॺलऎऑ.फवॵअ",
+      "cases": [
+        64,
+        65,
+        66
+      ],
+      "handlers": [
+        "RoomEvent.getEvent",
+        "RoomEvent.getRenderBundle",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.getMicPosition",
+        "AvRoomDataManager.isOwner",
+        "AvRoomDataManager.isRoomOwner",
+        "AvRoomDataManager.isBiuniqueVideoRoom",
+        "CheckFaceAble.Companion.getInstance"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "RoomGameDetailFragment.धडणआ",
+      "cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "handlers": [
+        "ॺलऎऑ.धडणआ",
+        "ClearScreenPointView.अधबह",
+        "ईॽॺड.checkActivityValid",
+        "RoomInfo.getGameType",
+        "RoomInfo.getRoomId",
+        "LoadTransitionView.अधबह",
+        "RoomInfo.getGameRoomBgPics",
+        "GameRoomMicroView.setupGameRoomMicroView"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "VideoRoomMasterBiuniqueDetailFragment.कछऔऎ",
+      "cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "handlers": [
+        "RoomFunctionBean.getFunctionType",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.isRoomOwner",
+        "AvRoomDataManager.isRoomAdmin",
+        "AvRoomDataManager.getCurrentRoomInfo",
+        "RoomInfo.isClosedPublicChatSwitch",
+        "AvRoomDataManager.getBlockPublicChatInfo",
+        "MusicPlayerView.अधबह"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "VideoRoomMasterDetailFragment.कछऔऎ",
+      "cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "handlers": [
+        "RoomFunctionBean.getFunctionType",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.hasMemberInPk",
+        "ईॽॺड.getDialogManager",
+        "VideoMasterBottomView.घसथॼ",
+        "AvRoomDataManager.isRoomOwner",
+        "AvRoomDataManager.isRoomAdmin",
+        "रझॵऋ.ञड़ख़ॡ"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "VideoRoomMasterDetailFragment.फवॵअ",
+      "cases": [
+        54,
+        55,
+        56,
+        57,
+        104,
+        105,
+        106,
+        107
+      ],
+      "handlers": [
+        "RoomEvent.getEvent",
+        "VideoRoomMasterDetailFragment.ज़ऐघग",
+        "VideoRoomMasterDetailFragment.ईसऱढ",
+        "VideoRoomMasterDetailFragment.ऴड़ऋल",
+        "VideoWaterMarkView.भधगप",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.getDelayHandler",
+        "RoomEvent.getRoomMicroApplyInfo"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "VideoRoomMasterMultiDetailFragment.कछऔऎ",
+      "cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "handlers": [
+        "RoomFunctionBean.getFunctionType",
+        "VideoRoomMasterMultiDetailFragment.ऌफ़ओर",
+        "RoomFunctionBean.getImgRes",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.getCurrentRoomInfo",
+        "RoomInfo.isClosedPublicChatSwitch",
+        "AvRoomDataManager.getBlockPublicChatInfo",
+        "MusicPlayerView.अधबह"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "VideoRoomMasterMultiDetailFragment.फवॵअ",
+      "cases": [
+        55,
+        56,
+        57
+      ],
+      "handlers": [
+        "RoomEvent.getEvent",
+        "RoomEvent.getRoomMicroApplyInfo",
+        "VideoRoomMasterMultiDetailFragment.ॺटॸऎ",
+        "ॺलऎऑ.ॼढयड़",
+        "RoomEvent.getRoomId",
+        "RoomEvent.getClientType",
+        "रझॵऋ.ञड़ख़ॡ",
+        "RoomInfo.getRoomId"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "VideoRoomSlaveBiuniqueDetailFragment.कछऔऎ",
+      "cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "handlers": [
+        "RoomFunctionBean.getFunctionType",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.isRoomAdmin",
+        "AvRoomDataManager.getCurrentRoomInfo",
+        "RoomInfo.isClosedPublicChatSwitch",
+        "AvRoomDataManager.getBlockPublicChatInfo"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "VideoRoomSlaveDetailFragment.कछऔऎ",
+      "cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "handlers": [
+        "RoomFunctionBean.getFunctionType",
+        "VideoRoomSlaveDetailFragment.ऌफ़ओर",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.isRoomAdmin",
+        "रझॵऋ.ञड़ख़ॡ",
+        "AvRoomDataManager.isStaredPkState",
+        "ईॽॺड.toast",
+        "RoomInfo.isOpenFeeRoom"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "VideoRoomSlaveMultiDetailFragment.कछऔऎ",
+      "cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "handlers": [
+        "RoomFunctionBean.getFunctionType",
+        "VideoRoomSlaveMultiDetailFragment.ऌफ़ओर",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.isRoomAdmin",
+        "VideoRoomSlaveMultiDetailFragment.ज़ऐघग",
+        "RoomFunctionBean.getImgRes",
+        "AvRoomDataManager.getCurrentRoomInfo",
+        "RoomInfo.isClosedPublicChatSwitch"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "VideoRoomSlaveMultiDetailFragment.फवॵअ",
+      "cases": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "handlers": [
+        "RoomEvent.getEvent",
+        "RoomEvent.getRoomMicroApplyInfo",
+        "VideoRoomSlaveMultiDetailFragment.ॺटॸऎ",
+        "RoomEvent.isLianMicroAgree",
+        "RoomEvent.getReason_msg",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.setApplyMicroInMultiVideoRoom",
+        "VideoRoomSlaveMultiDetailFragment.ईसऱढ"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ओठउख.onClick",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "handlers": [
+        "BaseRoomDetailPresenter.क़ॾऌॡ",
+        "रझॵऋ.ञड़ख़ॡ",
+        "ईॽॺड.getDialogManager",
+        "IMNetEaseManager.get",
+        "IMNetEaseManager.exitRoom",
+        "ईॽॺड.finish",
+        "VideoRoomSlaveMultiDetailFragment.ऴड़ऋल"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ओथऱछ.singleClick",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "handlers": [
+        "ओथऱछ.dismiss",
+        "ळउॷठ.dismiss",
+        "ईॽॺड.getDialogManager"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "घसथॼ.ञड़ख़ॡ",
+      "cases": [
+        0,
+        1
+      ],
+      "handlers": [
+        "ईॽॺड.getDialogManager",
+        "RoomInfo.getRoomId",
+        "VideoRoomDetailPresenter.ऒनखई",
+        "VideoRoomDetailPresenter.ॡफय़अ",
+        "RoomInfo.getEnterRoomGift",
+        "GiftInfo.getGiftId",
+        "VideoRoomDetailPresenter.शञयढ"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ङछॿश.onClick",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "handlers": [
+        "IVideoCall.callDetailSubmit",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.getRoomInfo",
+        "RoomInfo.getRoomId",
+        "IVideoCall.cancelCall",
+        "VideoRoomSlaveBiuniqueDetailFragment.ईसऱढ",
+        "रझॵऋ.ञड़ख़ॡ",
+        "ईॽॺड.getDialogManager"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ढऒॶख़.onClick",
+      "cases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "handlers": [
+        "VideoRoomSlaveDetailFragment.ईसऱढ",
+        "BaseRoomDetailPresenter.ञठऐॻ",
+        "BaseRoomDetailPresenter.क़ॾऌॡ",
+        "रझॵऋ.ञड़ख़ॡ",
+        "ईॽॺड.getDialogManager"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "थछबॼ.onClick",
+      "cases": [
+        0,
+        1
+      ],
+      "handlers": [
+        "RoomMicInfo.isMicLock",
+        "BaseRoomDetailPresenter.उऌमड़",
+        "RoomInfo.getRoomType",
+        "RoomInfo.getRoomId",
+        "BaseRoomDetailPresenter.ऊॽऄर"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "षग़य़ख.onClick",
+      "cases": [
+        0,
+        1,
+        2
+      ],
+      "handlers": [
+        "ईॽॺड.showDialogFragment",
+        "AvRoomDataManager.get",
+        "AvRoomDataManager.isMultiVideoRoom"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ॺटॸऎ.apply",
+      "cases": [
+        7,
+        8
+      ],
+      "handlers": [],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ॺटॸऎ.then",
+      "cases": [
+        3,
+        4,
+        5
+      ],
+      "handlers": [
+        "AtomicBoolean.getAndSet"
+      ],
+      "jsonKeys": []
+    },
+    {
+      "owner": "ॿऋओह.onClick",
+      "cases": [
+        0,
+        1
+      ],
+      "handlers": [
+        "ईॽॺड.showDialogFragment",
+        "BaseRoomDetailPresenter.ऊॽऄर"
+      ],
+      "jsonKeys": []
+    }
+  ],
+  "endpoints": [
+    {
+      "method": "WS",
+      "path": "/",
+      "raw": "wss://im.dikalive.com/",
+      "domain": "Real-Time Socket / IM",
+      "source": "C٠٧٥٨"
+    },
+    {
+      "method": "WS",
+      "path": "/",
+      "raw": "wss://dika.im.wooyavip.com/",
+      "domain": "Real-Time Socket / IM",
+      "source": "UriProvider"
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/build/index.html#/rankRewardNew",
+      "raw": "https://res.dikalive.com/build/index.html#/rankRewardNew",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "BaseUrl.getRankListRuleUrl()",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/front/AnchorAuthentication/gonghui.html",
+      "raw": "https://res.dikalive.com/front/AnchorAuthentication/gonghui.html",
+      "domain": "1) Auth, Account & Security",
+      "source": "BaseUrl.getAnchorAuthenticationJoinAgencyUrl()",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/front/AnchorAuthentication/gonghuiSecondary.html",
+      "raw": "https://res.dikalive.com/front/AnchorAuthentication/gonghuiSecondary.html?secondary=true",
+      "domain": "1) Auth, Account & Security",
+      "source": "BaseUrl.getJoinAgencyUrl()",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/front/AnchorAuthentication/index.html",
+      "raw": "https://res.dikalive.com/front/AnchorAuthentication/index.html",
+      "domain": "1) Auth, Account & Security",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/front/anchor_record/index.html",
+      "raw": "https://res.dikalive.com/front/anchor_record/index.html",
+      "domain": "3) Live Rooms & Moderation",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "blockId": 1,
+        "date": 1,
+        "details": "details",
+        "endDate": 1,
+        "errmsg": "errmsg",
+        "reason": "reason",
+        "reasonCode": 1,
+        "type": "type"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/front/medalRule/index.html",
+      "raw": "https://res.dikalive.com/front/medalRule/index.html",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "POST/HTTP",
+      "path": "/front/agreement/policy.html",
+      "raw": "https://res.dikalive.com/front/agreement/policy.html",
+      "domain": "General / Other",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/front/slyder/index.html",
+      "raw": "https://res.dikalive.com/front/slyder/index.html",
+      "domain": "General / Other",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/front/luckFruit/index.html",
+      "raw": "https://res.dikalive.com/front/luckFruit/index.html",
+      "domain": "General / Other",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/front/luckWheel/index.html",
+      "raw": "https://res.dikalive.com/front/luckWheel/index.html",
+      "domain": "General / Other",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/front/roulette/index.html",
+      "raw": "https://res.dikalive.com/front/roulette/index.html",
+      "domain": "General / Other",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/front/luckChair/index.html",
+      "raw": "https://res.dikalive.com/front/luckChair/index.html",
+      "domain": "General / Other",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/front/luckdrawRank/index.html",
+      "raw": "https://res.dikalive.com/front/luckdrawRank/index.html",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/front/luckdrawRank/ruleIndex.html",
+      "raw": "https://res.dikalive.com/front/luckdrawRank/ruleIndex.html",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/front/invite/index.html",
+      "raw": "https://res.dikalive.com/front/invite/index.html",
+      "domain": "General / Other",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/front/invite/rule.html",
+      "raw": "https://res.dikalive.com/front/invite/rule.html?lang=",
+      "domain": "General / Other",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/front/taskCenter/index.html",
+      "raw": "https://res.dikalive.com/front/taskCenter/index.html",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/front/real_name/index.html",
+      "raw": "https://res.dikalive.com/front/real_name/index.html",
+      "domain": "General / Other",
+      "source": "BaseUrl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/path/web",
+      "raw": "path/web",
+      "domain": "General / Other",
+      "source": "BaseApplication",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getMissionCenterUrl()",
+      "raw": "BaseUrl.getMissionCenterUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "ViewOnClickListenerC١٤٤٨",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getInvitationContentUrl()",
+      "raw": "BaseUrl.getInvitationContentUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "ViewOnClickListenerC١٤٤٨",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getRelationshipRuleUrl()",
+      "raw": "BaseUrl.getRelationshipRuleUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "ViewOnClickListenerC١٤٤٨",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getLotteryActivityPage()",
+      "raw": "UriProvider.getLotteryActivityPage()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "MsgViewHolderLottery",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getNewUserWelfare()",
+      "raw": "UriProvider.getNewUserWelfare()",
+      "domain": "General / Other",
+      "source": "MsgViewHolderNewUserWelfare -> MsgViewHolderNewUserWelfare",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getInit()",
+      "raw": "UriProvider.getInit()",
+      "domain": "General / Other",
+      "source": "C١٤٦١",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/UriProvider.getConfigUrl()",
+      "raw": "UriProvider.getConfigUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "C١٤٦١",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getCountryList()",
+      "raw": "UriProvider.getCountryList()",
+      "domain": "General / Other",
+      "source": "C١٤٦١",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getHomeRoomTagList()",
+      "raw": "UriProvider.getHomeRoomTagList()",
+      "domain": "General / Other",
+      "source": "C١٤٦١",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getPoundCfg()",
+      "raw": "UriProvider.getPoundCfg()",
+      "domain": "General / Other",
+      "source": "PlantBeanPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getPoundEggFreeTimes()",
+      "raw": "UriProvider.getPoundEggFreeTimes()",
+      "domain": "5) Bombs, LuckyBoxes & Games",
+      "source": "PlantBeanPresenter",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "comboId": 1,
+        "gear": 1,
+        "giftAnim": "giftAnim",
+        "giftName": "giftName",
+        "giftPicUrl": "/assets/images/sample.png",
+        "headwearCustomize": [],
+        "headwearUrl": "/assets/images/sample.png",
+        "headwearVggUrl": "/assets/images/sample.png",
+        "nick": "nick",
+        "outputGold": 1,
+        "playSoundEffect": false
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getPlantBeanRuleList()",
+      "raw": "UriProvider.getPlantBeanRuleList()",
+      "domain": "General / Other",
+      "source": "PlantBeanRuleListPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getPoundEggRank()",
+      "raw": "UriProvider.getPoundEggRank()",
+      "domain": "5) Bombs, LuckyBoxes & Games",
+      "source": "PlantRankListPresenter",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "comboId": 1,
+        "gear": 1,
+        "giftAnim": "giftAnim",
+        "giftName": "giftName",
+        "giftPicUrl": "/assets/images/sample.png",
+        "headwearCustomize": [],
+        "headwearUrl": "/assets/images/sample.png",
+        "headwearVggUrl": "/assets/images/sample.png",
+        "nick": "nick",
+        "outputGold": 1,
+        "playSoundEffect": false
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getPoundEggRewords()",
+      "raw": "UriProvider.getPoundEggRewords()",
+      "domain": "5) Bombs, LuckyBoxes & Games",
+      "source": "PlantRewardListPresenter",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "comboId": 1,
+        "gear": 1,
+        "giftAnim": "giftAnim",
+        "giftName": "giftName",
+        "giftPicUrl": "/assets/images/sample.png",
+        "headwearCustomize": [],
+        "headwearUrl": "/assets/images/sample.png",
+        "headwearVggUrl": "/assets/images/sample.png",
+        "nick": "nick",
+        "outputGold": 1,
+        "playSoundEffect": false
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getPoundEggRewordRecord()",
+      "raw": "UriProvider.getPoundEggRewordRecord()",
+      "domain": "5) Bombs, LuckyBoxes & Games",
+      "source": "PlantRewardListPresenter",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "comboId": 1,
+        "gear": 1,
+        "giftAnim": "giftAnim",
+        "giftName": "giftName",
+        "giftPicUrl": "/assets/images/sample.png",
+        "headwearCustomize": [],
+        "headwearUrl": "/assets/images/sample.png",
+        "headwearVggUrl": "/assets/images/sample.png",
+        "nick": "nick",
+        "outputGold": 1,
+        "playSoundEffect": false
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getLuckyDrawBroadcast()",
+      "raw": "UriProvider.getLuckyDrawBroadcast()",
+      "domain": "5) Bombs, LuckyBoxes & Games",
+      "source": "LuckyDrawPresenter",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "comboId": 1,
+        "gear": 1,
+        "giftAnim": "giftAnim",
+        "giftName": "giftName",
+        "giftPicUrl": "/assets/images/sample.png",
+        "headwearCustomize": [],
+        "headwearUrl": "/assets/images/sample.png",
+        "headwearVggUrl": "/assets/images/sample.png",
+        "nick": "nick",
+        "outputGold": 1,
+        "playSoundEffect": false
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getLuckyDrawInfo()",
+      "raw": "UriProvider.getLuckyDrawInfo()",
+      "domain": "5) Bombs, LuckyBoxes & Games",
+      "source": "LuckyDrawPresenter",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "comboId": 1,
+        "gear": 1,
+        "giftAnim": "giftAnim",
+        "giftName": "giftName",
+        "giftPicUrl": "/assets/images/sample.png",
+        "headwearCustomize": [],
+        "headwearUrl": "/assets/images/sample.png",
+        "headwearVggUrl": "/assets/images/sample.png",
+        "nick": "nick",
+        "outputGold": 1,
+        "playSoundEffect": false
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getLuckyDrawRecord()",
+      "raw": "UriProvider.getLuckyDrawRecord()",
+      "domain": "5) Bombs, LuckyBoxes & Games",
+      "source": "LuckyDrawPresenter",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "comboId": 1,
+        "gear": 1,
+        "giftAnim": "giftAnim",
+        "giftName": "giftName",
+        "giftPicUrl": "/assets/images/sample.png",
+        "headwearCustomize": [],
+        "headwearUrl": "/assets/images/sample.png",
+        "headwearVggUrl": "/assets/images/sample.png",
+        "nick": "nick",
+        "outputGold": 1,
+        "playSoundEffect": false
+      }
+    },
+    {
+      "method": "POST/HTTP",
+      "path": "/UriProvider.sendGiftV3()",
+      "raw": "UriProvider.sendGiftV3()",
+      "domain": "6) Gifts, Backpack & SVGA",
+      "source": "SendGiftPresenter",
+      "dtoSample": {
+        "gameId": 1,
+        "gear": 1,
+        "giftId": 1,
+        "giftName": [],
+        "giftNum": 1,
+        "goldNum": 1,
+        "id": 1,
+        "original": 1,
+        "outputGold": 1,
+        "picUrl": "/assets/images/sample.png",
+        "proportion": 1,
+        "receiveCountry": "receiveCountry"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getCountryVideoRoom()",
+      "raw": "UriProvider.getCountryVideoRoom()",
+      "domain": "10) Family, Club & Moments (Dynamic)",
+      "source": "HomePresenter",
+      "dtoSample": {
+        "anchorMsg": "anchorMsg",
+        "anchorUid": 1,
+        "avatar": "/assets/images/sample.png",
+        "callId": 1,
+        "callPrice": 1,
+        "closeType": 1,
+        "gender": 1,
+        "goldRecordType": 1,
+        "id": 1,
+        "matchUid": 1,
+        "msg": "msg",
+        "nick": "nick"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getHomeTopInfo()",
+      "raw": "UriProvider.getHomeTopInfo()",
+      "domain": "General / Other",
+      "source": "HomePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getHomeVideoRoom()",
+      "raw": "UriProvider.getHomeVideoRoom()",
+      "domain": "10) Family, Club & Moments (Dynamic)",
+      "source": "HomePresenter",
+      "dtoSample": {
+        "anchorMsg": "anchorMsg",
+        "anchorUid": 1,
+        "avatar": "/assets/images/sample.png",
+        "callId": 1,
+        "callPrice": 1,
+        "closeType": 1,
+        "gender": 1,
+        "goldRecordType": 1,
+        "id": 1,
+        "matchUid": 1,
+        "msg": "msg",
+        "nick": "nick"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomAttentionById()",
+      "raw": "UriProvider.getRoomAttentionById()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "HomePresenter",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getTagVideoRoom()",
+      "raw": "UriProvider.getTagVideoRoom()",
+      "domain": "10) Family, Club & Moments (Dynamic)",
+      "source": "HomePresenter",
+      "dtoSample": {
+        "anchorMsg": "anchorMsg",
+        "anchorUid": 1,
+        "avatar": "/assets/images/sample.png",
+        "callId": 1,
+        "callPrice": 1,
+        "closeType": 1,
+        "gender": 1,
+        "goldRecordType": 1,
+        "id": 1,
+        "matchUid": 1,
+        "msg": "msg",
+        "nick": "nick"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getVideoRoomContinents()",
+      "raw": "UriProvider.getVideoRoomContinents()",
+      "domain": "10) Family, Club & Moments (Dynamic)",
+      "source": "HomePresenter",
+      "dtoSample": {
+        "anchorMsg": "anchorMsg",
+        "anchorUid": 1,
+        "avatar": "/assets/images/sample.png",
+        "callId": 1,
+        "callPrice": 1,
+        "closeType": 1,
+        "gender": 1,
+        "goldRecordType": 1,
+        "id": 1,
+        "matchUid": 1,
+        "msg": "msg",
+        "nick": "nick"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getNewUserRewards()",
+      "raw": "UriProvider.getNewUserRewards()",
+      "domain": "General / Other",
+      "source": "MainPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getPopUpBanner()",
+      "raw": "UriProvider.getPopUpBanner()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "MainPresenter",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getResourceAll()",
+      "raw": "UriProvider.getResourceAll()",
+      "domain": "General / Other",
+      "source": "MainPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getSignInMissions()",
+      "raw": "UriProvider.getSignInMissions()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "MainPresenter",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getSvipUpgradePopup()",
+      "raw": "UriProvider.getSvipUpgradePopup()",
+      "domain": "4) VIP & Noble System",
+      "source": "MainPresenter",
+      "dtoSample": {
+        "hasAntiKick": false,
+        "hasAntiMute": false,
+        "hasEntranceEffect": false,
+        "hasVipGift": false,
+        "hasVipSeat": false,
+        "vggUrl": "/assets/images/sample.png",
+        "vipGrade": 1,
+        "vipName": "vipName",
+        "vipPic": "vipPic"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/UriProvider.postSignInMission()",
+      "raw": "UriProvider.postSignInMission()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "MainPresenter",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "POST/HTTP",
+      "path": "/UriProvider.modifyPwdByFirebaseAuth()",
+      "raw": "UriProvider.modifyPwdByFirebaseAuth()",
+      "domain": "1) Auth, Account & Security",
+      "source": "LoginPresenter",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "POST/HTTP",
+      "path": "/UriProvider.modifyPwdByNetEaseAuth()",
+      "raw": "UriProvider.modifyPwdByNetEaseAuth()",
+      "domain": "1) Auth, Account & Security",
+      "source": "LoginPresenter",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "POST/HTTP",
+      "path": "/UriProvider.deleteVisitedRecord()",
+      "raw": "UriProvider.deleteVisitedRecord()",
+      "domain": "General / Other",
+      "source": "MainMessagePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getFollowListWithVip()",
+      "raw": "UriProvider.getFollowListWithVip()",
+      "domain": "4) VIP & Noble System",
+      "source": "MainMessagePresenter",
+      "dtoSample": {
+        "hasAntiKick": false,
+        "hasAntiMute": false,
+        "hasEntranceEffect": false,
+        "hasVipGift": false,
+        "hasVipSeat": false,
+        "vggUrl": "/assets/images/sample.png",
+        "vipGrade": 1,
+        "vipName": "vipName",
+        "vipPic": "vipPic"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getUserBlacklist()",
+      "raw": "UriProvider.getUserBlacklist()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "MainMessagePresenter",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getFansListWithVip()",
+      "raw": "UriProvider.getFansListWithVip()",
+      "domain": "4) VIP & Noble System",
+      "source": "MainMessagePresenter",
+      "dtoSample": {
+        "hasAntiKick": false,
+        "hasAntiMute": false,
+        "hasEntranceEffect": false,
+        "hasVipGift": false,
+        "hasVipSeat": false,
+        "vggUrl": "/assets/images/sample.png",
+        "vipGrade": 1,
+        "vipName": "vipName",
+        "vipPic": "vipPic"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getFriendListWithVip()",
+      "raw": "UriProvider.getFriendListWithVip()",
+      "domain": "4) VIP & Noble System",
+      "source": "MainMessagePresenter",
+      "dtoSample": {
+        "hasAntiKick": false,
+        "hasAntiMute": false,
+        "hasEntranceEffect": false,
+        "hasVipGift": false,
+        "hasVipSeat": false,
+        "vggUrl": "/assets/images/sample.png",
+        "vipGrade": 1,
+        "vipName": "vipName",
+        "vipPic": "vipPic"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getMyVisitorList()",
+      "raw": "UriProvider.getMyVisitorList()",
+      "domain": "General / Other",
+      "source": "MainMessagePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getVisitedList()",
+      "raw": "UriProvider.getVisitedList()",
+      "domain": "General / Other",
+      "source": "MainMessagePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.removeUserBlacklist()",
+      "raw": "UriProvider.removeUserBlacklist()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "MainMessagePresenter",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getCheckBlacklist()",
+      "raw": "UriProvider.getCheckBlacklist()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "PrivateChatListPresenter",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRankList()",
+      "raw": "UriProvider.getRankList()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "RankListPresenter",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRankAreaList()",
+      "raw": "UriProvider.getRankAreaList()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "RankListPresenter",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getAudioRoomContributeList()",
+      "raw": "UriProvider.getAudioRoomContributeList()",
+      "domain": "2) Voice/Audio Room, Mic & PK",
+      "source": "RankingListPresenter",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "giftUrl": "/assets/images/sample.png",
+        "goldReward": 1,
+        "guildGroup": "guildGroup",
+        "guildId": 1,
+        "guildName": "guildName",
+        "guildUrl": "/assets/images/sample.png",
+        "initiatorUid": 1,
+        "integral": 1,
+        "joinCount": 1,
+        "nick": "nick",
+        "rank": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRankingList()",
+      "raw": "UriProvider.getRankingList()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "RankingListPresenter",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomLuckyDetailList()",
+      "raw": "UriProvider.getRoomLuckyDetailList()",
+      "domain": "5) Bombs, LuckyBoxes & Games",
+      "source": "RedPackagePresenter",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "comboId": 1,
+        "gear": 1,
+        "giftAnim": "giftAnim",
+        "giftName": "giftName",
+        "giftPicUrl": "/assets/images/sample.png",
+        "headwearCustomize": [],
+        "headwearUrl": "/assets/images/sample.png",
+        "headwearVggUrl": "/assets/images/sample.png",
+        "nick": "nick",
+        "outputGold": 1,
+        "playSoundEffect": false
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getAllFans()",
+      "raw": "UriProvider.getAllFans()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "DressUpPresenter",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getCustomInfo()",
+      "raw": "UriProvider.getCustomInfo()",
+      "domain": "General / Other",
+      "source": "CustomRoomBackgroundActivity",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getClosedInfo()",
+      "raw": "UriProvider.getClosedInfo()",
+      "domain": "General / Other",
+      "source": "RoomFinishedActivity",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getLiveRoomFinish()",
+      "raw": "UriProvider.getLiveRoomFinish()",
+      "domain": "General / Other",
+      "source": "VideoRoomMasterFinishedActivity",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.queryBlockedLive()",
+      "raw": "UriProvider.queryBlockedLive()",
+      "domain": "General / Other",
+      "source": "VideoRoomMasterFinishedActivity",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getVideoWaterMarkIconUrl()",
+      "raw": "BaseUrl.getVideoWaterMarkIconUrl()",
+      "domain": "10) Family, Club & Moments (Dynamic)",
+      "source": "VideoWaterMarkTxtBgAdapter",
+      "dtoSample": {
+        "anchorMsg": "anchorMsg",
+        "anchorUid": 1,
+        "avatar": "/assets/images/sample.png",
+        "callId": 1,
+        "callPrice": 1,
+        "closeType": 1,
+        "gender": 1,
+        "goldRecordType": 1,
+        "id": 1,
+        "matchUid": 1,
+        "msg": "msg",
+        "nick": "nick"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getGameSeasonUrl()",
+      "raw": "BaseUrl.getGameSeasonUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "C١٤٦٥",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomModeCpInfo()",
+      "raw": "UriProvider.getRoomModeCpInfo()",
+      "domain": "General / Other",
+      "source": "AudioRoomDetailFragment",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getPairingTime()",
+      "raw": "UriProvider.getPairingTime()",
+      "domain": "General / Other",
+      "source": "AudioRoomDetailFragment",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getAudioPkRuleUrl()",
+      "raw": "BaseUrl.getAudioPkRuleUrl()",
+      "domain": "2) Voice/Audio Room, Mic & PK",
+      "source": "AudioRoomDetailFragment",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "giftUrl": "/assets/images/sample.png",
+        "goldReward": 1,
+        "guildGroup": "guildGroup",
+        "guildId": 1,
+        "guildName": "guildName",
+        "guildUrl": "/assets/images/sample.png",
+        "initiatorUid": 1,
+        "integral": 1,
+        "joinCount": 1,
+        "nick": "nick",
+        "rank": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getAnchorAuthenticationUrl()",
+      "raw": "BaseUrl.getAnchorAuthenticationUrl()",
+      "domain": "1) Auth, Account & Security",
+      "source": "LivePreviewFragment",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getUserAgreementUrl()",
+      "raw": "BaseUrl.getUserAgreementUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "LivePreviewFragment",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getAnchorStarTaskUrl()",
+      "raw": "BaseUrl.getAnchorStarTaskUrl()",
+      "domain": "3) Live Rooms & Moderation",
+      "source": "AbstractC١٥٠٤",
+      "dtoSample": {
+        "blockId": 1,
+        "date": 1,
+        "details": "details",
+        "endDate": 1,
+        "errmsg": "errmsg",
+        "reason": "reason",
+        "reasonCode": 1,
+        "type": "type"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getRoomHourlyRankRuleUrl()",
+      "raw": "BaseUrl.getRoomHourlyRankRuleUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "C١٤٨٨",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getGameLuckFruitUrl()",
+      "raw": "BaseUrl.getGameLuckFruitUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "RoomGameDetailFragment",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getGameSeatUrl()",
+      "raw": "BaseUrl.getGameSeatUrl()",
+      "domain": "2) Voice/Audio Room, Mic & PK",
+      "source": "RoomGameDetailFragment",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "giftUrl": "/assets/images/sample.png",
+        "goldReward": 1,
+        "guildGroup": "guildGroup",
+        "guildId": 1,
+        "guildName": "guildName",
+        "guildUrl": "/assets/images/sample.png",
+        "initiatorUid": 1,
+        "integral": 1,
+        "joinCount": 1,
+        "nick": "nick",
+        "rank": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getLuckyPoundHalfRuleUrl()",
+      "raw": "BaseUrl.getLuckyPoundHalfRuleUrl()",
+      "domain": "5) Bombs, LuckyBoxes & Games",
+      "source": "LuckyPoundView",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "comboId": 1,
+        "gear": 1,
+        "giftAnim": "giftAnim",
+        "giftName": "giftName",
+        "giftPicUrl": "/assets/images/sample.png",
+        "headwearCustomize": [],
+        "headwearUrl": "/assets/images/sample.png",
+        "headwearVggUrl": "/assets/images/sample.png",
+        "nick": "nick",
+        "outputGold": 1,
+        "playSoundEffect": false
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getFreeBarrages()",
+      "raw": "UriProvider.getFreeBarrages()",
+      "domain": "General / Other",
+      "source": "InputMsgView",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getSearchList()",
+      "raw": "UriProvider.getSearchList()",
+      "domain": "General / Other",
+      "source": "C١٥٧٩",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getDikaStarTaskUrl()",
+      "raw": "BaseUrl.getDikaStarTaskUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "StarTaskFloatView",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getVideoWaterMarkBgUrl()",
+      "raw": "BaseUrl.getVideoWaterMarkBgUrl()",
+      "domain": "10) Family, Club & Moments (Dynamic)",
+      "source": "VideoWaterMarkView",
+      "dtoSample": {
+        "anchorMsg": "anchorMsg",
+        "anchorUid": 1,
+        "avatar": "/assets/images/sample.png",
+        "callId": 1,
+        "callPrice": 1,
+        "closeType": 1,
+        "gender": 1,
+        "goldRecordType": 1,
+        "id": 1,
+        "matchUid": 1,
+        "msg": "msg",
+        "nick": "nick"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getGuildRankUrl()",
+      "raw": "BaseUrl.getGuildRankUrl()",
+      "domain": "10) Family, Club & Moments (Dynamic)",
+      "source": "C١٦٠١",
+      "dtoSample": {
+        "anchorMsg": "anchorMsg",
+        "anchorUid": 1,
+        "avatar": "/assets/images/sample.png",
+        "callId": 1,
+        "callPrice": 1,
+        "closeType": 1,
+        "gender": 1,
+        "goldRecordType": 1,
+        "id": 1,
+        "matchUid": 1,
+        "msg": "msg",
+        "nick": "nick"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getVipPrivilegeUrl()",
+      "raw": "BaseUrl.getVipPrivilegeUrl()",
+      "domain": "4) VIP & Noble System",
+      "source": "VideoRoomOnlineDialog",
+      "dtoSample": {
+        "hasAntiKick": false,
+        "hasAntiMute": false,
+        "hasEntranceEffect": false,
+        "hasVipGift": false,
+        "hasVipSeat": false,
+        "vggUrl": "/assets/images/sample.png",
+        "vipGrade": 1,
+        "vipName": "vipName",
+        "vipPic": "vipPic"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getAudioPKHomeData()",
+      "raw": "UriProvider.getAudioPKHomeData()",
+      "domain": "2) Voice/Audio Room, Mic & PK",
+      "source": "AudioPkCreatePkDialogFragment",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "giftUrl": "/assets/images/sample.png",
+        "goldReward": 1,
+        "guildGroup": "guildGroup",
+        "guildId": 1,
+        "guildName": "guildName",
+        "guildUrl": "/assets/images/sample.png",
+        "initiatorUid": 1,
+        "integral": 1,
+        "joinCount": 1,
+        "nick": "nick",
+        "rank": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getAudioPKRankData()",
+      "raw": "UriProvider.getAudioPKRankData()",
+      "domain": "2) Voice/Audio Room, Mic & PK",
+      "source": "AudioPkRankDialog",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "giftUrl": "/assets/images/sample.png",
+        "goldReward": 1,
+        "guildGroup": "guildGroup",
+        "guildId": 1,
+        "guildName": "guildName",
+        "guildUrl": "/assets/images/sample.png",
+        "initiatorUid": 1,
+        "integral": 1,
+        "joinCount": 1,
+        "nick": "nick",
+        "rank": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getGameTurntableRuleUrl()",
+      "raw": "BaseUrl.getGameTurntableRuleUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "TurntableCreateDialog",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getGameTurntableRankUrl()",
+      "raw": "BaseUrl.getGameTurntableRankUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "TurntableCreateDialog",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getLuckyGiftReturnGold()",
+      "raw": "UriProvider.getLuckyGiftReturnGold()",
+      "domain": "5) Bombs, LuckyBoxes & Games",
+      "source": "GiftPagerSelector -> GiftPagerSelector (DTO: Double)",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "comboId": 1,
+        "gear": 1,
+        "giftAnim": "giftAnim",
+        "giftName": "giftName",
+        "giftPicUrl": "/assets/images/sample.png",
+        "headwearCustomize": [],
+        "headwearUrl": "/assets/images/sample.png",
+        "headwearVggUrl": "/assets/images/sample.png",
+        "nick": "nick",
+        "outputGold": 1,
+        "playSoundEffect": false
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getUserExperInfo()",
+      "raw": "UriProvider.getUserExperInfo()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "GiftPagerSelector -> GiftPagerSelector (DTO: UserExperInfo)",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getGiftInHallOfFame()",
+      "raw": "UriProvider.getGiftInHallOfFame()",
+      "domain": "6) Gifts, Backpack & SVGA",
+      "source": "GiftPagerSelector -> GiftPagerSelector (DTO: InHallOfFameInfo)",
+      "dtoSample": {
+        "gameId": 1,
+        "gear": 1,
+        "giftId": 1,
+        "giftName": [],
+        "giftNum": 1,
+        "goldNum": 1,
+        "id": 1,
+        "original": 1,
+        "outputGold": 1,
+        "picUrl": "/assets/images/sample.png",
+        "proportion": 1,
+        "receiveCountry": "receiveCountry"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getBirthdayUnlockGift()",
+      "raw": "UriProvider.getBirthdayUnlockGift()",
+      "domain": "6) Gifts, Backpack & SVGA",
+      "source": "GiftPagerSelector -> GiftPagerSelector (DTO: RoomModelBirthdayGiftLockInfo)",
+      "dtoSample": {
+        "gameId": 1,
+        "gear": 1,
+        "giftId": 1,
+        "giftName": [],
+        "giftNum": 1,
+        "goldNum": 1,
+        "id": 1,
+        "original": 1,
+        "outputGold": 1,
+        "picUrl": "/assets/images/sample.png",
+        "proportion": 1,
+        "receiveCountry": "receiveCountry"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getUserUpgradeRewardUrl()",
+      "raw": "BaseUrl.getUserUpgradeRewardUrl()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "GiftPagerSelector",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getMyLevelUrl()",
+      "raw": "BaseUrl.getMyLevelUrl()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "GiftPagerSelector",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getFirstChargeUrl()",
+      "raw": "BaseUrl.getFirstChargeUrl()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "GiftPagerSelector",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getMultiConnectMicroApplyList()",
+      "raw": "UriProvider.getMultiConnectMicroApplyList()",
+      "domain": "2) Voice/Audio Room, Mic & PK",
+      "source": "C١٦٢٧",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "giftUrl": "/assets/images/sample.png",
+        "goldReward": 1,
+        "guildGroup": "guildGroup",
+        "guildId": 1,
+        "guildName": "guildName",
+        "guildUrl": "/assets/images/sample.png",
+        "initiatorUid": 1,
+        "integral": 1,
+        "joinCount": 1,
+        "nick": "nick",
+        "rank": 1
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/UriProvider.postHangOutConnectMic()",
+      "raw": "UriProvider.postHangOutConnectMic()",
+      "domain": "2) Voice/Audio Room, Mic & PK",
+      "source": "C١٦٢٧",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "giftUrl": "/assets/images/sample.png",
+        "goldReward": 1,
+        "guildGroup": "guildGroup",
+        "guildId": 1,
+        "guildName": "guildName",
+        "guildUrl": "/assets/images/sample.png",
+        "initiatorUid": 1,
+        "integral": 1,
+        "joinCount": 1,
+        "nick": "nick",
+        "rank": 1
+      }
+    },
+    {
+      "method": "POST/HTTP",
+      "path": "/UriProvider.sendWholeGiftV4()",
+      "raw": "UriProvider.sendWholeGiftV4()",
+      "domain": "6) Gifts, Backpack & SVGA",
+      "source": "C١٦٢٧",
+      "dtoSample": {
+        "gameId": 1,
+        "gear": 1,
+        "giftId": 1,
+        "giftName": [],
+        "giftNum": 1,
+        "goldNum": 1,
+        "id": 1,
+        "original": 1,
+        "outputGold": 1,
+        "picUrl": "/assets/images/sample.png",
+        "proportion": 1,
+        "receiveCountry": "receiveCountry"
+      }
+    },
+    {
+      "method": "POST/HTTP",
+      "path": "/UriProvider.sendGiftV4()",
+      "raw": "UriProvider.sendGiftV4()",
+      "domain": "6) Gifts, Backpack & SVGA",
+      "source": "C١٦٢٧",
+      "dtoSample": {
+        "gameId": 1,
+        "gear": 1,
+        "giftId": 1,
+        "giftName": [],
+        "giftNum": 1,
+        "goldNum": 1,
+        "id": 1,
+        "original": 1,
+        "outputGold": 1,
+        "picUrl": "/assets/images/sample.png",
+        "proportion": 1,
+        "receiveCountry": "receiveCountry"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getEnterRoomFailReport()",
+      "raw": "UriProvider.getEnterRoomFailReport()",
+      "domain": "General / Other",
+      "source": "C١٦٢٧",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getMicApplyList()",
+      "raw": "UriProvider.getMicApplyList()",
+      "domain": "2) Voice/Audio Room, Mic & PK",
+      "source": "C١٦٢٧",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "giftUrl": "/assets/images/sample.png",
+        "goldReward": 1,
+        "guildGroup": "guildGroup",
+        "guildId": 1,
+        "guildName": "guildName",
+        "guildUrl": "/assets/images/sample.png",
+        "initiatorUid": 1,
+        "integral": 1,
+        "joinCount": 1,
+        "nick": "nick",
+        "rank": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomMovieList()",
+      "raw": "UriProvider.getRoomMovieList()",
+      "domain": "General / Other",
+      "source": "C١٦٢٩",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getBirthdayProgress()",
+      "raw": "UriProvider.getBirthdayProgress()",
+      "domain": "General / Other",
+      "source": "AudioRoomDetailPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomBackList()",
+      "raw": "UriProvider.getRoomBackList()",
+      "domain": "General / Other",
+      "source": "CustomRoomBackgroundPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getAudioPkFriendsList()",
+      "raw": "UriProvider.getAudioPkFriendsList()",
+      "domain": "2) Voice/Audio Room, Mic & PK",
+      "source": "AudioPkPresenter",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "giftUrl": "/assets/images/sample.png",
+        "goldReward": 1,
+        "guildGroup": "guildGroup",
+        "guildId": 1,
+        "guildName": "guildName",
+        "guildUrl": "/assets/images/sample.png",
+        "initiatorUid": 1,
+        "integral": 1,
+        "joinCount": 1,
+        "nick": "nick",
+        "rank": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomMoviePlayerInfo()",
+      "raw": "UriProvider.getRoomMoviePlayerInfo()",
+      "domain": "General / Other",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getVideoLiveMissionRule()",
+      "raw": "UriProvider.getVideoLiveMissionRule()",
+      "domain": "10) Family, Club & Moments (Dynamic)",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "anchorMsg": "anchorMsg",
+        "anchorUid": 1,
+        "avatar": "/assets/images/sample.png",
+        "callId": 1,
+        "callPrice": 1,
+        "closeType": 1,
+        "gender": 1,
+        "goldRecordType": 1,
+        "id": 1,
+        "matchUid": 1,
+        "msg": "msg",
+        "nick": "nick"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getlockMicroPhone()",
+      "raw": "UriProvider.getlockMicroPhone()",
+      "domain": "1) Auth, Account & Security",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getGoogleTranslate()",
+      "raw": "UriProvider.getGoogleTranslate()",
+      "domain": "General / Other",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST/HTTP",
+      "path": "/UriProvider.createRoomLuckyBag()",
+      "raw": "UriProvider.createRoomLuckyBag()",
+      "domain": "5) Bombs, LuckyBoxes & Games",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "comboId": 1,
+        "gear": 1,
+        "giftAnim": "giftAnim",
+        "giftName": "giftName",
+        "giftPicUrl": "/assets/images/sample.png",
+        "headwearCustomize": [],
+        "headwearUrl": "/assets/images/sample.png",
+        "headwearVggUrl": "/assets/images/sample.png",
+        "nick": "nick",
+        "outputGold": 1,
+        "playSoundEffect": false
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomLevelContributionRank()",
+      "raw": "UriProvider.getRoomLevelContributionRank()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getBaishunGameCode()",
+      "raw": "UriProvider.getBaishunGameCode()",
+      "domain": "General / Other",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getVideoLiveMissionTask()",
+      "raw": "UriProvider.getVideoLiveMissionTask()",
+      "domain": "10) Family, Club & Moments (Dynamic)",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "anchorMsg": "anchorMsg",
+        "anchorUid": 1,
+        "avatar": "/assets/images/sample.png",
+        "callId": 1,
+        "callPrice": 1,
+        "closeType": 1,
+        "gender": 1,
+        "goldRecordType": 1,
+        "id": 1,
+        "matchUid": 1,
+        "msg": "msg",
+        "nick": "nick"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomMissionReward()",
+      "raw": "UriProvider.getRoomMissionReward()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomMissionRank()",
+      "raw": "UriProvider.getRoomMissionRank()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomMission()",
+      "raw": "UriProvider.getRoomMission()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomIllegal()",
+      "raw": "UriProvider.getRoomIllegal()",
+      "domain": "General / Other",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getUserRoomRole()",
+      "raw": "UriProvider.getUserRoomRole()",
+      "domain": "General / Other",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomLevelRewardRecord()",
+      "raw": "UriProvider.getRoomLevelRewardRecord()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRedBagDialogType()",
+      "raw": "UriProvider.getRedBagDialogType()",
+      "domain": "6) Gifts, Backpack & SVGA",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "gameId": 1,
+        "gear": 1,
+        "giftId": 1,
+        "giftName": [],
+        "giftNum": 1,
+        "goldNum": 1,
+        "id": 1,
+        "original": 1,
+        "outputGold": 1,
+        "picUrl": "/assets/images/sample.png",
+        "proportion": 1,
+        "receiveCountry": "receiveCountry"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomLevelInfo()",
+      "raw": "UriProvider.getRoomLevelInfo()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getVideoLiveMissionReward()",
+      "raw": "UriProvider.getVideoLiveMissionReward()",
+      "domain": "10) Family, Club & Moments (Dynamic)",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "anchorMsg": "anchorMsg",
+        "anchorUid": 1,
+        "avatar": "/assets/images/sample.png",
+        "callId": 1,
+        "callPrice": 1,
+        "closeType": 1,
+        "gender": 1,
+        "goldRecordType": 1,
+        "id": 1,
+        "matchUid": 1,
+        "msg": "msg",
+        "nick": "nick"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomLevelTaskList()",
+      "raw": "UriProvider.getRoomLevelTaskList()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomLevelGoldRewardInfo()",
+      "raw": "UriProvider.getRoomLevelGoldRewardInfo()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.checkImages()",
+      "raw": "UriProvider.checkImages()",
+      "domain": "General / Other",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getBarrageSend()",
+      "raw": "UriProvider.getBarrageSend()",
+      "domain": "General / Other",
+      "source": "BaseRoomDetailPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.biuniqueMatch()",
+      "raw": "UriProvider.biuniqueMatch()",
+      "domain": "General / Other",
+      "source": "C١٦٣٩ -> C١٦٣٩",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.biuniqueRoomCallDetailSubmit()",
+      "raw": "UriProvider.biuniqueRoomCallDetailSubmit()",
+      "domain": "General / Other",
+      "source": "VideoCallImpl -> VideoCallImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.biuniqueRoomCallEnd()",
+      "raw": "UriProvider.biuniqueRoomCallEnd()",
+      "domain": "General / Other",
+      "source": "VideoCallImpl -> VideoCallImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.biuniqueRoomCallStart()",
+      "raw": "UriProvider.biuniqueRoomCallStart()",
+      "domain": "General / Other",
+      "source": "VideoCallImpl -> VideoCallImpl (DTO: CallStartInfo)",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.biuniqueRoomUserVideoCallPrice()",
+      "raw": "UriProvider.biuniqueRoomUserVideoCallPrice()",
+      "domain": "10) Family, Club & Moments (Dynamic)",
+      "source": "VideoCallImpl -> VideoCallImpl (DTO: CallPriceInfo)",
+      "dtoSample": {
+        "anchorMsg": "anchorMsg",
+        "anchorUid": 1,
+        "avatar": "/assets/images/sample.png",
+        "callId": 1,
+        "callPrice": 1,
+        "closeType": 1,
+        "gender": 1,
+        "goldRecordType": 1,
+        "id": 1,
+        "matchUid": 1,
+        "msg": "msg",
+        "nick": "nick"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.biuniqueCancelMatch()",
+      "raw": "UriProvider.biuniqueCancelMatch()",
+      "domain": "General / Other",
+      "source": "VideoCallImpl -> VideoCallImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.biuniqueRoomRefuseCall()",
+      "raw": "UriProvider.biuniqueRoomRefuseCall()",
+      "domain": "General / Other",
+      "source": "VideoCallImpl -> VideoCallImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.callMatchRecommend()",
+      "raw": "UriProvider.callMatchRecommend()",
+      "domain": "General / Other",
+      "source": "VideoCallImpl -> VideoCallImpl (DTO: CallMatchRecommendInfo)",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.biuniqueRoomCallAccept()",
+      "raw": "UriProvider.biuniqueRoomCallAccept()",
+      "domain": "General / Other",
+      "source": "VideoCallImpl -> VideoCallImpl (DTO: CallMatchInfo)",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.biuniqueMatchPoolDetail()",
+      "raw": "UriProvider.biuniqueMatchPoolDetail()",
+      "domain": "General / Other",
+      "source": "VideoCallImpl -> VideoCallImpl (DTO: CallMatchPoolDetailInfo)",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.biuniqueRoomNotifyInCall()",
+      "raw": "UriProvider.biuniqueRoomNotifyInCall()",
+      "domain": "General / Other",
+      "source": "VideoCallImpl -> VideoCallImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.biuniqueRoomCallSuccess()",
+      "raw": "UriProvider.biuniqueRoomCallSuccess()",
+      "domain": "General / Other",
+      "source": "VideoCallImpl -> VideoCallImpl (DTO: CallMatchInfo)",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getGameSeasonInfo()",
+      "raw": "UriProvider.getGameSeasonInfo()",
+      "domain": "General / Other",
+      "source": "GamePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getPkRecommendList()",
+      "raw": "UriProvider.getPkRecommendList()",
+      "domain": "General / Other",
+      "source": "PkViewPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getInviteFollowList()",
+      "raw": "UriProvider.getInviteFollowList()",
+      "domain": "General / Other",
+      "source": "PkViewPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getInviteAgencyList()",
+      "raw": "UriProvider.getInviteAgencyList()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "PkViewPresenter",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getLianMicroStatus()",
+      "raw": "UriProvider.getLianMicroStatus()",
+      "domain": "2) Voice/Audio Room, Mic & PK",
+      "source": "VideoRoomDetailPresenter",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "giftUrl": "/assets/images/sample.png",
+        "goldReward": 1,
+        "guildGroup": "guildGroup",
+        "guildId": 1,
+        "guildName": "guildName",
+        "guildUrl": "/assets/images/sample.png",
+        "initiatorUid": 1,
+        "integral": 1,
+        "joinCount": 1,
+        "nick": "nick",
+        "rank": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.updateRoomInfo()",
+      "raw": "UriProvider.updateRoomInfo()",
+      "domain": "General / Other",
+      "source": "VideoRoomDetailPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomModelInfo()",
+      "raw": "UriProvider.getRoomModelInfo()",
+      "domain": "General / Other",
+      "source": "VideoRoomDetailPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRoomMarkConfig()",
+      "raw": "UriProvider.getRoomMarkConfig()",
+      "domain": "General / Other",
+      "source": "VideoRoomDetailPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getVideoChannel()",
+      "raw": "UriProvider.getVideoChannel()",
+      "domain": "10) Family, Club & Moments (Dynamic)",
+      "source": "VideoRoomDetailPresenter",
+      "dtoSample": {
+        "anchorMsg": "anchorMsg",
+        "anchorUid": 1,
+        "avatar": "/assets/images/sample.png",
+        "callId": 1,
+        "callPrice": 1,
+        "closeType": 1,
+        "gender": 1,
+        "goldRecordType": 1,
+        "id": 1,
+        "matchUid": 1,
+        "msg": "msg",
+        "nick": "nick"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getBillRecordMenu()",
+      "raw": "UriProvider.getBillRecordMenu()",
+      "domain": "General / Other",
+      "source": "BillsActivity",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getMedalList()",
+      "raw": "UriProvider.getMedalList()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "C١٦٥١",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getBonusLists()",
+      "raw": "UriProvider.getBonusLists()",
+      "domain": "General / Other",
+      "source": "InvitationPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getInvitationLists()",
+      "raw": "UriProvider.getInvitationLists()",
+      "domain": "General / Other",
+      "source": "InvitationPresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST/HTTP",
+      "path": "/UriProvider.binderPhoneByFirebaseAuth()",
+      "raw": "UriProvider.binderPhoneByFirebaseAuth()",
+      "domain": "1) Auth, Account & Security",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.checkPwdV2()",
+      "raw": "UriProvider.checkPwdV2()",
+      "domain": "1) Auth, Account & Security",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRankingXCList()",
+      "raw": "UriProvider.getRankingXCList()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/UriProvider.userSetPwdByNetEaseAuth()",
+      "raw": "UriProvider.userSetPwdByNetEaseAuth()",
+      "domain": "1) Auth, Account & Security",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getSupporterList()",
+      "raw": "UriProvider.getSupporterList()",
+      "domain": "General / Other",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getWalletInfos()",
+      "raw": "UriProvider.getWalletInfos()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.checkUserInRoom()",
+      "raw": "UriProvider.checkUserInRoom()",
+      "domain": "General / Other",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getShowRelationshipUser()",
+      "raw": "UriProvider.getShowRelationshipUser()",
+      "domain": "General / Other",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getHaveMedalList()",
+      "raw": "UriProvider.getHaveMedalList()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "POST/HTTP",
+      "path": "/UriProvider.binderPhoneByNetEaseAuth()",
+      "raw": "UriProvider.binderPhoneByNetEaseAuth()",
+      "domain": "1) Auth, Account & Security",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getLaborCenterInfo()",
+      "raw": "UriProvider.getLaborCenterInfo()",
+      "domain": "General / Other",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getHeadwearListAll()",
+      "raw": "UriProvider.getHeadwearListAll()",
+      "domain": "7) Store (Frames, Entrances & Themes)",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "allowPurse": false,
+        "backgroundPicUrl": "/assets/images/sample.png",
+        "bubbleId": 1,
+        "bubbleName": "bubbleName",
+        "carCustomize": [],
+        "carId": 1,
+        "carName": "carName",
+        "color": "color",
+        "createTime": 1,
+        "daysRemaining": "daysRemaining",
+        "effectiveTime": "effectiveTime",
+        "entryEffectId": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getGiftCarListAll()",
+      "raw": "UriProvider.getGiftCarListAll()",
+      "domain": "6) Gifts, Backpack & SVGA",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "gameId": 1,
+        "gear": 1,
+        "giftId": 1,
+        "giftName": [],
+        "giftNum": 1,
+        "goldNum": 1,
+        "id": 1,
+        "original": 1,
+        "outputGold": 1,
+        "picUrl": "/assets/images/sample.png",
+        "proportion": 1,
+        "receiveCountry": "receiveCountry"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRelationShipList()",
+      "raw": "UriProvider.getRelationShipList()",
+      "domain": "General / Other",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getPointsInfo()",
+      "raw": "UriProvider.getPointsInfo()",
+      "domain": "General / Other",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getLaborCenterAnchorInfo()",
+      "raw": "UriProvider.getLaborCenterAnchorInfo()",
+      "domain": "3) Live Rooms & Moderation",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "blockId": 1,
+        "date": 1,
+        "details": "details",
+        "endDate": 1,
+        "errmsg": "errmsg",
+        "reason": "reason",
+        "reasonCode": 1,
+        "type": "type"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getFocusMsgSwitch()",
+      "raw": "UriProvider.getFocusMsgSwitch()",
+      "domain": "1) Auth, Account & Security",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getLaborUnionCount()",
+      "raw": "UriProvider.getLaborUnionCount()",
+      "domain": "General / Other",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/UriProvider.postGiftWallHide()",
+      "raw": "UriProvider.postGiftWallHide()",
+      "domain": "6) Gifts, Backpack & SVGA",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "gameId": 1,
+        "gear": 1,
+        "giftId": 1,
+        "giftName": [],
+        "giftNum": 1,
+        "goldNum": 1,
+        "id": 1,
+        "original": 1,
+        "outputGold": 1,
+        "picUrl": "/assets/images/sample.png",
+        "proportion": 1,
+        "receiveCountry": "receiveCountry"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getMedalDetail()",
+      "raw": "UriProvider.getMedalDetail()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.checkPwd()",
+      "raw": "UriProvider.checkPwd()",
+      "domain": "1) Auth, Account & Security",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getWearMedals()",
+      "raw": "UriProvider.getWearMedals()",
+      "domain": "7) Store (Frames, Entrances & Themes)",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "allowPurse": false,
+        "backgroundPicUrl": "/assets/images/sample.png",
+        "bubbleId": 1,
+        "bubbleName": "bubbleName",
+        "carCustomize": [],
+        "carId": 1,
+        "carName": "carName",
+        "color": "color",
+        "createTime": 1,
+        "daysRemaining": "daysRemaining",
+        "effectiveTime": "effectiveTime",
+        "entryEffectId": 1
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/UriProvider.userSetPwdByFirebaseAuth()",
+      "raw": "UriProvider.userSetPwdByFirebaseAuth()",
+      "domain": "1) Auth, Account & Security",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getWatchHistoryList()",
+      "raw": "UriProvider.getWatchHistoryList()",
+      "domain": "General / Other",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getHonorHaveTop3()",
+      "raw": "UriProvider.getHonorHaveTop3()",
+      "domain": "General / Other",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getHonorHaveList()",
+      "raw": "UriProvider.getHonorHaveList()",
+      "domain": "General / Other",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST/HTTP",
+      "path": "/UriProvider.updateCurrentLanguage()",
+      "raw": "UriProvider.updateCurrentLanguage()",
+      "domain": "General / Other",
+      "source": "MinePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getRechargeShareInfo()",
+      "raw": "UriProvider.getRechargeShareInfo()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "UserInvitationActivity",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.checkOrderV5()",
+      "raw": "UriProvider.checkOrderV5()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "AbstractC١٦٩٨",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.checkOrder()",
+      "raw": "UriProvider.checkOrder()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "AbstractC١٦٩٨",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getPointsCenterUrl()",
+      "raw": "BaseUrl.getPointsCenterUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "MineFragment",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getSVipPrivilegeUrl()",
+      "raw": "BaseUrl.getSVipPrivilegeUrl()",
+      "domain": "4) VIP & Noble System",
+      "source": "MineFragment",
+      "dtoSample": {
+        "hasAntiKick": false,
+        "hasAntiMute": false,
+        "hasEntranceEffect": false,
+        "hasVipGift": false,
+        "hasVipSeat": false,
+        "vggUrl": "/assets/images/sample.png",
+        "vipGrade": 1,
+        "vipName": "vipName",
+        "vipPic": "vipPic"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getAnchorRecordUrl()",
+      "raw": "BaseUrl.getAnchorRecordUrl()",
+      "domain": "3) Live Rooms & Moderation",
+      "source": "MineFragment",
+      "dtoSample": {
+        "blockId": 1,
+        "date": 1,
+        "details": "details",
+        "endDate": 1,
+        "errmsg": "errmsg",
+        "reason": "reason",
+        "reasonCode": 1,
+        "type": "type"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getAgentWalletUrl()",
+      "raw": "BaseUrl.getAgentWalletUrl()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "MineFragment",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getWithdrawalOrderUrl()",
+      "raw": "BaseUrl.getWithdrawalOrderUrl()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "MineFragment",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getAgentRechargeUrl()",
+      "raw": "BaseUrl.getAgentRechargeUrl()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "MineFragment",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getSuperSystemUrl()",
+      "raw": "BaseUrl.getSuperSystemUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "MineFragment",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getAgencyCenterUrl()",
+      "raw": "BaseUrl.getAgencyCenterUrl()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "MineFragment",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getAgencyListUrl()",
+      "raw": "BaseUrl.getAgencyListUrl()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "MineFragment",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.checkWeeklyChargePop()",
+      "raw": "UriProvider.checkWeeklyChargePop()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "ChargePresenter",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getBillsRecords()",
+      "raw": "UriProvider.getBillsRecords()",
+      "domain": "General / Other",
+      "source": "ChargePresenter",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getChargeList()",
+      "raw": "UriProvider.getChargeList()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "ChargePresenter",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getChargeBanner()",
+      "raw": "UriProvider.getChargeBanner()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "ChargePresenter",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/UriProvider.userMsgRestrict()",
+      "raw": "UriProvider.userMsgRestrict()",
+      "domain": "General / Other",
+      "source": "MessageSettingActivity",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.getAccLogoutUrl()",
+      "raw": "UriProvider.getAccLogoutUrl()",
+      "domain": "1) Auth, Account & Security",
+      "source": "AuthCoreImpl -> AuthCoreImpl",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getConfigureAfterLoginUrl()",
+      "raw": "UriProvider.getConfigureAfterLoginUrl()",
+      "domain": "1) Auth, Account & Security",
+      "source": "AuthCoreImpl -> AuthCoreImpl (DTO: UserClientConfigure)",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.getLoginResourceUrl()",
+      "raw": "UriProvider.getLoginResourceUrl()",
+      "domain": "1) Auth, Account & Security",
+      "source": "AuthCoreImpl -> AuthCoreImpl",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.getAccPhoneLoginByFirebaseAuth()",
+      "raw": "UriProvider.getAccPhoneLoginByFirebaseAuth()",
+      "domain": "1) Auth, Account & Security",
+      "source": "AuthCoreImpl -> AuthCoreImpl",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.getAccPhoneLoginByDebugTestAuth()",
+      "raw": "UriProvider.getAccPhoneLoginByDebugTestAuth()",
+      "domain": "1) Auth, Account & Security",
+      "source": "AuthCoreImpl -> AuthCoreImpl",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.getAccPhoneLoginUrl()",
+      "raw": "UriProvider.getAccPhoneLoginUrl()",
+      "domain": "1) Auth, Account & Security",
+      "source": "AuthCoreImpl -> AuthCoreImpl",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getAuthTicket()",
+      "raw": "UriProvider.getAuthTicket()",
+      "domain": "1) Auth, Account & Security",
+      "source": "AuthCoreImpl -> AuthCoreImpl",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.thirdLogin()",
+      "raw": "UriProvider.thirdLogin()",
+      "domain": "1) Auth, Account & Security",
+      "source": "AuthCoreImpl -> AuthCoreImpl",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.userRoomOut()",
+      "raw": "UriProvider.userRoomOut()",
+      "domain": "General / Other",
+      "source": "AuthCoreImpl -> AuthCoreImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getPackageGiftList()",
+      "raw": "UriProvider.getPackageGiftList()",
+      "domain": "6) Gifts, Backpack & SVGA",
+      "source": "GiftCoreImpl -> GiftCoreImpl",
+      "dtoSample": {
+        "gameId": 1,
+        "gear": 1,
+        "giftId": 1,
+        "giftName": [],
+        "giftNum": 1,
+        "goldNum": 1,
+        "id": 1,
+        "original": 1,
+        "outputGold": 1,
+        "picUrl": "/assets/images/sample.png",
+        "proportion": 1,
+        "receiveCountry": "receiveCountry"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getGiftList()",
+      "raw": "UriProvider.getGiftList()",
+      "domain": "6) Gifts, Backpack & SVGA",
+      "source": "GiftCoreImpl",
+      "dtoSample": {
+        "gameId": 1,
+        "gear": 1,
+        "giftId": 1,
+        "giftName": [],
+        "giftNum": 1,
+        "goldNum": 1,
+        "id": 1,
+        "original": 1,
+        "outputGold": 1,
+        "picUrl": "/assets/images/sample.png",
+        "proportion": 1,
+        "receiveCountry": "receiveCountry"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.updateStickerTime()",
+      "raw": "UriProvider.updateStickerTime()",
+      "domain": "General / Other",
+      "source": "FaceBeautySource -> FaceBeautySource",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getQiNiuRequestToken()",
+      "raw": "UriProvider.getQiNiuRequestToken()",
+      "domain": "1) Auth, Account & Security",
+      "source": "FileStorageCoreImpl -> FileStorageCoreImpl (DTO: String)",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getActivityBanner()",
+      "raw": "UriProvider.getActivityBanner()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "FindInfomationModel",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getActivityBannerMerge()",
+      "raw": "UriProvider.getActivityBannerMerge()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "FindInfomationModel",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getGiftBroadCastList()",
+      "raw": "UriProvider.getGiftBroadCastList()",
+      "domain": "6) Gifts, Backpack & SVGA",
+      "source": "FindInfomationModel",
+      "dtoSample": {
+        "gameId": 1,
+        "gear": 1,
+        "giftId": 1,
+        "giftName": [],
+        "giftNum": 1,
+        "goldNum": 1,
+        "id": 1,
+        "original": 1,
+        "outputGold": 1,
+        "picUrl": "/assets/images/sample.png",
+        "proportion": 1,
+        "receiveCountry": "receiveCountry"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getGiftBroadCastPersonalRecord()",
+      "raw": "UriProvider.getGiftBroadCastPersonalRecord()",
+      "domain": "6) Gifts, Backpack & SVGA",
+      "source": "FindInfomationModel",
+      "dtoSample": {
+        "gameId": 1,
+        "gear": 1,
+        "giftId": 1,
+        "giftName": [],
+        "giftNum": 1,
+        "goldNum": 1,
+        "id": 1,
+        "original": 1,
+        "outputGold": 1,
+        "picUrl": "/assets/images/sample.png",
+        "proportion": 1,
+        "receiveCountry": "receiveCountry"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getRoomBeautyFilterRes()",
+      "raw": "UriProvider.getRoomBeautyFilterRes()",
+      "domain": "General / Other",
+      "source": "FilterManager -> FilterManager (DTO: FilterResListInfo)",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getModularizationGameConfig()",
+      "raw": "UriProvider.getModularizationGameConfig()",
+      "domain": "General / Other",
+      "source": "GameManager -> GameManager (DTO: GameCocosConfigInfo)",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getHallFameUrl()",
+      "raw": "BaseUrl.getHallFameUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "C٠٧٦٧",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getRoomModeMusicList()",
+      "raw": "UriProvider.getRoomModeMusicList()",
+      "domain": "General / Other",
+      "source": "MusicFileManager -> MusicFileManager (DTO: List<RoomModeMusicBean>)",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.javaExitRoom()",
+      "raw": "UriProvider.javaExitRoom()",
+      "domain": "General / Other",
+      "source": "IMNetEaseManager -> IMNetEaseManager",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.addRoomBlackList()",
+      "raw": "UriProvider.addRoomBlackList()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "IMNetEaseManager -> IMNetEaseManager",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.addUserBlackList()",
+      "raw": "UriProvider.addUserBlackList()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "IMNetEaseManager -> IMNetEaseManager",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.fetchChatRoomMuteList()",
+      "raw": "UriProvider.fetchChatRoomMuteList()",
+      "domain": "General / Other",
+      "source": "IMNetEaseManager -> IMNetEaseManager",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.kickMember()",
+      "raw": "UriProvider.kickMember()",
+      "domain": "General / Other",
+      "source": "IMNetEaseManager -> IMNetEaseManager",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.markChatRoomMute()",
+      "raw": "UriProvider.markChatRoomMute()",
+      "domain": "General / Other",
+      "source": "IMNetEaseManager -> IMNetEaseManager",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.markChatRoomManager()",
+      "raw": "UriProvider.markChatRoomManager()",
+      "domain": "General / Other",
+      "source": "IMNetEaseManager -> IMNetEaseManager",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.setRoomModePlayMusic()",
+      "raw": "UriProvider.setRoomModePlayMusic()",
+      "domain": "General / Other",
+      "source": "IMNetEaseManager -> IMNetEaseManager",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.roomAgoraToken()",
+      "raw": "UriProvider.roomAgoraToken()",
+      "domain": "1) Auth, Account & Security",
+      "source": "AgoraRtcEngine -> AgoraRtcEngine",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getRoomBeautyStickerRes()",
+      "raw": "UriProvider.getRoomBeautyStickerRes()",
+      "domain": "General / Other",
+      "source": "StickerFileManager -> StickerFileManager (DTO: StickerResListInfo)",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getFirstChargeInfo()",
+      "raw": "UriProvider.getFirstChargeInfo()",
+      "domain": "9) Wallet, Recharge & Agency",
+      "source": "PayCoreImpl -> PayCoreImpl (DTO: FirstChargeActiveInfo)",
+      "dtoSample": {
+        "channel": 1,
+        "chargeProdId": 1,
+        "giftGoldNum": 1,
+        "isSelected": false,
+        "money": 1,
+        "prodDesc": "prodDesc",
+        "prodName": "prodName",
+        "prodNameNew": "prodNameNew",
+        "specialDesc": "specialDesc"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.praise()",
+      "raw": "UriProvider.praise()",
+      "domain": "General / Other",
+      "source": "PraiseCoreImpl -> PraiseCoreImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.isLike()",
+      "raw": "UriProvider.isLike()",
+      "domain": "General / Other",
+      "source": "PraiseCoreImpl -> PraiseCoreImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.checkAttention()",
+      "raw": "UriProvider.checkAttention()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "RoomAttentionCoreImpl -> RoomAttentionCoreImpl",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.deleteAttention()",
+      "raw": "UriProvider.deleteAttention()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "RoomAttentionCoreImpl -> RoomAttentionCoreImpl",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.roomAttention()",
+      "raw": "UriProvider.roomAttention()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "RoomAttentionCoreImpl -> RoomAttentionCoreImpl",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.fetchRoomBlackList()",
+      "raw": "UriProvider.fetchRoomBlackList()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "RoomBaseModel",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/UriProvider.fetchRoomManagers()",
+      "raw": "UriProvider.fetchRoomManagers()",
+      "domain": "General / Other",
+      "source": "RoomBaseModel",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/UriProvider.fetchRoomMembers()",
+      "raw": "UriProvider.fetchRoomMembers()",
+      "domain": "General / Other",
+      "source": "RoomBaseModel",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "HTTP",
+      "path": "/UriProvider.fetchRoomMembersWithVip()",
+      "raw": "UriProvider.fetchRoomMembersWithVip()",
+      "domain": "4) VIP & Noble System",
+      "source": "RoomBaseModel",
+      "dtoSample": {
+        "hasAntiKick": false,
+        "hasAntiMute": false,
+        "hasEntranceEffect": false,
+        "hasVipGift": false,
+        "hasVipSeat": false,
+        "vggUrl": "/assets/images/sample.png",
+        "vipGrade": 1,
+        "vipName": "vipName",
+        "vipPic": "vipPic"
+      }
+    },
+    {
+      "method": "POST/HTTP",
+      "path": "/UriProvider.updateByAdimin()",
+      "raw": "UriProvider.updateByAdimin()",
+      "domain": "General / Other",
+      "source": "RoomSettingsModel",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getTurntableInfo()",
+      "raw": "UriProvider.getTurntableInfo()",
+      "domain": "General / Other",
+      "source": "RoomTurntableModel",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET/HTTP",
+      "path": "/UriProvider.getTurntableInit()",
+      "raw": "UriProvider.getTurntableInit()",
+      "domain": "General / Other",
+      "source": "RoomTurntableModel",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.getShareRedPacket()",
+      "raw": "UriProvider.getShareRedPacket()",
+      "domain": "5) Bombs, LuckyBoxes & Games",
+      "source": "ShareCoreImpl -> ShareCoreImpl",
+      "dtoSample": {
+        "avatar": "/assets/images/sample.png",
+        "comboId": 1,
+        "gear": 1,
+        "giftAnim": "giftAnim",
+        "giftName": "giftName",
+        "giftPicUrl": "/assets/images/sample.png",
+        "headwearCustomize": [],
+        "headwearUrl": "/assets/images/sample.png",
+        "headwearVggUrl": "/assets/images/sample.png",
+        "nick": "nick",
+        "outputGold": 1,
+        "playSoundEffect": false
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getBannedType()",
+      "raw": "UriProvider.getBannedType()",
+      "domain": "General / Other",
+      "source": "AppInfoImpl -> AppInfoImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.replacePhoto()",
+      "raw": "UriProvider.replacePhoto()",
+      "domain": "General / Other",
+      "source": "UserCoreImpl -> UserCoreImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.addPhoto()",
+      "raw": "UriProvider.addPhoto()",
+      "domain": "General / Other",
+      "source": "UserCoreImpl -> UserCoreImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.deletePhoto()",
+      "raw": "UriProvider.deletePhoto()",
+      "domain": "General / Other",
+      "source": "UserCoreImpl -> UserCoreImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.updateUserInfo()",
+      "raw": "UriProvider.updateUserInfo()",
+      "domain": "General / Other",
+      "source": "UserCoreImpl -> UserCoreImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getUserInfo()",
+      "raw": "UriProvider.getUserInfo()",
+      "domain": "General / Other",
+      "source": "UserCoreImpl -> UserCoreImpl (DTO: UserInfo)",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getUserInfoWithVisit()",
+      "raw": "UriProvider.getUserInfoWithVisit()",
+      "domain": "General / Other",
+      "source": "UserCoreImpl -> UserCoreImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.sortPhoto()",
+      "raw": "UriProvider.sortPhoto()",
+      "domain": "General / Other",
+      "source": "UserCoreImpl -> UserCoreImpl",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.checkUpdate()",
+      "raw": "UriProvider.checkUpdate()",
+      "domain": "General / Other",
+      "source": "VersionsCoreImpl -> VersionsCoreImpl (DTO: CheckUpdataBean)",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getSensitiveWord()",
+      "raw": "UriProvider.getSensitiveWord()",
+      "domain": "General / Other",
+      "source": "VersionsCoreImpl -> VersionsCoreImpl (DTO: String)",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/UriProvider.getVipGrade()",
+      "raw": "UriProvider.getVipGrade()",
+      "domain": "4) VIP & Noble System",
+      "source": "VipCoreImpl -> VipCoreImpl (DTO: VipGradeInfo)",
+      "dtoSample": {
+        "hasAntiKick": false,
+        "hasAntiMute": false,
+        "hasEntranceEffect": false,
+        "hasVipGift": false,
+        "hasVipSeat": false,
+        "vggUrl": "/assets/images/sample.png",
+        "vipGrade": 1,
+        "vipName": "vipName",
+        "vipPic": "vipPic"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.vipPurse()",
+      "raw": "UriProvider.vipPurse()",
+      "domain": "4) VIP & Noble System",
+      "source": "VipCoreImpl -> VipCoreImpl",
+      "dtoSample": {
+        "hasAntiKick": false,
+        "hasAntiMute": false,
+        "hasEntranceEffect": false,
+        "hasVipGift": false,
+        "hasVipSeat": false,
+        "vggUrl": "/assets/images/sample.png",
+        "vipGrade": 1,
+        "vipName": "vipName",
+        "vipPic": "vipPic"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getRoomModelRuleUrl()",
+      "raw": "BaseUrl.getRoomModelRuleUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "C٢٥٢٣",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.userSmsStateUpload()",
+      "raw": "UriProvider.userSmsStateUpload()",
+      "domain": "1) Auth, Account & Security",
+      "source": "C٢٧٠٦ -> C٢٧٠٦",
+      "dtoSample": {
+        "actAlertVersion": "actAlertVersion",
+        "actId": 1,
+        "actName": "actName",
+        "alertWin": false,
+        "alertWinLoc": "alertWinLoc",
+        "alertWinPic": "alertWinPic",
+        "skipType": 1,
+        "skipUrl": "/assets/images/sample.png",
+        "isContainsWebCDN": false,
+        "withoutDomainUrl": "/assets/images/sample.png"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/UriProvider.upLoadExceptionUser()",
+      "raw": "UriProvider.upLoadExceptionUser()",
+      "domain": "General / Other",
+      "source": "C٣٠٩٢ -> C٣٠٩٢",
+      "dtoSample": {
+        "audioMultiDiamonds": 1,
+        "hasJoinAgoraChannelSuccess": false,
+        "hasLoadedVideoCall": false,
+        "hasSendBiuniqueStartConfuse": false,
+        "isApplyMicroInMultiVideoRoom": false,
+        "isBanSendMsg": false,
+        "isInLianMicro": false,
+        "isPaidRoomTickets": false,
+        "joinAgoraChannelCount": 1,
+        "lastCheckSpeakerExceptionTimeArray": 1,
+        "mCurrentRoomInfo": "mCurrentRoomInfo",
+        "mOwnerMember": "mOwnerMember"
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getRoomLevelRuleUrl()",
+      "raw": "BaseUrl.getRoomLevelRuleUrl()",
+      "domain": "8) User Profile, Badges, Levels & Social",
+      "source": "C٣٤٧٧",
+      "dtoSample": {
+        "endRow": 1,
+        "firstPage": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "lastPage": 1,
+        "list": [],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "navigatePages": 1,
+        "navigatepageNums": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getRealNameUrl()",
+      "raw": "BaseUrl.getRealNameUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "C٣٥٧٩",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getChildSafetyPolicyUrl()",
+      "raw": "BaseUrl.getChildSafetyPolicyUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "C٤٠٥٦",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    },
+    {
+      "method": "H5/GET",
+      "path": "/BaseUrl.getPrivateAgreementUrl()",
+      "raw": "BaseUrl.getPrivateAgreementUrl()",
+      "domain": "11) Rankings, Events & H5 Pages",
+      "source": "C٤٠٨٣",
+      "dtoSample": {
+        "age": 1,
+        "avatar": "/assets/images/sample.png",
+        "charmLevel": 1,
+        "charmLevelPic": 1,
+        "countryIcon": "/assets/images/sample.png",
+        "distance": 1,
+        "erbanNo": 1,
+        "experLevel": 1,
+        "experLevelPic": 1,
+        "gameDrawable": 1,
+        "gameType": 1,
+        "gender": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <ImageView
+      android:id="@id/a5u"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:src="@mipmap/la"
+      android:scaleType="centerCrop" />
+  <View
+      android:id="@id/a5v"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:background="@color/as" />
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/p"
+      app:barBackColor="@color/a8t"
+      app:hasLeftImg="false"
+      app:hasLine="true"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintTop_toTopOf="ani"
+      app:lineColor="@color/a9v"
+      app:title="@string/afr"
+      app:titleColor="@color/a9t"
+      app:titleSize="@dimen/gm" />
+  <ImageView
+      android:id="@id/btn_back"
+      android:layout_width="@dimen/ju"
+      android:layout_height="@dimen/ju"
+      android:padding="@dimen/l6"
+      android:layout_marginBottom="@dimen/k9"
+      android:src="@drawable/fc"
+      android:layout_marginStart="@dimen/ku"
+      app:layout_constraintBottom_toBottomOf="@id/toolbar"
+      app:layout_constraintStart_toStartOf="ani" />
+  <ImageView
+      android:id="@id/btn_add"
+      android:layout_width="@dimen/ju"
+      android:layout_height="@dimen/ju"
+      android:padding="@dimen/l6"
+      android:layout_marginBottom="@dimen/ku"
+      android:src="@mipmap/hy"
+      android:layout_marginEnd="@dimen/lg"
+      app:layout_constraintBottom_toBottomOf="@id/toolbar"
+      app:layout_constraintEnd_toEndOf="ani" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/btn_search"
+      android:layout_width="@dimen/ju"
+      android:layout_height="@dimen/ju"
+      android:padding="@dimen/l6"
+      android:layout_marginBottom="@dimen/k9"
+      android:src="@mipmap/a5n"
+      app:layout_constraintBottom_toBottomOf="@id/toolbar"
+      app:layout_constraintEnd_toStartOf="@id/btn_add" />
+  <TextView
+      android:id="@id/btn_cancel_search"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/fp"
+      android:textColor="@color/a9t"
+      android:text="@string/la"
+      android:layout_marginEnd="@dimen/h5"
+      app:layout_constraintBottom_toBottomOf="@id/bg_search"
+      app:layout_constraintEnd_toEndOf="@id/toolbar"
+      app:layout_constraintTop_toTopOf="@id/bg_search" />
+  <androidx.constraintlayout.widget.Group
+      android:id="@id/yu"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      app:constraint_referenced_ids="toolbar,btn_add,btn_search" />
+  <androidx.constraintlayout.widget.Group
+      android:id="@id/yi"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      app:constraint_referenced_ids="bg_search,iv_edit_search,et_search,btn_edit_clear,btn_cancel_search" />
+  <View
+      android:id="@id/bg_search"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/ja"
+      android:background="@drawable/s6"
+      android:layout_marginBottom="@dimen/l6"
+      android:alpha="0.2"
+      android:layout_marginEnd="@dimen/en"
+      app:layout_constraintBottom_toBottomOf="@id/toolbar"
+      app:layout_constraintEnd_toStartOf="@id/btn_cancel_search"
+      app:layout_constraintStart_toEndOf="@id/btn_back" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_edit_search"
+      android:layout_width="@dimen/h5"
+      android:layout_height="@dimen/h5"
+      android:src="@mipmap/a5o"
+      android:layout_marginStart="@dimen/ls"
+      app:layout_constraintBottom_toBottomOf="@id/bg_search"
+      app:layout_constraintStart_toStartOf="@id/bg_search"
+      app:layout_constraintTop_toTopOf="@id/bg_search" />
+  <EditText
+      android:id="@id/et_search"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/ja"
+      android:textSize="@dimen/fp"
+      android:textColor="@color/a9t"
+      android:textColorHint="@color/cg"
+      android:gravity="center_vertical"
+      android:background="@null"
+      android:paddingLeft="@dimen/ff"
+      android:paddingRight="@dimen/ff"
+      android:focusable="true"
+      android:focusableInTouchMode="true"
+      android:hint="@string/aew"
+      android:lines="1"
+      android:singleLine="true"
+      android:textCursorDrawable="@drawable/tg"
+      android:paddingHorizontal="@dimen/ff"
+      app:layout_constraintBottom_toBottomOf="@id/bg_search"
+      app:layout_constraintEnd_toStartOf="@id/btn_edit_clear"
+      app:layout_constraintStart_toEndOf="@id/iv_edit_search"
+      app:layout_constraintTop_toTopOf="@id/bg_search" />
+  <ImageView
+      android:id="@id/btn_edit_clear"
+      android:layout_width="@dimen/hu"
+      android:layout_height="@dimen/hu"
+      android:src="@mipmap/z9"
+      android:layout_marginEnd="@dimen/l6"
+      app:layout_constraintBottom_toBottomOf="@id/bg_search"
+      app:layout_constraintEnd_toEndOf="@id/bg_search"
+      app:layout_constraintTop_toTopOf="@id/bg_search" />
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/el"
+      android:orientation="vertical"
+      app:layout_constraintBottom_toBottomOf="ani"
+      app:layout_constraintTop_toBottomOf="@id/toolbar">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@id/awv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/at6"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:overScrollMode="never" />
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/gd"
+      android:layout_width="@dimen/jj"
+      android:layout_height="@dimen/la"
+      android:layout_marginLeft="@dimen/h5"
+      android:layout_marginRight="@dimen/h5"
+      android:layout_marginBottom="@dimen/ja"
+      android:layout_marginHorizontal="@dimen/h5"
+      app:d_radius="@dimen/ja"
+      app:drawableType="avb"
+      app:layout_constraintBottom_toBottomOf="ani"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toStartOf="ani"
+      app:solidColor="@color/a9u" />
+  <ImageView
+      android:id="@id/a2m"
+      android:layout_width="@dimen/ju"
+      android:layout_height="@dimen/ju"
+      android:src="@mipmap/ol"
+      android:layout_marginStart="@dimen/h5"
+      app:layout_constraintBottom_toBottomOf="@id/gd"
+      app:layout_constraintStart_toStartOf="@id/gd"
+      app:layout_constraintTop_toTopOf="@id/gd" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/ba4"
+      android:layout_width="@dimen/el"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/g8"
+      android:textColor="@color/a8u"
+      android:ellipsize="end"
+      android:layout_marginLeft="@dimen/g8"
+      android:layout_marginRight="@dimen/g8"
+      android:lines="1"
+      android:textDirection="locale"
+      android:layout_marginHorizontal="@dimen/g8"
+      app:layout_constraintBottom_toTopOf="@id/b3m"
+      app:layout_constraintEnd_toStartOf="@id/aa_"
+      app:layout_constraintStart_toEndOf="@id/a2m"
+      app:layout_constraintTop_toTopOf="@id/gd"
+      app:layout_constraintVertical_chainStyle="ane" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/b3m"
+      android:layout_width="@dimen/el"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/ff"
+      android:textColor="@color/a8v"
+      android:ellipsize="end"
+      android:layout_marginLeft="@dimen/g8"
+      android:layout_marginTop="@dimen/ku"
+      android:layout_marginRight="@dimen/g8"
+      android:lines="1"
+      android:layout_marginHorizontal="@dimen/g8"
+      app:layout_constraintBottom_toBottomOf="@id/gd"
+      app:layout_constraintEnd_toStartOf="@id/aa_"
+      app:layout_constraintStart_toEndOf="@id/a2m"
+      app:layout_constraintTop_toBottomOf="@id/ba4" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/aa_"
+      android:layout_width="@dimen/jk"
+      android:layout_height="@dimen/kj"
+      android:layout_gravity="center_vertical"
+      android:paddingLeft="@dimen/ku"
+      android:paddingTop="@dimen/en"
+      android:paddingRight="@dimen/ku"
+      android:paddingBottom="@dimen/en"
+      android:paddingHorizontal="@dimen/ku"
+      android:paddingVertical="@dimen/en"
+      app:layout_constraintBottom_toBottomOf="@id/gd"
+      app:layout_constraintEnd_toStartOf="@id/aa9"
+      app:layout_constraintTop_toTopOf="@id/gd" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/aa9"
+      android:layout_width="@dimen/jk"
+      android:layout_height="@dimen/kj"
+      android:paddingLeft="@dimen/ku"
+      android:paddingTop="@dimen/en"
+      android:paddingRight="@dimen/ku"
+      android:paddingBottom="@dimen/en"
+      android:src="@mipmap/xi"
+      android:contentDescription="@null"
+      android:layout_marginEnd="@dimen/fy"
+      android:paddingHorizontal="@dimen/ku"
+      android:paddingVertical="@dimen/en"
+      app:layout_constraintBottom_toBottomOf="@id/gd"
+      app:layout_constraintEnd_toEndOf="@id/gd"
+      app:layout_constraintTop_toTopOf="@id/gd" />
+  <com.dika.mobile.room.audio.widget.VoiceSeekView
+      android:id="@id/akq"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="gone" />
+</androidx.constraintlayout.widget.ConstraintLayout>

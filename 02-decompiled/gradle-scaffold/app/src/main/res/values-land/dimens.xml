@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <dimen name="c">48dp</dimen>
+  <dimen name="be">12dp</dimen>
+  <dimen name="bg">14dp</dimen>
+  <dimen name="sh">450dp</dimen>
+  <dimen name="si">600dp</dimen>
+  <dimen name="sm">24dp</dimen>
+  <dimen name="sp">24dp</dimen>
+  <dimen name="u3">20dp</dimen>
+  <dimen name="u5">4dp</dimen>
+  <dimen name="u9">96dp</dimen>
+  <dimen name="ub">0dp</dimen>
+  <dimen name="uc">0dp</dimen>
+  <dimen name="ud">104dp</dimen>
+  <dimen name="ul">68dp</dimen>
+  <dimen name="un">28dp</dimen>
+  <dimen name="uo">64dp</dimen>
+  <dimen name="up">32dp</dimen>
+  <dimen name="uq">24dp</dimen>
+  <dimen name="ur">32dp</dimen>
+</resources>

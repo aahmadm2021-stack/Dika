@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:tag="layout/activity_room_play_tip_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/p"
+      app:hasLine="true"
+      app:hasRightTitle="true"
+      app:rightTitle="@string/b50"
+      app:rightTitleColor="@color/a4m"
+      app:title="@string/tm" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/iz"
+      android:textSize="@dimen/ze"
+      android:textColor="@color/a8w"
+      android:gravity="center_vertical"
+      android:background="@color/mv"
+      android:paddingLeft="@dimen/fy"
+      android:paddingRight="@dimen/fy"
+      android:text="@string/tl"
+      android:textDirection="locale"
+      android:paddingHorizontal="@dimen/fy" />
+  <androidx.appcompat.widget.AppCompatEditText
+      android:id="@id/un"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:textSize="@dimen/zh"
+      android:textColor="@color/a8u"
+      android:textColorHint="@color/a8v"
+      android:gravity="start"
+      android:background="@color/a9t"
+      android:paddingLeft="@dimen/fy"
+      android:paddingTop="@dimen/h5"
+      android:paddingRight="@dimen/fy"
+      android:paddingBottom="@dimen/h5"
+      android:hint="@string/aok"
+      android:maxLength="300"
+      android:textDirection="locale"
+      android:paddingHorizontal="@dimen/fy"
+      android:paddingVertical="@dimen/h5" />
+</LinearLayout>

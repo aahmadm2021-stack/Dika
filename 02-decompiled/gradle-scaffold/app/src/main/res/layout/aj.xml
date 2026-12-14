@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/f5"
+    android:paddingRight="@dimen/f5"
+    android:paddingBottom="@dimen/fp"
+    android:animateLayoutChanges="true"
+    android:paddingHorizontal="@dimen/f5">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/a7v"
+      android:layout_width="@dimen/ky"
+      android:layout_height="@dimen/ky"
+      android:layout_marginTop="@dimen/ku"
+      android:scaleType="centerInside"
+      android:layout_centerHorizontal="true"
+      android:contentDescription="@null" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/b6x"
+      android:layout_width="@dimen/la"
+      android:layout_height="@dimen/la"
+      android:visibility="gone"
+      android:layout_centerHorizontal="true"
+      app:d_radius="@dimen/l6"
+      app:drawableType="avb"
+      app:solidColor="@color/am" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/a_k"
+      android:layout_width="@dimen/fp"
+      android:layout_height="@dimen/fp"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/i1"
+      android:src="@mipmap/kf"
+      android:layout_centerHorizontal="true" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/zq"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/m2"
+      android:textStyle="bold"
+      android:textColor="@color/a7y"
+      android:ellipsize="end"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/lh"
+      android:lines="1"
+      android:textDirection="locale" />
+  <androidx.appcompat.widget.AppCompatCheckBox
+      android:id="@id/nf"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:background="@null"
+      android:padding="@dimen/el"
+      android:clickable="false"
+      android:layout_marginBottom="-11dp"
+      android:button="@drawable/qa"
+      android:layout_alignBottom="@id/a7v"
+      android:layout_marginEnd="-7dp"
+      android:layout_alignEnd="@id/a7v" />
+</RelativeLayout>

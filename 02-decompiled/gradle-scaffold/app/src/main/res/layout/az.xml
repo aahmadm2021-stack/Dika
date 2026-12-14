@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_medal_list_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/p"
+      app:barBackColor="@color/a8t"
+      app:hasRightImg="true"
+      app:ivRightImgRes="@mipmap/nb"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintTop_toTopOf="ani"
+      app:leftImgRes="@drawable/fc" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/eb"
+      android:layout_width="@dimen/iz"
+      android:layout_height="@dimen/iz"
+      app:layout_constraintBottom_toBottomOf="@id/b1g"
+      app:layout_constraintEnd_toStartOf="@id/b1g"
+      app:layout_constraintHorizontal_chainStyle="ane"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintTop_toTopOf="@id/b1g" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/b1g"
+      style="@style/p"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/kk"
+      android:textSize="@dimen/zk"
+      android:textStyle="bold"
+      android:textColor="@color/a9t"
+      android:gravity="center_vertical"
+      android:text="@string/aaa"
+      android:layout_marginStart="@dimen/ls"
+      app:layout_constraintBottom_toBottomOf="@id/toolbar"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toEndOf="@id/eb"
+      app:layout_constraintWidth_max="bgo" />
+  <androidx.constraintlayout.widget.Group
+      android:id="@id/a12"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      app:constraint_referenced_ids="medal_list, tv_wear" />
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@id/medal_list"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginLeft="@dimen/gm"
+      android:layout_marginTop="@dimen/k9"
+      android:layout_marginRight="@dimen/gm"
+      android:overScrollMode="never"
+      android:layout_marginHorizontal="@dimen/gm"
+      app:layout_constraintTop_toBottomOf="@id/toolbar" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/tv_wear"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/kn"
+      android:textSize="@dimen/ym"
+      android:textColor="@color/a9t"
+      android:gravity="center"
+      android:layout_marginLeft="@dimen/lb"
+      android:layout_marginTop="@dimen/ig"
+      android:layout_marginRight="@dimen/lb"
+      android:text="@string/bd9"
+      android:textDirection="locale"
+      android:layout_marginHorizontal="@dimen/lb"
+      app:d_radius="@dimen/hg"
+      app:drawableType="avb"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintTop_toBottomOf="@id/medal_list"
+      app:solidColor="@color/a4m" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/dt_background"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/el"
+      android:layout_marginTop="@dimen/jn"
+      app:drawableType="avb"
+      app:layout_constraintBottom_toBottomOf="ani"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintTop_toBottomOf="@id/tv_wear"
+      app:layout_goneMarginTop="@dimen/f5"
+      app:leftTopRadius="@dimen/f5"
+      app:rightTopRadius="@dimen/f5"
+      app:solidColor="@color/cn" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:src="@mipmap/n3"
+      android:scaleType="fitXY"
+      android:adjustViewBounds="true"
+      app:layout_constraintTop_toTopOf="@id/dt_background" />
+  <com.dika.mobile.ui.widget.magicindicator.MagicIndicator
+      android:id="@id/ayc"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/i1"
+      android:layout_marginLeft="@dimen/gm"
+      android:layout_marginTop="@dimen/io"
+      android:layout_marginRight="@dimen/gm"
+      android:layout_marginHorizontal="@dimen/gm"
+      app:layout_constraintEnd_toEndOf="@id/dt_background"
+      app:layout_constraintStart_toStartOf="@id/dt_background"
+      app:layout_constraintTop_toTopOf="@id/dt_background" />
+  <com.dika.mobile.ui.widget.RtlViewPagerFixed
+      android:id="@id/viewPager"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_marginLeft="@dimen/gm"
+      android:layout_marginTop="@dimen/f5"
+      android:layout_marginRight="@dimen/gm"
+      android:layout_marginBottom="@dimen/f5"
+      android:layout_marginHorizontal="@dimen/gm"
+      android:layout_marginVertical="@dimen/f5"
+      app:layout_constraintBottom_toBottomOf="@id/dt_background"
+      app:layout_constraintEnd_toEndOf="@id/dt_background"
+      app:layout_constraintStart_toStartOf="@id/dt_background"
+      app:layout_constraintTop_toBottomOf="@id/ayc" />
+</androidx.constraintlayout.widget.ConstraintLayout>

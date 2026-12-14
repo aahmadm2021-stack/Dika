@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Styles extracted from resources.arsc (values-v25: 2 entries) -->
+<resources>
+  <style name="ie" parent="ip">
+  </style>
+  <style name="if" parent="iq">
+  </style>
+</resources>

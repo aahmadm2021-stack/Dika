@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/agp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/g0"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:drawableType="avb"
+      app:layout_constraintBottom_toBottomOf="ani"
+      app:layout_constraintTop_toTopOf="@id/b1g"
+      app:leftTopRadius="@dimen/g8"
+      app:rightTopRadius="@dimen/g8"
+      app:solidColor="@color/a9t" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/b1g"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/gm"
+      android:textStyle="bold"
+      android:textColor="@color/bo"
+      android:gravity="center"
+      android:paddingTop="@dimen/i_"
+      android:paddingBottom="@dimen/g8"
+      android:layout_marginLeft="@dimen/h5"
+      android:layout_marginRight="@dimen/h5"
+      android:text="@string/m0"
+      android:layout_marginHorizontal="@dimen/h5"
+      app:layout_constraintBottom_toTopOf="@id/banner_view" />
+  <com.dika.mobile.ui.widget.AdBannerViewPager
+      android:id="@id/banner_view"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/el"
+      android:visibility="gone"
+      android:layout_marginLeft="@dimen/h5"
+      android:layout_marginRight="@dimen/h5"
+      android:layout_marginBottom="@dimen/g8"
+      android:layout_marginHorizontal="@dimen/h5"
+      app:bvp_indicator_checked_color="@color/a9t"
+      app:bvp_indicator_normal_color="@color/a_5"
+      app:bvp_indicator_slide_mode="bgl"
+      app:bvp_indicator_style="asq"
+      app:bvp_page_style="akg"
+      app:bvp_round_corner="@dimen/l6"
+      app:bvp_scroll_duration="500"
+      app:layout_constraintBottom_toTopOf="@id/atc"
+      app:layout_constraintDimensionRatio="335:106" />
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@id/atc"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginLeft="@dimen/f5"
+      android:layout_marginRight="@dimen/f5"
+      android:layout_marginBottom="@dimen/ls"
+      android:layout_marginHorizontal="@dimen/f5"
+      app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+      app:layout_constraintBottom_toBottomOf="ani"
+      app:spanCount="2" />
+</androidx.constraintlayout.widget.ConstraintLayout>

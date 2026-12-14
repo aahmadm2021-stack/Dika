@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <dimen name="yn">128dp</dimen>
+  <dimen name="yo">103dp</dimen>
+  <dimen name="yp">34dp</dimen>
+  <dimen name="yq">28dp</dimen>
+  <dimen name="ys">90dp</dimen>
+  <dimen name="yt">72dp</dimen>
+</resources>

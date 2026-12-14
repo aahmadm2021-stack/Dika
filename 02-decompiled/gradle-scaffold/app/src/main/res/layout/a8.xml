@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:tag="layout/activity_custom_room_background_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/p"
+      app:hasLine="true"
+      app:title="@string/r0" />
+  <androidx.core.widget.NestedScrollView
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:fillViewport="true">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+      <View
+          android:id="@id/bei"
+          android:layout_width="match_parent"
+          android:layout_height="@dimen/ho"
+          android:background="@drawable/qt"
+          android:layout_marginLeft="@dimen/fy"
+          android:layout_marginTop="@dimen/iz"
+          android:layout_marginRight="@dimen/fy"
+          android:layout_marginHorizontal="@dimen/fy"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toStartOf="ani"
+          app:layout_constraintTop_toTopOf="ani" />
+      <androidx.constraintlayout.widget.Group
+          android:id="@id/a11"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          app:constraint_referenced_ids="iv_upload_state, tv_upload_state" />
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/iv_upload_state"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:src="@mipmap/uw"
+          app:layout_constraintBottom_toTopOf="@id/tv_upload_state"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toStartOf="ani"
+          app:layout_constraintTop_toTopOf="@id/bei"
+          app:layout_constraintVertical_chainStyle="ane" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:id="@id/tv_upload_state"
+          android:layout_width="@dimen/el"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/fy"
+          android:textColor="@color/a8v"
+          android:gravity="center"
+          android:layout_marginLeft="@dimen/iz"
+          android:layout_marginTop="@dimen/ff"
+          android:layout_marginRight="@dimen/iz"
+          android:text="@string/bdz"
+          android:textDirection="locale"
+          android:layout_marginHorizontal="@dimen/iz"
+          app:layout_constraintBottom_toBottomOf="@id/bei"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toStartOf="ani"
+          app:layout_constraintTop_toBottomOf="@id/iv_upload_state" />
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/abb"
+          android:layout_width="@dimen/i2"
+          android:layout_height="445dp"
+          android:visibility="gone"
+          android:layout_marginTop="@dimen/iz"
+          android:scaleType="centerCrop"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toStartOf="ani"
+          app:layout_constraintTop_toTopOf="ani" />
+      <Space
+          android:id="@id/awf"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toStartOf="ani"
+          app:layout_constraintTop_toBottomOf="@id/abb"
+          app:layout_goneMarginTop="@dimen/ia" />
+      <com.juxiao.androidx.widget.DrawableTextView
+          android:id="@id/bby"
+          android:layout_width="match_parent"
+          android:layout_height="@dimen/kv"
+          android:textColor="@color/a9t"
+          android:layout_marginLeft="@dimen/i1"
+          android:layout_marginTop="@dimen/hg"
+          android:layout_marginRight="@dimen/i1"
+          android:layout_marginHorizontal="@dimen/i1"
+          app:d_radius="@dimen/i1"
+          app:drawableType="avb"
+          app:layout_constraintTop_toBottomOf="@id/awf"
+          app:solidColor="@color/a4m" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:id="@id/bc0"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/zg"
+          android:textColor="@color/a9t"
+          android:text="@string/bdh"
+          app:layout_constraintBottom_toTopOf="@id/bbz"
+          app:layout_constraintEnd_toEndOf="@id/bby"
+          app:layout_constraintStart_toStartOf="@id/bby"
+          app:layout_constraintTop_toTopOf="@id/bby"
+          app:layout_constraintVertical_chainStyle="ane" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:id="@id/bbz"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/f5"
+          android:textColor="@color/a9t"
+          android:gravity="center"
+          android:layout_marginTop="@dimen/ku"
+          android:drawablePadding="@dimen/k9"
+          android:drawableStart="@mipmap/kg"
+          app:layout_constraintBottom_toBottomOf="@id/bby"
+          app:layout_constraintEnd_toEndOf="@id/bby"
+          app:layout_constraintStart_toStartOf="@id/bby"
+          app:layout_constraintTop_toBottomOf="@id/bc0" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:id="@id/tv_rule_title"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/h5"
+          android:textStyle="bold"
+          android:textColor="@color/a4m"
+          android:layout_marginTop="@dimen/hu"
+          android:text="@string/bdr"
+          android:drawablePadding="@dimen/ku"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toStartOf="ani"
+          app:layout_constraintTop_toBottomOf="@id/bby" />
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/iv_first"
+          android:layout_width="@dimen/l2"
+          android:layout_height="@dimen/l2"
+          android:layout_marginLeft="@dimen/hu"
+          android:layout_marginTop="@dimen/iz"
+          android:layout_marginRight="@dimen/hu"
+          android:src="@mipmap/a5i"
+          android:layout_marginHorizontal="@dimen/hu"
+          app:layout_constraintStart_toStartOf="ani"
+          app:layout_constraintTop_toBottomOf="@id/tv_rule_title" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:id="@id/b61"
+          android:layout_width="@dimen/el"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/gg"
+          android:textStyle="bold"
+          android:textColor="@color/a8u"
+          android:gravity="start"
+          android:text="@string/bdl"
+          android:layout_marginStart="@dimen/io"
+          android:layout_marginEnd="@dimen/hu"
+          android:layout_toEndOf="@id/iv_first"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toEndOf="@id/iv_first"
+          app:layout_constraintTop_toTopOf="@id/iv_first" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:id="@id/hint_first"
+          android:layout_width="@dimen/el"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/fy"
+          android:textColor="@color/a8v"
+          android:paddingBottom="@dimen/iz"
+          android:layout_marginTop="@dimen/ku"
+          android:text="@string/bdm"
+          android:layout_marginStart="@dimen/io"
+          android:layout_marginEnd="@dimen/hu"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toEndOf="@id/iv_first"
+          app:layout_constraintTop_toBottomOf="@id/b61" />
+      <androidx.constraintlayout.widget.Barrier
+          android:id="@id/f4"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          app:barrierDirection="iv"
+          app:constraint_referenced_ids="iv_first,hint_first" />
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/iv_second"
+          android:layout_width="@dimen/l2"
+          android:layout_height="@dimen/l2"
+          android:layout_marginLeft="@dimen/hu"
+          android:layout_marginTop="@dimen/ku"
+          android:layout_marginRight="@dimen/hu"
+          android:src="@mipmap/a5l"
+          android:layout_marginHorizontal="@dimen/hu"
+          app:layout_constraintStart_toStartOf="ani"
+          app:layout_constraintTop_toBottomOf="@id/f4" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:id="@id/b_u"
+          android:layout_width="@dimen/el"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/gg"
+          android:textStyle="bold"
+          android:textColor="@color/a8u"
+          android:gravity="start"
+          android:text="@string/bdp"
+          android:layout_marginStart="@dimen/io"
+          android:layout_marginEnd="@dimen/hu"
+          android:layout_toEndOf="@id/iv_first"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toEndOf="@id/iv_second"
+          app:layout_constraintTop_toTopOf="@id/iv_second" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:id="@id/hint_second"
+          android:layout_width="@dimen/el"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/fy"
+          android:textColor="@color/a8v"
+          android:paddingBottom="@dimen/iz"
+          android:layout_marginTop="@dimen/ku"
+          android:text="@string/bdq"
+          android:layout_marginStart="@dimen/io"
+          android:layout_marginEnd="@dimen/hu"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toEndOf="@id/iv_second"
+          app:layout_constraintTop_toBottomOf="@id/b_u" />
+      <androidx.constraintlayout.widget.Barrier
+          android:id="@id/f7"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          app:barrierDirection="iv"
+          app:constraint_referenced_ids="iv_second,hint_second" />
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/iv_third"
+          android:layout_width="@dimen/l2"
+          android:layout_height="@dimen/l2"
+          android:layout_marginLeft="@dimen/hu"
+          android:layout_marginTop="@dimen/ku"
+          android:layout_marginRight="@dimen/hu"
+          android:src="@mipmap/a5m"
+          android:layout_marginHorizontal="@dimen/hu"
+          app:layout_constraintStart_toStartOf="ani"
+          app:layout_constraintTop_toBottomOf="@id/f7" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:id="@id/bao"
+          android:layout_width="@dimen/el"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/gg"
+          android:textStyle="bold"
+          android:textColor="@color/a8u"
+          android:gravity="start"
+          android:text="@string/bds"
+          android:layout_marginStart="@dimen/io"
+          android:layout_marginEnd="@dimen/hu"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toEndOf="@id/iv_third"
+          app:layout_constraintTop_toTopOf="@id/iv_third" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:id="@id/hint_third"
+          android:layout_width="@dimen/el"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/fy"
+          android:textColor="@color/a8v"
+          android:paddingBottom="@dimen/iz"
+          android:layout_marginTop="@dimen/ku"
+          android:text="@string/bdt"
+          android:layout_marginStart="@dimen/io"
+          android:layout_marginEnd="@dimen/hu"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toEndOf="@id/iv_third"
+          app:layout_constraintTop_toBottomOf="@id/bao" />
+      <androidx.constraintlayout.widget.Barrier
+          android:id="@id/f9"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          app:barrierDirection="iv"
+          app:constraint_referenced_ids="iv_third,hint_third" />
+      <androidx.appcompat.widget.AppCompatImageView
+          android:id="@id/a9t"
+          android:layout_width="@dimen/l2"
+          android:layout_height="@dimen/l2"
+          android:layout_marginLeft="@dimen/hu"
+          android:layout_marginTop="@dimen/ku"
+          android:layout_marginRight="@dimen/hu"
+          android:src="@mipmap/a5j"
+          android:layout_marginHorizontal="@dimen/hu"
+          app:layout_constraintStart_toStartOf="ani"
+          app:layout_constraintTop_toBottomOf="@id/f9" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:id="@id/b66"
+          android:layout_width="@dimen/el"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/gg"
+          android:textStyle="bold"
+          android:textColor="@color/a8u"
+          android:gravity="start"
+          android:text="@string/bdn"
+          android:layout_marginStart="@dimen/io"
+          android:layout_marginEnd="@dimen/hu"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toEndOf="@id/a9t"
+          app:layout_constraintTop_toTopOf="@id/a9t" />
+      <androidx.appcompat.widget.AppCompatTextView
+          android:layout_width="@dimen/el"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/fy"
+          android:textColor="@color/a8v"
+          android:paddingTop="@dimen/ku"
+          android:paddingBottom="@dimen/k_"
+          android:text="@string/bdo"
+          android:layout_below="@id/b61"
+          android:layout_marginStart="@dimen/io"
+          android:layout_marginEnd="@dimen/hu"
+          android:layout_toEndOf="@id/iv_first"
+          app:layout_constraintEnd_toEndOf="ani"
+          app:layout_constraintStart_toEndOf="@id/a9t"
+          app:layout_constraintTop_toBottomOf="@id/b66" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.core.widget.NestedScrollView>
+</LinearLayout>

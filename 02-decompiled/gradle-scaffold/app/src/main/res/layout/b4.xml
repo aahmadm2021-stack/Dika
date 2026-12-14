@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_my_visitors_list_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/p"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintTop_toTopOf="ani"
+      app:title="@string/afz" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/xd"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@color/a9t"
+      android:paddingTop="@dimen/l6"
+      android:paddingBottom="@dimen/fy"
+      app:layout_constraintTop_toBottomOf="@id/toolbar">
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@id/lr"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/g8"
+        android:textColor="@color/a4m"
+        android:background="@drawable/s1"
+        android:paddingLeft="@dimen/en"
+        android:paddingTop="@dimen/m2"
+        android:paddingRight="@dimen/en"
+        android:paddingBottom="@dimen/m2"
+        android:minWidth="113dp"
+        android:text="@string/ag3"
+        android:textAllCaps="false"
+        android:layout_marginStart="@dimen/h5"
+        android:layout_marginEnd="@dimen/en"
+        android:paddingHorizontal="@dimen/en"
+        android:paddingVertical="@dimen/m2"
+        app:layout_constraintBottom_toBottomOf="ani"
+        app:layout_constraintEnd_toStartOf="@id/kj"
+        app:layout_constraintStart_toStartOf="ani"
+        app:layout_constraintTop_toTopOf="ani" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@id/kj"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/g8"
+        android:textColor="@color/a8u"
+        android:gravity="center"
+        android:background="@color/a8t"
+        android:paddingLeft="@dimen/en"
+        android:paddingTop="@dimen/m2"
+        android:paddingRight="@dimen/en"
+        android:paddingBottom="@dimen/m2"
+        android:minWidth="113dp"
+        android:text="@string/ag2"
+        android:textAllCaps="false"
+        android:layout_marginStart="@dimen/en"
+        android:layout_marginEnd="@dimen/h5"
+        android:paddingHorizontal="@dimen/en"
+        android:paddingVertical="@dimen/m2"
+        app:layout_constraintBottom_toBottomOf="ani"
+        app:layout_constraintEnd_toEndOf="ani"
+        app:layout_constraintStart_toEndOf="@id/lr"
+        app:layout_constraintTop_toTopOf="ani" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <com.dika.mobile.ui.widget.RtlViewPagerFixed
+      android:id="@id/viewPager"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:overScrollMode="never"
+      app:layout_constraintBottom_toBottomOf="ani"
+      app:layout_constraintTop_toBottomOf="@id/xd" />
+</androidx.constraintlayout.widget.ConstraintLayout>

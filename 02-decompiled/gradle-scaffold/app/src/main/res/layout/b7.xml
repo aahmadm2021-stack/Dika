@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/asj"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:tag="layout/activity_preview_theme_0">
+  <com.dika.mobile.ui.widget.RtlViewPagerFixed
+      android:id="@id/bg3"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  <com.dika.mobile.ui.widget.tab.TabView
+      android:id="@id/agv"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toBottomOf="ani"
+      app:layout_constraintDimensionRatio="375:68" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/bg_preview"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:angle="af"
+      app:drawableType="a0g"
+      app:endColor="@color/a_0"
+      app:layout_constraintBottom_toTopOf="@id/agv"
+      app:layout_constraintHeight_percent="0.5"
+      app:startColor="@color/a8t" />
+  <TextView
+      android:id="@id/btn_cancel"
+      android:layout_width="@dimen/fs"
+      android:layout_height="@dimen/k2"
+      android:textSize="@dimen/g8"
+      android:textStyle="bold"
+      android:textColor="@color/a8w"
+      android:gravity="center"
+      android:background="@mipmap/j_"
+      android:layout_marginBottom="@dimen/g8"
+      android:text="@string/la"
+      app:layout_constraintBottom_toTopOf="@id/b9h"
+      app:layout_constraintEnd_toStartOf="@id/btn_buy"
+      app:layout_constraintStart_toStartOf="ani" />
+  <TextView
+      android:id="@id/btn_buy"
+      android:layout_width="@dimen/fs"
+      android:layout_height="@dimen/k2"
+      android:textSize="@dimen/g8"
+      android:textStyle="bold"
+      android:textColor="@color/f8"
+      android:gravity="center"
+      android:background="@mipmap/j9"
+      android:layout_marginBottom="@dimen/g8"
+      android:text="@string/ks"
+      app:layout_constraintBottom_toTopOf="@id/b9h"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toEndOf="@id/btn_cancel" />
+  <TextView
+      android:id="@id/b9h"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/fp"
+      android:textColor="@color/cg"
+      android:gravity="center"
+      android:layout_marginBottom="@dimen/i1"
+      android:text="@string/sd"
+      app:layout_constraintBottom_toTopOf="@id/agv" />
+  <com.dika.mobile.ui.widget.OrbitLoadingView
+      android:id="@id/a3a"
+      android:layout_width="@dimen/kv"
+      android:layout_height="@dimen/kv"
+      android:background="@drawable/qp"
+      app:layout_constraintBottom_toBottomOf="ani"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintTop_toTopOf="ani"
+      app:layout_constraintVertical_chainStyle="ane"
+      app:olv_color="@color/a4m"
+      app:olv_size="35dp"
+      app:olv_speed="1500" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:tag="layout/activity_about_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/p"
+      app:title="@string/bao" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/a66"
+      android:layout_width="@dimen/eo"
+      android:layout_height="@dimen/eo"
+      android:layout_gravity="center_horizontal"
+      android:layout_marginTop="131dp"
+      android:src="@mipmap/l5"
+      android:layout_below="@id/toolbar"
+      android:layout_centerHorizontal="true"
+      android:contentDescription="@null" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/be0"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/fp"
+      android:textColor="@color/a8v"
+      android:layout_gravity="center_horizontal"
+      android:layout_marginTop="@dimen/gt"
+      android:layout_below="@id/a66"
+      android:layout_centerHorizontal="true" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/am"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/zj"
+      android:textColor="@color/a8u"
+      android:layout_gravity="center_horizontal"
+      android:layout_marginTop="@dimen/ff"
+      android:text="@string/bv"
+      android:layout_below="@id/be0"
+      android:layout_centerHorizontal="true" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/fy"
+      android:textColor="@color/a8u"
+      android:gravity="center_horizontal"
+      android:layout_gravity="bottom|center_horizontal"
+      android:layout_marginLeft="@dimen/h5"
+      android:layout_marginRight="@dimen/h5"
+      android:layout_marginBottom="@dimen/h5"
+      android:text="@string/a2"
+      android:layout_alignParentBottom="true"
+      android:layout_centerHorizontal="true"
+      android:layout_marginHorizontal="@dimen/h5" />
+</RelativeLayout>

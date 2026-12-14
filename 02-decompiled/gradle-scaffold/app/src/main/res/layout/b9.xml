@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_rank_contribute_list_0"
+    android:background="@color/ak">
+  <com.dika.mobile.ui.widget.RtlViewPagerFixed
+      android:id="@id/bf4"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:orientation="horizontal"
+      android:overScrollMode="never"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toStartOf="ani" />
+  <LinearLayout
+      android:id="@id/adx"
+      android:layout_width="match_parent"
+      android:layout_height="50dp"
+      android:gravity="center_vertical"
+      android:orientation="horizontal"
+      android:layout_marginTop="25dp"
+      app:layout_constraintTop_toTopOf="ani">
+    <ImageView
+        android:id="@id/a5h"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:src="@drawable/fc"
+        android:scaleType="centerCrop"
+        android:layout_marginStart="10dp" />
+    <com.dika.mobile.ui.widget.magicindicator.MagicIndicator
+        android:id="@id/magic_indicator"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_weight="1"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/abc"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:src="@mipmap/rf"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toEndOf="ani"
+        app:layout_constraintTop_toTopOf="ani" />
+  </LinearLayout>
+  <androidx.constraintlayout.widget.Group
+      android:id="@id/a0k"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      app:constraint_referenced_ids="tv_area_name, iv_flip" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_area_name"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/g8"
+      android:textStyle="bold"
+      android:textColor="@color/a9t"
+      android:layout_marginBottom="@dimen/f5"
+      android:text="@string/ys"
+      android:textDirection="locale"
+      android:layout_marginEnd="@dimen/l6"
+      app:layout_constraintBottom_toBottomOf="@id/adx"
+      app:layout_constraintEnd_toStartOf="@id/iv_flip" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_flip"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:src="@mipmap/r4"
+      android:layout_marginEnd="@dimen/g8"
+      app:layout_constraintBottom_toBottomOf="@id/tv_area_name"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintTop_toTopOf="@id/tv_area_name" />
+</androidx.constraintlayout.widget.ConstraintLayout>

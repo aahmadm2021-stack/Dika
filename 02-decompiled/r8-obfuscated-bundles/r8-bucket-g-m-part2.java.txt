@@ -1,0 +1,3134 @@
+// Consolidated R8/ProGuard Obfuscated Classes — Group [g-m] (part 2)
+
+// ============================================================================
+// ORIGINAL PATH: kshark/C٠٩٩٨.java
+// ============================================================================
+package kshark;
+
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: kshark.ॵडवऎ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public final class C٠٩٩٨ {
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final InterfaceC٠٩١٨ f١٧٥٢;
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final androidx.work.पखऊय f١٧٥٣;
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public C٠٩٩٨(InterfaceC٠٩١٨ graph, androidx.work.पखऊय holder) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(graph, "graph");
+        Intrinsics.checkNotNullParameter(holder, "holder");
+        this.f١٧٥٢ = graph;
+        this.f١٧٥٣ = holder;
+    }
+
+    /* JADX INFO: renamed from: इॡॵग, reason: contains not printable characters */
+    public final AbstractC٠٩٦٦ m١٩٩٣() {
+        androidx.work.पखऊय r0 = this.f١٧٥٣;
+        if (!(r0 instanceof C٠٩٥٠) || ((C٠٩٥٠) r0).m١٩٥٥()) {
+            return null;
+        }
+        return ((C٠٩٧٨) this.f١٧٥٢).m١٩٦٨(((C٠٩٥٠) r0).f١٦٧٣);
+    }
+
+    /* JADX INFO: renamed from: ईॽॺड, reason: contains not printable characters */
+    public final boolean m١٩٩٤() {
+        androidx.work.पखऊय r0 = this.f١٧٥٣;
+        return (r0 instanceof C٠٩٥٠) && !((C٠٩٥٠) r0).m١٩٥٥();
+    }
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final Boolean m١٩٩٥() {
+        androidx.work.पखऊय r0 = this.f١٧٥٣;
+        if (r0 instanceof C٠٩٩١) {
+            return Boolean.valueOf(((C٠٩٩١) r0).f١٧٤٣);
+        }
+        return null;
+    }
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final Long m١٩٩٦() {
+        androidx.work.पखऊय r0 = this.f١٧٥٣;
+        if (r0 instanceof C٠٩٦١) {
+            return Long.valueOf(((C٠٩٦١) r0).f١٦٨٨);
+        }
+        return null;
+    }
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final boolean m١٩٩٧() {
+        androidx.work.पखऊय r0 = this.f١٧٥٣;
+        return (r0 instanceof C٠٩٥٠) && ((C٠٩٥٠) r0).m١٩٥٥();
+    }
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final Integer m١٩٩٨() {
+        androidx.work.पखऊय r0 = this.f١٧٥٣;
+        if (r0 instanceof C٠٩٥٢) {
+            return Integer.valueOf(((C٠٩٥٢) r0).f١٦٧٧);
+        }
+        return null;
+    }
+
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public final Long m١٩٩٩() {
+        androidx.work.पखऊय r0 = this.f١٧٥٣;
+        if (!(r0 instanceof C٠٩٥٠) || ((C٠٩٥٠) r0).m١٩٥٥()) {
+            return null;
+        }
+        return Long.valueOf(((C٠٩٥٠) r0).f١٦٧٣);
+    }
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public final String m٢٠٠٠() {
+        C٠٩٢١ r0;
+        androidx.work.पखऊय r1 = this.f١٧٥٣;
+        if ((r1 instanceof C٠٩٥٠) && !((C٠٩٥٠) r1).m١٩٥٥()) {
+            AbstractC٠٩٦٦ r2 = ((C٠٩٧٨) this.f١٧٥٢).m١٩٦٩(((C٠٩٥٠) r1).f١٦٧٣);
+            if (r2 != null && (r0 = r2.m١٩٥٩()) != null) {
+                return r0.m١٩٢٩();
+            }
+        }
+        return null;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/C٠٩٩٩.java
+// ============================================================================
+package kshark;
+
+import kotlin.jvm.internal.Intrinsics;
+import kshark.internal.C٠٨٨٩;
+
+/* JADX INFO: renamed from: kshark.ॵॺपॷ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public final class C٠٩٩٩ extends AbstractC٠٩٦٦ {
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final C٠٨٨٩ f١٧٥٤;
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final C٠٩٧٨ f١٧٥٥;
+
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public final long f١٧٥٦;
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public C٠٩٩٩(C٠٩٧٨ hprofGraph, C٠٨٨٩ indexedObject, long j) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(hprofGraph, "hprofGraph");
+        Intrinsics.checkNotNullParameter(indexedObject, "indexedObject");
+        this.f١٧٥٥ = hprofGraph;
+        this.f١٧٥٤ = indexedObject;
+        this.f١٧٥٦ = j;
+    }
+
+    public final String toString() {
+        return "object array @" + this.f١٧٥٦ + " of " + m٢٠٠١();
+    }
+
+    /* JADX INFO: renamed from: इॡॵग, reason: contains not printable characters */
+    public final String m٢٠٠١() {
+        return this.f١٧٥٥.m١٩٧٠(this.f١٧٥٤.f١٥٤٤);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    @Override // kshark.AbstractC٠٩٦٦
+    /* JADX INFO: renamed from: ईॽॺड, reason: contains not printable characters and merged with bridge method [inline-methods] */
+    public final C١٠٠٩ mo٢٠٠٥() throws NullPointerException {
+        C٠٩٧٨ r0 = this.f١٧٥٥;
+        r0.getClass();
+        C٠٨٨٩ indexedObject = this.f١٧٥٤;
+        Intrinsics.checkNotNullParameter(indexedObject, "indexedObject");
+        return (C١٠٠٩) r0.m١٩٦٦(this.f١٧٥٦, indexedObject, new C٠٩٣٩(27));
+    }
+
+    @Override // kshark.AbstractC٠٩٦٦
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final long mo٢٠٠٣() {
+        return this.f١٧٥٦;
+    }
+
+    @Override // kshark.AbstractC٠٩٦٦
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final C٠٩٧٨ mo٢٠٠٤() {
+        return this.f١٧٥٥;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/C١٠٠١.java
+// ============================================================================
+package kshark;
+
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Set;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: kshark.ॺटॸऎ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public final class C١٠٠١ {
+    /* JADX INFO: renamed from: इॡॵग, reason: contains not printable characters */
+    public static /* synthetic */ C٠٩٧٥ m٢٠٠٦(C١٠٠١ r1, String str, String str2, String str3, Function1 function1, int i) {
+        if ((i & 4) != 0) {
+            str3 = "";
+        }
+        if ((i & 8) != 0) {
+            function1 = AndroidReferenceMatchers.ALWAYS;
+        }
+        r1.getClass();
+        return m٢٠١٢(str, str2, str3, function1);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    /* JADX INFO: renamed from: ईॽॺड, reason: contains not printable characters */
+    public static C٠٩٧٥ m٢٠٠٧(String className, String description, Function1 patternApplies) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(className, "className");
+        Intrinsics.checkNotNullParameter(description, "description");
+        Intrinsics.checkNotNullParameter(patternApplies, "patternApplies");
+        return new C٠٩٧٥(new ReferencePattern.NativeGlobalVariablePattern(className), description, new C٠٩٧٦(patternApplies, 0));
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public static ArrayList m٢٠٠٨(Set referenceMatchers) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(referenceMatchers, "referenceMatchers");
+        List<AbstractC٠٩٥٥> arrayList = new ArrayList<>();
+        Iterator it = referenceMatchers.iterator();
+        while (it.hasNext()) {
+            ((AndroidReferenceMatchers) it.next()).add$shark(arrayList);
+        }
+        return arrayList;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public static C٠٩٣٢ m٢٠٠٩(String threadName) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(threadName, "threadName");
+        return new C٠٩٣٢(new ReferencePattern.JavaLocalPattern(threadName));
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public static C٠٩٧٥ m٢٠١٠(String className, String fieldName, String description, Function1 patternApplies) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(className, "className");
+        Intrinsics.checkNotNullParameter(fieldName, "fieldName");
+        Intrinsics.checkNotNullParameter(description, "description");
+        Intrinsics.checkNotNullParameter(patternApplies, "patternApplies");
+        return new C٠٩٧٥(new ReferencePattern.StaticFieldPattern(className, fieldName), description, new C٠٩٧٦(patternApplies, 0));
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public static C٠٩٣٢ m٢٠١١(String className, String fieldName) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(className, "className");
+        Intrinsics.checkNotNullParameter(fieldName, "fieldName");
+        return new C٠٩٣٢(new ReferencePattern.InstanceFieldPattern(className, fieldName));
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public static C٠٩٧٥ m٢٠١٢(String className, String fieldName, String description, Function1 patternApplies) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(className, "className");
+        Intrinsics.checkNotNullParameter(fieldName, "fieldName");
+        Intrinsics.checkNotNullParameter(description, "description");
+        Intrinsics.checkNotNullParameter(patternApplies, "patternApplies");
+        return new C٠٩٧٥(new ReferencePattern.InstanceFieldPattern(className, fieldName), description, new C٠٩٧٦(patternApplies, 0));
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/C١٠٠٢.java
+// ============================================================================
+package kshark;
+
+import kotlin.jvm.functions.Function2;
+
+/* JADX INFO: renamed from: kshark.ॺलऎऑ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public final /* synthetic */ class C١٠٠٢ implements Function2 {
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final /* synthetic */ int f١٧٥٨;
+
+    public /* synthetic */ C١٠٠٢(int i) {
+        this.f١٧٥٨ = i;
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(Object obj, Object obj2) {
+        C٠٩٩٦ r2 = (C٠٩٩٦) obj;
+        C٠٩٢١ r3 = (C٠٩٢١) obj2;
+        switch (this.f١٧٥٨) {
+            case 0:
+                return AndroidObjectInspectors.ACTIVITY.inspect$lambda$1(r2, r3);
+            case 1:
+                return AndroidObjectInspectors.ANDROIDX_FRAGMENT.inspect$lambda$1(r2, r3);
+            case 2:
+                return AndroidObjectInspectors.APPLICATION.inspect$lambda$0(r2, r3);
+            case 3:
+                return AndroidObjectInspectors.APPLICATION_PACKAGE_MANAGER.inspect$lambda$1(r2, r3);
+            case 4:
+                return AndroidObjectInspectors.CONTEXT_IMPL.inspect$lambda$1(r2, r3);
+            case 5:
+                return AndroidObjectInspectors.COORDINATOR.inspect$lambda$0(r2, r3);
+            case 6:
+                return AndroidObjectInspectors.DIALOG.inspect$lambda$0(r2, r3);
+            case 7:
+                return AndroidObjectInspectors.EDITOR.inspect$lambda$2(r2, r3);
+            case 8:
+                return AndroidObjectInspectors.FRAGMENT.inspect$lambda$1(r2, r3);
+            case 9:
+                return AndroidObjectInspectors.INPUT_METHOD_MANAGER.inspect$lambda$0(r2, r3);
+            case 10:
+                return AndroidObjectInspectors.MAIN_THREAD.inspect$lambda$0(r2, r3);
+            case 11:
+                return AndroidObjectInspectors.MESSAGE.inspect$lambda$0(r2, r3);
+            case 12:
+                return AndroidObjectInspectors.MESSAGE_QUEUE.inspect$lambda$1(r2, r3);
+            case 13:
+                return AndroidObjectInspectors.MORTAR_PRESENTER.inspect$lambda$0(r2, r3);
+            case 14:
+                return AndroidObjectInspectors.MORTAR_SCOPE.inspect$lambda$1(r2, r3);
+            case 15:
+                return AndroidObjectInspectors.TOAST.inspect$lambda$1(r2, r3);
+            case 16:
+                return AndroidObjectInspectors.VIEW.inspect$lambda$2(r2, r3);
+            case 17:
+                return AndroidObjectInspectors.VIEW_ROOT_IMPL.inspect$lambda$1(r2, r3);
+            case 18:
+                return AndroidObjectInspectors.WINDOW.inspect$lambda$1(r2, r3);
+            case 19:
+                return ObjectInspectors.CLASSLOADER.inspect$lambda$0(r2, r3);
+            default:
+                return ObjectInspectors.THREAD.inspect$lambda$0(r2, r3);
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/C١٠٠٣.java
+// ============================================================================
+package kshark;
+
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: kshark.ॺॴॸह, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public final class C١٠٠٣ extends AbstractC٠٩٢٥ {
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final float[] f١٧٥٩;
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public C١٠٠٣(float[] array) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(array, "array");
+        this.f١٧٥٩ = array;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/C١٠٠٤.java
+// ============================================================================
+package kshark;
+
+import java.util.LinkedHashSet;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: kshark.ॻड़इर, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public final class C١٠٠٤ {
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final AbstractC٠٩٦٦ f١٧٦٠;
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final String f١٧٦١;
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final LeakTraceObject.LeakingStatus f١٧٦٢;
+
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public final LinkedHashSet f١٧٦٣;
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public C١٠٠٤(AbstractC٠٩٦٦ heapObject, LeakTraceObject.LeakingStatus leakingStatus, String leakingStatusReason, LinkedHashSet labels) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(heapObject, "heapObject");
+        Intrinsics.checkNotNullParameter(leakingStatus, "leakingStatus");
+        Intrinsics.checkNotNullParameter(leakingStatusReason, "leakingStatusReason");
+        Intrinsics.checkNotNullParameter(labels, "labels");
+        this.f١٧٦٠ = heapObject;
+        this.f١٧٦٢ = leakingStatus;
+        this.f١٧٦١ = leakingStatusReason;
+        this.f١٧٦٣ = labels;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/C١٠٠٦.java
+// ============================================================================
+package kshark;
+
+/* JADX INFO: renamed from: kshark.ॽॴऄऌ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public final class C١٠٠٦ {
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/C١٠٠٧.java
+// ============================================================================
+package kshark;
+
+/* JADX INFO: renamed from: kshark.ॾदय़ड, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public final class C١٠٠٧ extends androidx.work.पखऊय {
+
+    /* JADX INFO: renamed from: ॺटॸऎ, reason: contains not printable characters */
+    public final char f١٧٦٥;
+
+    public C١٠٠٧(char c) {
+        super(9);
+        this.f١٧٦٥ = c;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof C١٠٠٧) && this.f١٧٦٥ == ((C١٠٠٧) obj).f١٧٦٥;
+    }
+
+    public final int hashCode() {
+        return Character.hashCode(this.f١٧٦٥);
+    }
+
+    public final String toString() {
+        return "CharHolder(value=" + this.f١٧٦٥ + ')';
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/C١٠٠٨.java
+// ============================================================================
+package kshark;
+
+/* JADX INFO: renamed from: kshark.ॿऋओह, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public final class C١٠٠٨ extends AbstractC٠٩٦٩ {
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final long f١٧٦٦;
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final int f١٧٦٧;
+
+    public C١٠٠٨(long j, int i) {
+        this.f١٧٦٦ = j;
+        this.f١٧٦٧ = i;
+    }
+
+    @Override // kshark.AbstractC٠٩٦٩
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final long mo٢٠١٣() {
+        return this.f١٧٦٦;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/C١٠٠٩.java
+// ============================================================================
+package kshark;
+
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: kshark.ॿगक़ढ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public final class C١٠٠٩ extends AbstractC٠٩٠٦ {
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final long[] f١٧٦٨;
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public C١٠٠٩(long[] elementIds) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(elementIds, "elementIds");
+        this.f١٧٦٨ = elementIds;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/C١٠١٠.java
+// ============================================================================
+package kshark;
+
+/* JADX INFO: renamed from: kshark.ॿञऱआ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public final class C١٠١٠ {
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/C١٠١١.java
+// ============================================================================
+package kshark;
+
+import kotlin.jvm.functions.Function1;
+
+/* JADX INFO: renamed from: kshark.ॿशऔठ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public final /* synthetic */ class C١٠١١ implements Function1 {
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final /* synthetic */ int f١٧٦٩;
+
+    public /* synthetic */ C١٠١١(int i) {
+        this.f١٧٦٩ = i;
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public final Object invoke(Object obj) {
+        C٠٩٨٢ r2 = (C٠٩٨٢) obj;
+        switch (this.f١٧٦٩) {
+            case 0:
+                return Boolean.valueOf(AndroidReferenceMatchers.CLIPBOARD_EX_MANAGER.add$lambda$0(r2));
+            case 1:
+                return Boolean.valueOf(AndroidReferenceMatchers.CLIPBOARD_EX_MANAGER.add$lambda$1(r2));
+            case 2:
+                return Boolean.valueOf(AndroidReferenceMatchers.CLIPBOARD_EX_MANAGER.add$lambda$2(r2));
+            case 3:
+                return Boolean.valueOf(AndroidReferenceMatchers.CLIPBOARD_UI_MANAGER__SINSTANCE.add$lambda$0(r2));
+            case 4:
+                return Boolean.valueOf(AndroidReferenceMatchers.CONNECTIVITY_MANAGER__SINSTANCE.add$lambda$0(r2));
+            case 5:
+                return Boolean.valueOf(AndroidReferenceMatchers.DEVICE_POLICY_MANAGER__SETTINGS_OBSERVER.add$lambda$0(r2));
+            case 6:
+                return Boolean.valueOf(AndroidReferenceMatchers.EDITTEXT_BLINK_MESSAGEQUEUE.add$lambda$0(r2));
+            case 7:
+                return Boolean.valueOf(AndroidReferenceMatchers.EXTENDED_STATUS_BAR_MANAGER.add$lambda$0(r2));
+            case 8:
+                return Boolean.valueOf(AndroidReferenceMatchers.GESTURE_BOOST_MANAGER.add$lambda$0(r2));
+            case 9:
+                return Boolean.valueOf(AndroidReferenceMatchers.INPUT_METHOD_MANAGER_IS_TERRIBLE.add$lambda$0(r2));
+            case 10:
+                return Boolean.valueOf(AndroidReferenceMatchers.INPUT_METHOD_MANAGER_IS_TERRIBLE.add$lambda$1(r2));
+            case 11:
+                return Boolean.valueOf(AndroidReferenceMatchers.INPUT_METHOD_MANAGER_IS_TERRIBLE.add$lambda$2(r2));
+            case 12:
+                return Boolean.valueOf(AndroidReferenceMatchers.INPUT_METHOD_MANAGER_IS_TERRIBLE.add$lambda$3(r2));
+            case 13:
+                return Boolean.valueOf(AndroidReferenceMatchers.INPUT_METHOD_MANAGER_IS_TERRIBLE.add$lambda$4(r2));
+            case 14:
+                return Boolean.valueOf(AndroidReferenceMatchers.INPUT_METHOD_MANAGER_IS_TERRIBLE.add$lambda$5(r2));
+            case 15:
+                return Boolean.valueOf(AndroidReferenceMatchers.INPUT_METHOD_MANAGER_IS_TERRIBLE.add$lambda$6(r2));
+            case 16:
+                return Boolean.valueOf(AndroidReferenceMatchers.INSTRUMENTATION_RECOMMEND_ACTIVITY.add$lambda$0(r2));
+            case 17:
+                return Boolean.valueOf(AndroidReferenceMatchers.IREQUEST_FINISH_CALLBACK.add$lambda$0(r2));
+            case 18:
+                return Boolean.valueOf(AndroidReferenceMatchers.LAYOUT_TRANSITION.add$lambda$0(r2));
+            case 19:
+                return Boolean.valueOf(AndroidReferenceMatchers.LGCONTEXT__MCONTEXT.add$lambda$0(r2));
+            case 20:
+                return Boolean.valueOf(AndroidReferenceMatchers.MAGNIFIER.add$lambda$0(r2));
+            case 21:
+                return Boolean.valueOf(AndroidReferenceMatchers.MAPPER_CLIENT.add$lambda$0(r2));
+            case 22:
+                return Boolean.valueOf(AndroidReferenceMatchers.MEDIA_PROJECTION_CALLBACK.add$lambda$0(r2));
+            case 23:
+                return Boolean.valueOf(AndroidReferenceMatchers.MEDIA_SCANNER_CONNECTION.add$lambda$0(r2));
+            case 24:
+                return Boolean.valueOf(AndroidReferenceMatchers.MEDIA_SESSION_LEGACY_HELPER__SINSTANCE.add$lambda$0(r2));
+            case 25:
+                return Boolean.valueOf(AndroidReferenceMatchers.MULTI_WINDOW_DECOR_SUPPORT__MWINDOW.add$lambda$0(r2));
+            case 26:
+                return Boolean.valueOf(AndroidReferenceMatchers.OEM_SCENE_CALL_BLOCKER.add$lambda$0(r2));
+            case 27:
+                return Boolean.valueOf(AndroidReferenceMatchers.PERSONA_MANAGER.add$lambda$0(r2));
+            case 28:
+                return Boolean.valueOf(AndroidReferenceMatchers.RAZER_TEXT_KEY_LISTENER__MCONTEXT.add$lambda$0(r2));
+            default:
+                return Boolean.valueOf(AndroidReferenceMatchers.RESOURCES__MCONTEXT.add$lambda$0(r2));
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/HeapAnalysis.java
+// ============================================================================
+package kshark;
+
+import java.io.File;
+import java.io.Serializable;
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public abstract class HeapAnalysis implements Serializable {
+    public static final C٠٩٨٨ Companion = new C٠٩٨٨();
+    public static final long DUMP_DURATION_UNKNOWN = -1;
+    private static final long serialVersionUID = -8657286725869987172L;
+
+    public /* synthetic */ HeapAnalysis(DefaultConstructorMarker defaultConstructorMarker) {
+        this();
+    }
+
+    public abstract long getAnalysisDurationMillis();
+
+    public abstract long getCreatedAtTimeMillis();
+
+    public abstract long getDumpDurationMillis();
+
+    public abstract File getHeapDumpFile();
+
+    private HeapAnalysis() {
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/HeapAnalysisException.java
+// ============================================================================
+package kshark;
+
+import java.io.PrintWriter;
+import java.io.StringWriter;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public final class HeapAnalysisException extends RuntimeException {
+    public static final C٠٩٨٣ Companion = new C٠٩٨٣();
+    private static final long serialVersionUID = -2522323377375290608L;
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public HeapAnalysisException(Throwable cause) throws NullPointerException {
+        super(cause);
+        Intrinsics.checkNotNullParameter(cause, "cause");
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public String toString() throws NullPointerException {
+        StringWriter stringWriter = new StringWriter();
+        Throwable cause = getCause();
+        Intrinsics.m٩٤٨(cause);
+        cause.printStackTrace(new PrintWriter(stringWriter));
+        String string = stringWriter.toString();
+        Intrinsics.checkNotNullExpressionValue(string, "toString(...)");
+        return string;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/HeapAnalysisFailure.java
+// ============================================================================
+package kshark;
+
+import com.tongdaxing.xchat_framework.util.util.NetworkUtils;
+import java.io.File;
+import java.lang.reflect.Field;
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public final class HeapAnalysisFailure extends HeapAnalysis {
+    public static final C٠٩٤٢ Companion = new C٠٩٤٢();
+    private static final long serialVersionUID = 8483254400637792414L;
+    private final long analysisDurationMillis;
+    private final long createdAtTimeMillis;
+    private final long dumpDurationMillis;
+    private final HeapAnalysisException exception;
+    private final File heapDumpFile;
+
+    public /* synthetic */ HeapAnalysisFailure(File file, long j, long j2, long j3, HeapAnalysisException heapAnalysisException, int i, DefaultConstructorMarker defaultConstructorMarker) {
+        this(file, j, (i & 4) != 0 ? -1L : j2, j3, heapAnalysisException);
+    }
+
+    public static /* synthetic */ HeapAnalysisFailure copy$default(HeapAnalysisFailure heapAnalysisFailure, File file, long j, long j2, long j3, HeapAnalysisException heapAnalysisException, int i, Object obj) {
+        if ((i & 1) != 0) {
+            file = heapAnalysisFailure.heapDumpFile;
+        }
+        if ((i & 2) != 0) {
+            j = heapAnalysisFailure.createdAtTimeMillis;
+        }
+        if ((i & 4) != 0) {
+            j2 = heapAnalysisFailure.dumpDurationMillis;
+        }
+        if ((i & 8) != 0) {
+            j3 = heapAnalysisFailure.analysisDurationMillis;
+        }
+        if ((i & 16) != 0) {
+            heapAnalysisException = heapAnalysisFailure.exception;
+        }
+        HeapAnalysisException heapAnalysisException2 = heapAnalysisException;
+        long j4 = j3;
+        return heapAnalysisFailure.copy(file, j, j2, j4, heapAnalysisException2);
+    }
+
+    public final File component1() {
+        return this.heapDumpFile;
+    }
+
+    public final long component2() {
+        return this.createdAtTimeMillis;
+    }
+
+    public final long component3() {
+        return this.dumpDurationMillis;
+    }
+
+    public final long component4() {
+        return this.analysisDurationMillis;
+    }
+
+    public final HeapAnalysisException component5() {
+        return this.exception;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final HeapAnalysisFailure copy(File heapDumpFile, long j, long j2, long j3, HeapAnalysisException exception) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(heapDumpFile, "heapDumpFile");
+        Intrinsics.checkNotNullParameter(exception, "exception");
+        return new HeapAnalysisFailure(heapDumpFile, j, j2, j3, exception);
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof HeapAnalysisFailure)) {
+            return false;
+        }
+        HeapAnalysisFailure heapAnalysisFailure = (HeapAnalysisFailure) obj;
+        return Intrinsics.m٩٤٦(this.heapDumpFile, heapAnalysisFailure.heapDumpFile) && this.createdAtTimeMillis == heapAnalysisFailure.createdAtTimeMillis && this.dumpDurationMillis == heapAnalysisFailure.dumpDurationMillis && this.analysisDurationMillis == heapAnalysisFailure.analysisDurationMillis && Intrinsics.m٩٤٦(this.exception, heapAnalysisFailure.exception);
+    }
+
+    @Override // kshark.HeapAnalysis
+    public long getAnalysisDurationMillis() {
+        return this.analysisDurationMillis;
+    }
+
+    @Override // kshark.HeapAnalysis
+    public long getCreatedAtTimeMillis() {
+        return this.createdAtTimeMillis;
+    }
+
+    @Override // kshark.HeapAnalysis
+    public long getDumpDurationMillis() {
+        return this.dumpDurationMillis;
+    }
+
+    public final HeapAnalysisException getException() {
+        return this.exception;
+    }
+
+    @Override // kshark.HeapAnalysis
+    public File getHeapDumpFile() {
+        return this.heapDumpFile;
+    }
+
+    public int hashCode() {
+        return this.exception.hashCode() + androidx.viewpager.widget.षग़य़ख.ञड़ख़ॡ(androidx.viewpager.widget.षग़य़ख.ञड़ख़ॡ(androidx.viewpager.widget.षग़य़ख.ञड़ख़ॡ(this.heapDumpFile.hashCode() * 31, 31, this.createdAtTimeMillis), 31, this.dumpDurationMillis), 31, this.analysisDurationMillis);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public String toString() throws NullPointerException {
+        int iIntValue;
+        String str;
+        String str2 = NetworkUtils.ChinaOperator.UNKNOWN;
+        StringBuilder sb = new StringBuilder("====================================\nHEAP ANALYSIS FAILED\n\nYou can report this failure at https://github.com/square/leakcanary/issues\nPlease provide the stacktrace, metadata and the heap dump file.\n====================================\nSTACKTRACE\n\n");
+        sb.append(this.exception);
+        sb.append("====================================\nMETADATA\n\nBuild.VERSION.SDK_INT: ");
+        try {
+            Object obj = Class.forName("android.os.Build$VERSION").getDeclaredField("SDK_INT").get((Object) null);
+            Intrinsics.m٩٥٤(obj, "null cannot be cast to non-null type kotlin.Int");
+            iIntValue = ((Integer) obj).intValue();
+        } catch (Exception unused) {
+            iIntValue = -1;
+        }
+        sb.append(iIntValue);
+        sb.append("\nBuild.MANUFACTURER: ");
+        try {
+            Object obj2 = Class.forName("android.os.Build").getDeclaredField("MANUFACTURER").get((Object) null);
+            Intrinsics.m٩٥٤(obj2, "null cannot be cast to non-null type kotlin.String");
+            str = (String) obj2;
+        } catch (Exception unused2) {
+            str = NetworkUtils.ChinaOperator.UNKNOWN;
+        }
+        sb.append(str);
+        sb.append("\nLeakCanary version: ");
+        try {
+            Field declaredField = Class.forName("leakcanary.internal.InternalLeakCanary").getDeclaredField("version");
+            declaredField.setAccessible(true);
+            Object obj3 = declaredField.get((Object) null);
+            Intrinsics.m٩٥٤(obj3, "null cannot be cast to non-null type kotlin.String");
+            str2 = (String) obj3;
+        } catch (Exception unused3) {
+        }
+        sb.append(str2);
+        sb.append("\nAnalysis duration: ");
+        sb.append(getAnalysisDurationMillis());
+        sb.append(" ms\nHeap dump file path: ");
+        sb.append(getHeapDumpFile().getAbsolutePath());
+        sb.append("\nHeap dump timestamp: ");
+        sb.append(getCreatedAtTimeMillis());
+        sb.append("\n====================================");
+        return sb.toString();
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public HeapAnalysisFailure(File heapDumpFile, long j, long j2, long j3, HeapAnalysisException exception) throws NullPointerException {
+        super(null);
+        Intrinsics.checkNotNullParameter(heapDumpFile, "heapDumpFile");
+        Intrinsics.checkNotNullParameter(exception, "exception");
+        this.heapDumpFile = heapDumpFile;
+        this.createdAtTimeMillis = j;
+        this.dumpDurationMillis = j2;
+        this.analysisDurationMillis = j3;
+        this.exception = exception;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/HeapAnalysisSuccess.java
+// ============================================================================
+package kshark;
+
+import com.tongdaxing.xchat_framework.util.util.NetworkUtils;
+import java.io.File;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import kotlin.Metadata;
+import kotlin.collections.CollectionsKt;
+import kotlin.collections.C٠٣٦٦;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.sequences.C٠٤٨٠;
+import kotlin.sequences.Sequence;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public final class HeapAnalysisSuccess extends HeapAnalysis {
+    public static final C٠٩١٢ Companion = new C٠٩١٢();
+    private static final long serialVersionUID = 130453013437459642L;
+    private final long analysisDurationMillis;
+    private final List<ApplicationLeak> applicationLeaks;
+    private final long createdAtTimeMillis;
+    private final long dumpDurationMillis;
+    private final File heapDumpFile;
+    private final List<LibraryLeak> libraryLeaks;
+    private final Map<String, String> metadata;
+    private final List<LeakTraceObject> unreachableObjects;
+
+    public /* synthetic */ HeapAnalysisSuccess(File file, long j, long j2, long j3, Map map, List list, List list2, List list3, int i, DefaultConstructorMarker defaultConstructorMarker) {
+        this(file, j, (i & 4) != 0 ? -1L : j2, j3, map, list, list2, list3);
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public static /* synthetic */ HeapAnalysisSuccess copy$default(HeapAnalysisSuccess heapAnalysisSuccess, File file, long j, long j2, long j3, Map map, List list, List list2, List list3, int i, Object obj) {
+        if ((i & 1) != 0) {
+            file = heapAnalysisSuccess.heapDumpFile;
+        }
+        if ((i & 2) != 0) {
+            j = heapAnalysisSuccess.createdAtTimeMillis;
+        }
+        if ((i & 4) != 0) {
+            j2 = heapAnalysisSuccess.dumpDurationMillis;
+        }
+        if ((i & 8) != 0) {
+            j3 = heapAnalysisSuccess.analysisDurationMillis;
+        }
+        if ((i & 16) != 0) {
+            map = heapAnalysisSuccess.metadata;
+        }
+        if ((i & 32) != 0) {
+            list = heapAnalysisSuccess.applicationLeaks;
+        }
+        if ((i & 64) != 0) {
+            list2 = heapAnalysisSuccess.libraryLeaks;
+        }
+        if ((i & 128) != 0) {
+            list3 = heapAnalysisSuccess.unreachableObjects;
+        }
+        long j4 = j3;
+        long j5 = j2;
+        return heapAnalysisSuccess.copy(file, j, j5, j4, map, list, list2, list3);
+    }
+
+    public final File component1() {
+        return this.heapDumpFile;
+    }
+
+    public final long component2() {
+        return this.createdAtTimeMillis;
+    }
+
+    public final long component3() {
+        return this.dumpDurationMillis;
+    }
+
+    public final long component4() {
+        return this.analysisDurationMillis;
+    }
+
+    public final Map<String, String> component5() {
+        return this.metadata;
+    }
+
+    public final List<ApplicationLeak> component6() {
+        return this.applicationLeaks;
+    }
+
+    public final List<LibraryLeak> component7() {
+        return this.libraryLeaks;
+    }
+
+    public final List<LeakTraceObject> component8() {
+        return this.unreachableObjects;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final HeapAnalysisSuccess copy(File heapDumpFile, long j, long j2, long j3, Map<String, String> metadata, List<ApplicationLeak> applicationLeaks, List<LibraryLeak> libraryLeaks, List<LeakTraceObject> unreachableObjects) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(heapDumpFile, "heapDumpFile");
+        Intrinsics.checkNotNullParameter(metadata, "metadata");
+        Intrinsics.checkNotNullParameter(applicationLeaks, "applicationLeaks");
+        Intrinsics.checkNotNullParameter(libraryLeaks, "libraryLeaks");
+        Intrinsics.checkNotNullParameter(unreachableObjects, "unreachableObjects");
+        return new HeapAnalysisSuccess(heapDumpFile, j, j2, j3, metadata, applicationLeaks, libraryLeaks, unreachableObjects);
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof HeapAnalysisSuccess)) {
+            return false;
+        }
+        HeapAnalysisSuccess heapAnalysisSuccess = (HeapAnalysisSuccess) obj;
+        return Intrinsics.m٩٤٦(this.heapDumpFile, heapAnalysisSuccess.heapDumpFile) && this.createdAtTimeMillis == heapAnalysisSuccess.createdAtTimeMillis && this.dumpDurationMillis == heapAnalysisSuccess.dumpDurationMillis && this.analysisDurationMillis == heapAnalysisSuccess.analysisDurationMillis && Intrinsics.m٩٤٦(this.metadata, heapAnalysisSuccess.metadata) && Intrinsics.m٩٤٦(this.applicationLeaks, heapAnalysisSuccess.applicationLeaks) && Intrinsics.m٩٤٦(this.libraryLeaks, heapAnalysisSuccess.libraryLeaks) && Intrinsics.m٩٤٦(this.unreachableObjects, heapAnalysisSuccess.unreachableObjects);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final Sequence<Leak> getAllLeaks() throws NullPointerException {
+        C٠٣٦٦ r1 = CollectionsKt.m٧٨٧(this.applicationLeaks);
+        C٠٣٦٦ elements = CollectionsKt.m٧٨٧(this.libraryLeaks);
+        Intrinsics.checkNotNullParameter(r1, "<this>");
+        Intrinsics.checkNotNullParameter(elements, "elements");
+        Sequence[] elements2 = {r1, elements};
+        Intrinsics.checkNotNullParameter(elements2, "elements");
+        Intrinsics.checkNotNullParameter(elements2, "<this>");
+        return C٠٤٨٠.m١٠٣١(new C٠٣٦٦(elements2, 0));
+    }
+
+    @Override // kshark.HeapAnalysis
+    public long getAnalysisDurationMillis() {
+        return this.analysisDurationMillis;
+    }
+
+    public final List<ApplicationLeak> getApplicationLeaks() {
+        return this.applicationLeaks;
+    }
+
+    @Override // kshark.HeapAnalysis
+    public long getCreatedAtTimeMillis() {
+        return this.createdAtTimeMillis;
+    }
+
+    @Override // kshark.HeapAnalysis
+    public long getDumpDurationMillis() {
+        return this.dumpDurationMillis;
+    }
+
+    @Override // kshark.HeapAnalysis
+    public File getHeapDumpFile() {
+        return this.heapDumpFile;
+    }
+
+    public final List<LibraryLeak> getLibraryLeaks() {
+        return this.libraryLeaks;
+    }
+
+    public final Map<String, String> getMetadata() {
+        return this.metadata;
+    }
+
+    public final List<LeakTraceObject> getUnreachableObjects() {
+        return this.unreachableObjects;
+    }
+
+    public int hashCode() {
+        return this.unreachableObjects.hashCode() + ((this.libraryLeaks.hashCode() + ((this.applicationLeaks.hashCode() + ((this.metadata.hashCode() + androidx.viewpager.widget.षग़य़ख.ञड़ख़ॡ(androidx.viewpager.widget.षग़य़ख.ञड़ख़ॡ(androidx.viewpager.widget.षग़य़ख.ञड़ख़ॡ(this.heapDumpFile.hashCode() * 31, 31, this.createdAtTimeMillis), 31, this.dumpDurationMillis), 31, this.analysisDurationMillis)) * 31)) * 31)) * 31);
+    }
+
+    public String toString() {
+        StringBuilder sb = new StringBuilder("====================================\nHEAP ANALYSIS RESULT\n====================================\n");
+        sb.append(this.applicationLeaks.size());
+        sb.append(" APPLICATION LEAKS\n\nReferences underlined with \"~~~\" are likely causes.\nLearn more at https://squ.re/leaks.\n");
+        String string = "";
+        sb.append(!this.applicationLeaks.isEmpty() ? androidx.viewpager.widget.षग़य़ख.छकवध(new StringBuilder("\n"), CollectionsKt.m٧٦٧(this.applicationLeaks, "\n\n", null, null, null, 62), '\n') : "");
+        sb.append("====================================\n");
+        sb.append(this.libraryLeaks.size());
+        sb.append(" LIBRARY LEAKS\n\nA Library Leak is a leak caused by a known bug in 3rd party code that you do not have control over.\nSee https://square.github.io/leakcanary/fundamentals-how-leakcanary-works/#4-categorizing-leaks\n");
+        sb.append(!this.libraryLeaks.isEmpty() ? androidx.viewpager.widget.षग़य़ख.छकवध(new StringBuilder("\n"), CollectionsKt.m٧٦٧(this.libraryLeaks, "\n\n", null, null, null, 62), '\n') : "");
+        sb.append("====================================\n");
+        sb.append(this.unreachableObjects.size());
+        sb.append(" UNREACHABLE OBJECTS\n\nAn unreachable object is still in memory but LeakCanary could not find a strong reference path\nfrom GC roots.\n");
+        sb.append(!this.unreachableObjects.isEmpty() ? androidx.viewpager.widget.षग़य़ख.छकवध(new StringBuilder("\n"), CollectionsKt.m٧٦٧(this.unreachableObjects, "\n\n", null, null, null, 62), '\n') : "");
+        sb.append("====================================\nMETADATA\n\nPlease include this in bug reports and Stack Overflow questions.\n");
+        if (!this.metadata.isEmpty()) {
+            StringBuilder sb2 = new StringBuilder("\n");
+            Map<String, String> map = this.metadata;
+            ArrayList arrayList = new ArrayList(map.size());
+            for (Map.Entry entry : map.entrySet()) {
+                arrayList.add(((String) entry.getKey()) + ": " + ((String) entry.getValue()));
+            }
+            sb2.append(CollectionsKt.m٧٦٧(arrayList, "\n", null, null, null, 62));
+            string = sb2.toString();
+        }
+        sb.append(string);
+        sb.append("\nAnalysis duration: ");
+        sb.append(getAnalysisDurationMillis());
+        sb.append(" ms\nHeap dump file path: ");
+        sb.append(getHeapDumpFile().getAbsolutePath());
+        sb.append("\nHeap dump timestamp: ");
+        sb.append(getCreatedAtTimeMillis());
+        sb.append("\nHeap dump duration: ");
+        return तचएग.षग़य़ख.ॿशऔठ(getDumpDurationMillis() != -1 ? getDumpDurationMillis() + " ms" : NetworkUtils.ChinaOperator.UNKNOWN, sb, "\n====================================");
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public HeapAnalysisSuccess(File heapDumpFile, long j, long j2, long j3, Map<String, String> metadata, List<ApplicationLeak> applicationLeaks, List<LibraryLeak> libraryLeaks, List<LeakTraceObject> unreachableObjects) throws NullPointerException {
+        super(null);
+        Intrinsics.checkNotNullParameter(heapDumpFile, "heapDumpFile");
+        Intrinsics.checkNotNullParameter(metadata, "metadata");
+        Intrinsics.checkNotNullParameter(applicationLeaks, "applicationLeaks");
+        Intrinsics.checkNotNullParameter(libraryLeaks, "libraryLeaks");
+        Intrinsics.checkNotNullParameter(unreachableObjects, "unreachableObjects");
+        this.heapDumpFile = heapDumpFile;
+        this.createdAtTimeMillis = j;
+        this.dumpDurationMillis = j2;
+        this.analysisDurationMillis = j3;
+        this.metadata = metadata;
+        this.applicationLeaks = applicationLeaks;
+        this.libraryLeaks = libraryLeaks;
+        this.unreachableObjects = unreachableObjects;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/Hprof$HprofVersion.java
+// ============================================================================
+package kshark;
+
+import kotlin.Metadata;
+import kotlin.enums.AbstractC٠٤٠٠;
+import kotlin.enums.InterfaceC٠٣٩٨;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public enum Hprof$HprofVersion {
+    JDK1_2_BETA3,
+    JDK1_2_BETA4,
+    JDK_6,
+    ANDROID;
+
+    private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(values());
+
+    public static InterfaceC٠٣٩٨ getEntries() {
+        return $ENTRIES;
+    }
+
+    public final String getVersionString() {
+        return HprofVersion.valueOf(name()).getVersionString();
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/HprofRecordTag.java
+// ============================================================================
+package kshark;
+
+import java.util.EnumSet;
+import kotlin.Metadata;
+import kotlin.enums.AbstractC٠٤٠٠;
+import kotlin.enums.InterfaceC٠٣٩٨;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX WARN: Enum visitor error
+jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v14 kshark.HprofRecordTag, still in use, count: 1, list:
+  (r0v14 kshark.HprofRecordTag) from 0x01d1: INVOKE (r0v15 java.util.EnumSet<kshark.HprofRecordTag>) = 
+  (r0v14 kshark.HprofRecordTag)
+  (wrap kshark.HprofRecordTag[]:0x01cd: FILLED_NEW_ARRAY 
+  (r13v1 kshark.HprofRecordTag)
+  (r14v0 kshark.HprofRecordTag)
+  (r15v0 kshark.HprofRecordTag)
+  (r1v18 kshark.HprofRecordTag)
+  (r2v4 kshark.HprofRecordTag)
+  (r3v4 kshark.HprofRecordTag)
+  (r4v3 kshark.HprofRecordTag)
+  (r5v3 kshark.HprofRecordTag)
+  (r6v4 kshark.HprofRecordTag)
+  (r7v4 kshark.HprofRecordTag)
+  (r8v4 kshark.HprofRecordTag)
+  (r9v9 kshark.HprofRecordTag)
+  (r10v4 kshark.HprofRecordTag)
+  (r1v20 kshark.HprofRecordTag)
+  (r2v6 kshark.HprofRecordTag)
+ A[WRAPPED] (LINE:462) elemType: kshark.HprofRecordTag)
+ STATIC call: java.util.EnumSet.of(java.lang.Enum, java.lang.Enum[]):java.util.EnumSet (LINE:466)
+	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+	at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
+	at jadx.core.utils.InsnRemover$$ExternalSyntheticLambda5.accept(D8$$SyntheticClass:0)
+	at java.util.ArrayList.forEach(ArrayList.java:1621)
+	at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
+	at jadx.core.utils.InsnRemover.removeAllAndUnbind(InsnRemover.java:257)
+	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
+	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
+ */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public final class HprofRecordTag {
+    STRING_IN_UTF8(1),
+    LOAD_CLASS(2),
+    UNLOAD_CLASS(3),
+    STACK_FRAME(4),
+    STACK_TRACE(5),
+    ALLOC_SITES(6),
+    HEAP_SUMMARY(7),
+    START_THREAD(10),
+    END_THREAD(11),
+    HEAP_DUMP(12),
+    HEAP_DUMP_SEGMENT(28),
+    HEAP_DUMP_END(44),
+    CPU_SAMPLES(13),
+    CONTROL_SETTINGS(14),
+    ROOT_UNKNOWN(255),
+    ROOT_JNI_GLOBAL(1),
+    ROOT_JNI_LOCAL(2),
+    ROOT_JAVA_FRAME(3),
+    ROOT_NATIVE_STACK(4),
+    ROOT_STICKY_CLASS(5),
+    ROOT_THREAD_BLOCK(6),
+    ROOT_MONITOR_USED(7),
+    ROOT_THREAD_OBJECT(8),
+    HEAP_DUMP_INFO(254),
+    ROOT_INTERNED_STRING(137),
+    ROOT_FINALIZING(138),
+    ROOT_DEBUGGER(139),
+    ROOT_REFERENCE_CLEANUP(140),
+    ROOT_VM_INTERNAL(141),
+    ROOT_JNI_MONITOR(142),
+    ROOT_UNREACHABLE(144),
+    PRIMITIVE_ARRAY_NODATA(195),
+    CLASS_DUMP(32),
+    INSTANCE_DUMP(33),
+    OBJECT_ARRAY_DUMP(34),
+    PRIMITIVE_ARRAY_DUMP(35);
+
+    private static final EnumSet<HprofRecordTag> rootTags;
+    private final int tag;
+    private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(values());
+    public static final C٠٩٧٩ Companion = new C٠٩٧٩();
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    static {
+        EnumSet<HprofRecordTag> enumSetOf = EnumSet.of(new HprofRecordTag(255), new HprofRecordTag[]{new HprofRecordTag(1), new HprofRecordTag(2), new HprofRecordTag(3), new HprofRecordTag(4), new HprofRecordTag(5), new HprofRecordTag(6), new HprofRecordTag(7), new HprofRecordTag(8), new HprofRecordTag(137), new HprofRecordTag(138), new HprofRecordTag(139), new HprofRecordTag(140), new HprofRecordTag(141), new HprofRecordTag(142), new HprofRecordTag(144)});
+        Intrinsics.checkNotNullExpressionValue(enumSetOf, "of(...)");
+        rootTags = enumSetOf;
+    }
+
+    private HprofRecordTag(int i) {
+        super(str, i);
+        this.tag = i;
+    }
+
+    public static InterfaceC٠٣٩٨ getEntries() {
+        return $ENTRIES;
+    }
+
+    public static HprofRecordTag valueOf(String str) {
+        return (HprofRecordTag) Enum.valueOf(HprofRecordTag.class, str);
+    }
+
+    public static HprofRecordTag[] values() {
+        return (HprofRecordTag[]) $VALUES.clone();
+    }
+
+    public final int getTag() {
+        return this.tag;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/HprofVersion.java
+// ============================================================================
+package kshark;
+
+import kotlin.Metadata;
+import kotlin.enums.AbstractC٠٤٠٠;
+import kotlin.enums.InterfaceC٠٣٩٨;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public enum HprofVersion {
+    JDK1_2_BETA3("JAVA PROFILE 1.0"),
+    JDK1_2_BETA4("JAVA PROFILE 1.0.1"),
+    JDK_6("JAVA PROFILE 1.0.2"),
+    ANDROID("JAVA PROFILE 1.0.3");
+
+    private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(values());
+    private final String versionString;
+
+    HprofVersion(String str) {
+        this.versionString = str;
+    }
+
+    public static InterfaceC٠٣٩٨ getEntries() {
+        return $ENTRIES;
+    }
+
+    public final String getVersionString() {
+        return this.versionString;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/InterfaceC٠٩١٨.java
+// ============================================================================
+package kshark;
+
+/* JADX INFO: renamed from: kshark.ऌझअच, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public interface InterfaceC٠٩١٨ {
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/InterfaceC٠٩٢٩.java
+// ============================================================================
+package kshark;
+
+/* JADX INFO: renamed from: kshark.ओयॿऒ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public interface InterfaceC٠٩٢٩ {
+    void d(String str);
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/InterfaceC٠٩٤٤.java
+// ============================================================================
+package kshark;
+
+/* JADX INFO: renamed from: kshark.झयतॶ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public interface InterfaceC٠٩٤٤ {
+    void inspect(C٠٩٩٦ r1);
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/InterfaceC٠٩٨٠.java
+// ============================================================================
+package kshark;
+
+/* JADX INFO: renamed from: kshark.शञयढ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+public interface InterfaceC٠٩٨٠ {
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    void mo١٩٧٣(HprofRecordTag hprofRecordTag, long j, C٠٩٨٤ r4);
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/Leak.java
+// ============================================================================
+package kshark;
+
+import java.io.Serializable;
+import java.util.Iterator;
+import java.util.List;
+import kotlin.Metadata;
+import kotlin.collections.CollectionsKt;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public abstract class Leak implements Serializable {
+    public static final C٠٩٥٦ Companion = new C٠٩٥٦();
+    private static final long serialVersionUID = -2287572510360910916L;
+
+    public /* synthetic */ Leak(DefaultConstructorMarker defaultConstructorMarker) {
+        this();
+    }
+
+    public abstract List<LeakTrace> getLeakTraces();
+
+    public abstract String getShortDescription();
+
+    public abstract String getSignature();
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final Integer getTotalRetainedHeapByteSize() throws NullPointerException {
+        if (((LeakTrace) CollectionsKt.m٧٨٤(getLeakTraces())).getRetainedHeapByteSize() == null) {
+            return null;
+        }
+        Iterator it = getLeakTraces().iterator();
+        int iIntValue = 0;
+        while (it.hasNext()) {
+            Integer retainedHeapByteSize = ((LeakTrace) it.next()).getRetainedHeapByteSize();
+            Intrinsics.m٩٤٨(retainedHeapByteSize);
+            iIntValue += retainedHeapByteSize.intValue();
+        }
+        return Integer.valueOf(iIntValue);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final Integer getTotalRetainedObjectCount() throws NullPointerException {
+        if (((LeakTrace) CollectionsKt.m٧٨٤(getLeakTraces())).getRetainedObjectCount() == null) {
+            return null;
+        }
+        Iterator it = getLeakTraces().iterator();
+        int iIntValue = 0;
+        while (it.hasNext()) {
+            Integer retainedObjectCount = ((LeakTrace) it.next()).getRetainedObjectCount();
+            Intrinsics.m٩٤٨(retainedObjectCount);
+            iIntValue += retainedObjectCount.intValue();
+        }
+        return Integer.valueOf(iIntValue);
+    }
+
+    public String toString() {
+        String str;
+        StringBuilder sb = new StringBuilder();
+        String str2 = "";
+        if (getTotalRetainedHeapByteSize() != null) {
+            str = getTotalRetainedHeapByteSize() + " bytes retained by leaking objects\n";
+        } else {
+            str = "";
+        }
+        sb.append(str);
+        if (getLeakTraces().size() > 1) {
+            str2 = "Displaying only 1 leak trace out of " + getLeakTraces().size() + " with the same signature\n";
+        }
+        sb.append(str2);
+        sb.append("Signature: ");
+        sb.append(getSignature());
+        sb.append('\n');
+        sb.append(CollectionsKt.m٧٨٤(getLeakTraces()));
+        return sb.toString();
+    }
+
+    private Leak() {
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/LeakNodeStatus.java
+// ============================================================================
+package kshark;
+
+import kotlin.Metadata;
+import kotlin.enums.AbstractC٠٤٠٠;
+import kotlin.enums.InterfaceC٠٣٩٨;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public enum LeakNodeStatus {
+    NOT_LEAKING,
+    LEAKING,
+    UNKNOWN;
+
+    private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(values());
+
+    public static InterfaceC٠٣٩٨ getEntries() {
+        return $ENTRIES;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/LeakReference.java
+// ============================================================================
+package kshark;
+
+import java.io.Serializable;
+import kotlin.Metadata;
+import kotlin.NoWhenBranchMatchedException;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public final class LeakReference implements Serializable {
+    public static final C٠٩٩٠ Companion = new C٠٩٩٠();
+    private static final long serialVersionUID = 2028550902155599651L;
+    private final String name;
+    private final LeakTraceElement.Type type;
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final LeakTraceReference fromV20(LeakTraceObject originObject) throws NullPointerException {
+        LeakTraceReference.ReferenceType referenceType;
+        Intrinsics.checkNotNullParameter(originObject, "originObject");
+        LeakTraceElement.Type type = this.type;
+        Intrinsics.m٩٤٨(type);
+        int i = AbstractC٠٩١٧.f١٦٣٩[type.ordinal()];
+        if (i == 1) {
+            referenceType = LeakTraceReference.ReferenceType.INSTANCE_FIELD;
+        } else if (i == 2) {
+            referenceType = LeakTraceReference.ReferenceType.STATIC_FIELD;
+        } else if (i == 3) {
+            referenceType = LeakTraceReference.ReferenceType.LOCAL;
+        } else {
+            if (i != 4) {
+                throw new NoWhenBranchMatchedException();
+            }
+            referenceType = LeakTraceReference.ReferenceType.ARRAY_ENTRY;
+        }
+        String className = originObject.getClassName();
+        String str = this.name;
+        Intrinsics.m٩٤٨(str);
+        return new LeakTraceReference(originObject, referenceType, className, str);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/LeakTrace.java
+// ============================================================================
+package kshark;
+
+import com.tongdaxing.xchat_framework.im.ping.C٠٠٢٢;
+import com.tongdaxing.xchat_framework.util.util.StringUtils;
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+import kotlin.Metadata;
+import kotlin.collections.CollectionsKt;
+import kotlin.collections.C٠٣٤٥;
+import kotlin.collections.C٠٣٥٣;
+import kotlin.collections.C٠٣٦٦;
+import kotlin.collections.C٠٣٨٠;
+import kotlin.collections.EmptyList;
+import kotlin.enums.AbstractC٠٤٠٠;
+import kotlin.enums.InterfaceC٠٣٩٨;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.sequences.C٠٤٧٧;
+import kotlin.sequences.C٠٤٨١;
+import kotlin.sequences.C٠٤٨٤;
+import kotlin.sequences.Sequence;
+import kotlin.text.C٠٥٠٢;
+import kotlin.text.C٠٥٢٦;
+import kotlin.text.StringsKt;
+import kshark.internal.AbstractC٠٩٠٢;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public final class LeakTrace implements Serializable {
+    public static final C٠٩٦٤ Companion = new C٠٩٦٤();
+    public static final char ZERO_WIDTH_SPACE = 8203;
+    private static final long serialVersionUID = -6315725584154386429L;
+    private final List<LeakTraceElement> elements;
+    private final GcRootType gcRootType;
+    private final LeakTraceObject leakingObject;
+    private final List<LeakTraceReference> referencePath;
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public enum GcRootType {
+        JNI_GLOBAL("Global variable in native code"),
+        JNI_LOCAL("Local variable in native code"),
+        JAVA_FRAME("Java local variable"),
+        NATIVE_STACK("Input or output parameters in native code"),
+        STICKY_CLASS("System class"),
+        THREAD_BLOCK("Thread block"),
+        MONITOR_USED("Monitor (anything that called the wait() or notify() methods, or that is synchronized.)"),
+        THREAD_OBJECT("Thread object"),
+        JNI_MONITOR("Root JNI monitor");
+
+        private final String description;
+        private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(values());
+        public static final C٠٩٧١ Companion = new C٠٩٧١();
+
+        GcRootType(String str) {
+            this.description = str;
+        }
+
+        public static InterfaceC٠٣٩٨ getEntries() {
+            return $ENTRIES;
+        }
+
+        public final String getDescription() {
+            return this.description;
+        }
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public LeakTrace(GcRootType gcRootType, List<LeakTraceReference> referencePath, LeakTraceObject leakingObject) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(gcRootType, "gcRootType");
+        Intrinsics.checkNotNullParameter(referencePath, "referencePath");
+        Intrinsics.checkNotNullParameter(leakingObject, "leakingObject");
+        this.gcRootType = gcRootType;
+        this.referencePath = referencePath;
+        this.leakingObject = leakingObject;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public static final CharSequence _get_signature_$lambda$7(LeakTraceReference element) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(element, "element");
+        return element.getOriginObject().getClassName() + element.getReferenceGenericName();
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public static final boolean _get_suspectReferenceSubpath_$lambda$6(LeakTrace leakTrace, int i, LeakTraceReference leakTraceReference) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(leakTraceReference, "<unused var>");
+        return leakTrace.referencePathElementIsSuspect(i);
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public static /* synthetic */ LeakTrace copy$default(LeakTrace leakTrace, GcRootType gcRootType, List list, LeakTraceObject leakTraceObject, int i, Object obj) {
+        if ((i & 1) != 0) {
+            gcRootType = leakTrace.gcRootType;
+        }
+        if ((i & 2) != 0) {
+            list = leakTrace.referencePath;
+        }
+        if ((i & 4) != 0) {
+            leakTraceObject = leakTrace.leakingObject;
+        }
+        return leakTrace.copy(gcRootType, list, leakTraceObject);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    private final String leakTraceAsString(boolean z) throws NullPointerException {
+        String str;
+        String string = C٠٥٢٦.m١١١٦("\n        ┬───\n        │ GC Root: " + this.gcRootType.getDescription() + "\n        │\n      ");
+        int i = 0;
+        for (Object obj : this.referencePath) {
+            int i2 = i + 1;
+            if (i < 0) {
+                C٠٣٥٣.m٨٢٣();
+                throw null;
+            }
+            LeakTraceReference leakTraceReference = (LeakTraceReference) obj;
+            LeakTraceObject originObject = leakTraceReference.getOriginObject();
+            StringBuilder sb = com.netease.nimlib.abtest.ईॽॺड.ॺटॸऎ(string + '\n');
+            sb.append(originObject.toString$shark("├─ ", "│    ", z, (i == 0 && this.gcRootType == GcRootType.JAVA_FRAME) ? "thread" : originObject.getTypeName()));
+            StringBuilder sb2 = com.netease.nimlib.abtest.ईॽॺड.ॺटॸऎ(sb.toString());
+            Companion.getClass();
+            String str2 = "    ↓" + (leakTraceReference.getReferenceType() == LeakTraceReference.ReferenceType.STATIC_FIELD ? " static" : "") + ' ' + leakTraceReference.getOwningClassSimpleName() + '.' + leakTraceReference.getReferenceDisplayName();
+            if (z && referencePathElementIsSuspect(i)) {
+                int i3 = StringsKt.m١٠٦٨(str2, '.', 0, 6) + 1;
+                str = androidx.viewpager.widget.षग़य़ख.ॿशऔठ("\n│", str2, "\n│", C٠٥٠٢.m١٠٩١(i3, StringUtils.SPACE), C٠٥٠٢.m١٠٩١(str2.length() - i3, "~"));
+            } else {
+                str = com.netease.nimlib.abtest.ईॽॺड.रझॵऋ("\n│", str2);
+            }
+            sb2.append(str);
+            string = sb2.toString();
+            i = i2;
+        }
+        StringBuilder sb3 = com.netease.nimlib.abtest.ईॽॺड.ॺटॸऎ(string + '\n');
+        sb3.append(LeakTraceObject.toString$shark$default(this.leakingObject, "╰→ ", "\u200b     ", z, null, 8, null));
+        return sb3.toString();
+    }
+
+    public final GcRootType component1() {
+        return this.gcRootType;
+    }
+
+    public final List<LeakTraceReference> component2() {
+        return this.referencePath;
+    }
+
+    public final LeakTraceObject component3() {
+        return this.leakingObject;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final LeakTrace copy(GcRootType gcRootType, List<LeakTraceReference> referencePath, LeakTraceObject leakingObject) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(gcRootType, "gcRootType");
+        Intrinsics.checkNotNullParameter(referencePath, "referencePath");
+        Intrinsics.checkNotNullParameter(leakingObject, "leakingObject");
+        return new LeakTrace(gcRootType, referencePath, leakingObject);
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof LeakTrace)) {
+            return false;
+        }
+        LeakTrace leakTrace = (LeakTrace) obj;
+        return this.gcRootType == leakTrace.gcRootType && Intrinsics.m٩٤٦(this.referencePath, leakTrace.referencePath) && Intrinsics.m٩٤٦(this.leakingObject, leakTrace.leakingObject);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final LeakTrace fromV20$shark(Integer num) throws NullPointerException {
+        EmptyList emptyList;
+        List<LeakTraceElement> list = this.elements;
+        Intrinsics.m٩٤٨(list);
+        GcRootType gcRootTypeGcRootTypeFromV20 = ((LeakTraceElement) CollectionsKt.m٧٨٤(list)).gcRootTypeFromV20();
+        if (this.elements.isEmpty()) {
+            emptyList = EmptyList.INSTANCE;
+        } else {
+            List<LeakTraceElement> list2 = this.elements;
+            List listSubList = list2.subList(0, C٠٣٥٣.m٨٢٠(list2) - 1);
+            EmptyList arrayList = new ArrayList(C٠٣٨٠.m٨٨٤(listSubList, 10));
+            Iterator it = listSubList.iterator();
+            while (it.hasNext()) {
+                arrayList.add(((LeakTraceElement) it.next()).referencePathElementFromV20());
+            }
+            emptyList = arrayList;
+        }
+        return new LeakTrace(gcRootTypeGcRootTypeFromV20, emptyList, ((LeakTraceElement) CollectionsKt.m٧٧٣(this.elements)).originObjectFromV20());
+    }
+
+    public final GcRootType getGcRootType() {
+        return this.gcRootType;
+    }
+
+    public final LeakTraceObject getLeakingObject() {
+        return this.leakingObject;
+    }
+
+    public final List<LeakTraceReference> getReferencePath() {
+        return this.referencePath;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final Integer getRetainedHeapByteSize() throws NullPointerException {
+        List list = C٠٣٤٥.m٨١٣(this.leakingObject);
+        List<LeakTraceReference> list2 = this.referencePath;
+        ArrayList arrayList = new ArrayList(C٠٣٨٠.m٨٨٤(list2, 10));
+        Iterator it = list2.iterator();
+        while (it.hasNext()) {
+            arrayList.add(((LeakTraceReference) it.next()).getOriginObject());
+        }
+        ArrayList arrayList2 = CollectionsKt.m٧٨٥(list, arrayList);
+        ArrayList arrayList3 = new ArrayList();
+        int size = arrayList2.size();
+        int i = 0;
+        int i2 = 0;
+        while (i2 < size) {
+            Object obj = arrayList2.get(i2);
+            i2++;
+            if (((LeakTraceObject) obj).getLeakingStatus() == LeakTraceObject.LeakingStatus.LEAKING) {
+                arrayList3.add(obj);
+            }
+        }
+        ArrayList arrayList4 = new ArrayList();
+        int size2 = arrayList3.size();
+        while (i < size2) {
+            Object obj2 = arrayList3.get(i);
+            i++;
+            Integer retainedHeapByteSize = ((LeakTraceObject) obj2).getRetainedHeapByteSize();
+            if (retainedHeapByteSize != null) {
+                arrayList4.add(retainedHeapByteSize);
+            }
+        }
+        return CollectionsKt.m٧٩٥(arrayList4);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final Integer getRetainedObjectCount() throws NullPointerException {
+        List list = C٠٣٤٥.m٨١٣(this.leakingObject);
+        List<LeakTraceReference> list2 = this.referencePath;
+        ArrayList arrayList = new ArrayList(C٠٣٨٠.m٨٨٤(list2, 10));
+        Iterator it = list2.iterator();
+        while (it.hasNext()) {
+            arrayList.add(((LeakTraceReference) it.next()).getOriginObject());
+        }
+        ArrayList arrayList2 = CollectionsKt.m٧٨٥(list, arrayList);
+        ArrayList arrayList3 = new ArrayList();
+        int size = arrayList2.size();
+        int i = 0;
+        int i2 = 0;
+        while (i2 < size) {
+            Object obj = arrayList2.get(i2);
+            i2++;
+            if (((LeakTraceObject) obj).getLeakingStatus() == LeakTraceObject.LeakingStatus.LEAKING) {
+                arrayList3.add(obj);
+            }
+        }
+        ArrayList arrayList4 = new ArrayList();
+        int size2 = arrayList3.size();
+        while (i < size2) {
+            Object obj2 = arrayList3.get(i);
+            i++;
+            Integer retainedObjectCount = ((LeakTraceObject) obj2).getRetainedObjectCount();
+            if (retainedObjectCount != null) {
+                arrayList4.add(retainedObjectCount);
+            }
+        }
+        return CollectionsKt.m٧٩٥(arrayList4);
+    }
+
+    public final String getSignature() {
+        return AbstractC٠٩٠٢.m١٩٠٣(C٠٤٨١.m١٠٣٥(getSuspectReferenceSubpath(), "", new C٠٩٤٩(3), 30));
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final Sequence<LeakTraceReference> getSuspectReferenceSubpath() throws NullPointerException {
+        C٠٣٦٦ r0 = CollectionsKt.m٧٨٧(this.referencePath);
+        C٠٩٧٤ predicate = new C٠٩٧٤(1, this);
+        Intrinsics.checkNotNullParameter(r0, "<this>");
+        Intrinsics.checkNotNullParameter(predicate, "predicate");
+        return new C٠٤٨٤(new C٠٤٧٧(new C٠٣٦٦(r0), true, new androidx.room.ड़ॴतॿ(predicate, 18)), new C٠٠٢٢(8));
+    }
+
+    public int hashCode() {
+        return this.leakingObject.hashCode() + ((this.referencePath.hashCode() + (this.gcRootType.hashCode() * 31)) * 31);
+    }
+
+    public final boolean referencePathElementIsSuspect(int i) {
+        int i2 = AbstractC٠٩١٠.f١٦٣١[((LeakTraceReference) this.referencePath.get(i)).getOriginObject().getLeakingStatus().ordinal()];
+        if (i2 != 1) {
+            if (i2 != 2) {
+                return false;
+            }
+            if (i != C٠٣٥٣.m٨٢٠(this.referencePath) && ((LeakTraceReference) this.referencePath.get(i + 1)).getOriginObject().getLeakingStatus() == LeakTraceObject.LeakingStatus.NOT_LEAKING) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    public final String toSimplePathString() {
+        return leakTraceAsString(false);
+    }
+
+    public String toString() {
+        return leakTraceAsString(true);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/LeakTraceElement.java
+// ============================================================================
+package kshark;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.NoSuchElementException;
+import java.util.Set;
+import kotlin.Metadata;
+import kotlin.NoWhenBranchMatchedException;
+import kotlin.collections.CollectionsKt;
+import kotlin.enums.AbstractC٠٤٠٠;
+import kotlin.enums.InterfaceC٠٣٩٨;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.text.C٠٥٠٢;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public final class LeakTraceElement implements Serializable {
+    public static final C١٠١٠ Companion = new C١٠١٠();
+    private static final long serialVersionUID = -6795139831875582552L;
+    private final String className;
+    private final Holder holder;
+    private final Set<String> labels;
+    private final LeakNodeStatus leakStatus;
+    private final String leakStatusReason;
+    private final LeakReference reference;
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public enum Holder {
+        OBJECT,
+        CLASS,
+        THREAD,
+        ARRAY;
+
+        private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(values());
+
+        public static InterfaceC٠٣٩٨ getEntries() {
+            return $ENTRIES;
+        }
+    }
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public enum Type {
+        INSTANCE_FIELD,
+        STATIC_FIELD,
+        LOCAL,
+        ARRAY_ENTRY;
+
+        private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(values());
+
+        public static InterfaceC٠٣٩٨ getEntries() {
+            return $ENTRIES;
+        }
+    }
+
+    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
+    public final LeakTrace.GcRootType gcRootTypeFromV20() {
+        Set<String> set = this.labels;
+        Intrinsics.m٩٤٨(set);
+        for (String str : set) {
+            if (C٠٥٠٢.m١٠٨٩(str, "GC Root: ", false)) {
+                String strSubstring = str.substring(9);
+                Intrinsics.checkNotNullExpressionValue(strSubstring, "substring(...)");
+                switch (strSubstring.hashCode()) {
+                    case -2079721942:
+                        if (strSubstring.equals("Local variable in native code")) {
+                            return LeakTrace.GcRootType.JNI_LOCAL;
+                        }
+                        break;
+                    case -1999641497:
+                        if (strSubstring.equals("System class")) {
+                            return LeakTrace.GcRootType.STICKY_CLASS;
+                        }
+                        break;
+                    case -1923413225:
+                        if (strSubstring.equals("Thread block")) {
+                            return LeakTrace.GcRootType.THREAD_BLOCK;
+                        }
+                        break;
+                    case -1533473118:
+                        if (strSubstring.equals("Global variable in native code")) {
+                            return LeakTrace.GcRootType.JNI_GLOBAL;
+                        }
+                        break;
+                    case -119811687:
+                        if (strSubstring.equals("Input or output parameters in native code")) {
+                            return LeakTrace.GcRootType.NATIVE_STACK;
+                        }
+                        break;
+                    case 866528757:
+                        if (strSubstring.equals("Thread object")) {
+                            return LeakTrace.GcRootType.THREAD_OBJECT;
+                        }
+                        break;
+                    case 896553377:
+                        if (strSubstring.equals("Root JNI monitor")) {
+                            return LeakTrace.GcRootType.JNI_MONITOR;
+                        }
+                        break;
+                    case 911186223:
+                        if (strSubstring.equals("Java local variable")) {
+                            return LeakTrace.GcRootType.JAVA_FRAME;
+                        }
+                        break;
+                    case 1262795697:
+                        if (strSubstring.equals("Monitor (anything that called the wait() or notify() methods, or that is synchronized.)")) {
+                            return LeakTrace.GcRootType.MONITOR_USED;
+                        }
+                        break;
+                }
+                throw new IllegalStateException("Unexpected gc root label ".concat(strSubstring));
+            }
+        }
+        throw new NoSuchElementException("Collection contains no element matching the predicate.");
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final LeakTraceObject originObjectFromV20() throws NullPointerException {
+        LeakTraceObject.ObjectType objectType;
+        LeakTraceObject.LeakingStatus leakingStatus;
+        Holder holder = this.holder;
+        Intrinsics.m٩٤٨(holder);
+        int i = AbstractC٠٩٦٢.f١٦٨٩[holder.ordinal()];
+        if (i == 1) {
+            objectType = LeakTraceObject.ObjectType.INSTANCE;
+        } else if (i == 2) {
+            objectType = LeakTraceObject.ObjectType.CLASS;
+        } else if (i == 3) {
+            objectType = LeakTraceObject.ObjectType.INSTANCE;
+        } else {
+            if (i != 4) {
+                throw new NoWhenBranchMatchedException();
+            }
+            objectType = LeakTraceObject.ObjectType.ARRAY;
+        }
+        LeakTraceObject.ObjectType objectType2 = objectType;
+        String str = this.className;
+        Intrinsics.m٩٤٨(str);
+        Set<String> set = this.labels;
+        Intrinsics.m٩٤٨(set);
+        ArrayList arrayList = new ArrayList();
+        for (Object obj : set) {
+            if (!C٠٥٠٢.m١٠٨٩((String) obj, "GC Root: ", false)) {
+                arrayList.add(obj);
+            }
+        }
+        Set set2 = CollectionsKt.m٧٨٠(arrayList);
+        LeakNodeStatus leakNodeStatus = this.leakStatus;
+        Intrinsics.m٩٤٨(leakNodeStatus);
+        int i2 = AbstractC٠٩٦٢.f١٦٩٠[leakNodeStatus.ordinal()];
+        if (i2 == 1) {
+            leakingStatus = LeakTraceObject.LeakingStatus.NOT_LEAKING;
+        } else if (i2 == 2) {
+            leakingStatus = LeakTraceObject.LeakingStatus.LEAKING;
+        } else {
+            if (i2 != 3) {
+                throw new NoWhenBranchMatchedException();
+            }
+            leakingStatus = LeakTraceObject.LeakingStatus.UNKNOWN;
+        }
+        LeakTraceObject.LeakingStatus leakingStatus2 = leakingStatus;
+        String str2 = this.leakStatusReason;
+        Intrinsics.m٩٤٨(str2);
+        return new LeakTraceObject(0L, objectType2, str, set2, leakingStatus2, str2, null, null);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final LeakTraceReference referencePathElementFromV20() throws NullPointerException {
+        LeakReference leakReference = this.reference;
+        Intrinsics.m٩٤٨(leakReference);
+        return leakReference.fromV20(originObjectFromV20());
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/LeakTraceObject.java
+// ============================================================================
+package kshark;
+
+import java.io.Serializable;
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.Locale;
+import java.util.Set;
+import kotlin.Metadata;
+import kotlin.NoWhenBranchMatchedException;
+import kotlin.enums.AbstractC٠٤٠٠;
+import kotlin.enums.InterfaceC٠٣٩٨;
+import kotlin.jvm.internal.Intrinsics;
+import kshark.internal.AbstractC٠٩٠٢;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public final class LeakTraceObject implements Serializable {
+    public static final C١٠٠٦ Companion = new C١٠٠٦();
+    private static final long serialVersionUID = -3616216391305196341L;
+    private final String className;
+    private final Set<String> labels;
+    private final LeakingStatus leakingStatus;
+    private String leakingStatusReason;
+    private final long objectId;
+    private final Integer retainedHeapByteSize;
+    private final Integer retainedObjectCount;
+    private final ObjectType type;
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public enum LeakingStatus {
+        NOT_LEAKING,
+        LEAKING,
+        UNKNOWN;
+
+        private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(values());
+
+        public static InterfaceC٠٣٩٨ getEntries() {
+            return $ENTRIES;
+        }
+    }
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public enum ObjectType {
+        CLASS,
+        ARRAY,
+        INSTANCE;
+
+        private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(values());
+
+        public static InterfaceC٠٣٩٨ getEntries() {
+            return $ENTRIES;
+        }
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public LeakTraceObject(long j, ObjectType type, String className, Set<String> labels, LeakingStatus leakingStatus, String leakingStatusReason, Integer num, Integer num2) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(type, "type");
+        Intrinsics.checkNotNullParameter(className, "className");
+        Intrinsics.checkNotNullParameter(labels, "labels");
+        Intrinsics.checkNotNullParameter(leakingStatus, "leakingStatus");
+        Intrinsics.checkNotNullParameter(leakingStatusReason, "leakingStatusReason");
+        this.objectId = j;
+        this.type = type;
+        this.className = className;
+        this.labels = labels;
+        this.leakingStatus = leakingStatus;
+        this.leakingStatusReason = leakingStatusReason;
+        this.retainedHeapByteSize = num;
+        this.retainedObjectCount = num2;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public static /* synthetic */ LeakTraceObject copy$default(LeakTraceObject leakTraceObject, long j, ObjectType objectType, String str, Set set, LeakingStatus leakingStatus, String str2, Integer num, Integer num2, int i, Object obj) {
+        if ((i & 1) != 0) {
+            j = leakTraceObject.objectId;
+        }
+        long j2 = j;
+        if ((i & 2) != 0) {
+            objectType = leakTraceObject.type;
+        }
+        ObjectType objectType2 = objectType;
+        if ((i & 4) != 0) {
+            str = leakTraceObject.className;
+        }
+        String str3 = str;
+        if ((i & 8) != 0) {
+            set = leakTraceObject.labels;
+        }
+        return leakTraceObject.copy(j2, objectType2, str3, set, (i & 16) != 0 ? leakTraceObject.leakingStatus : leakingStatus, (i & 32) != 0 ? leakTraceObject.leakingStatusReason : str2, (i & 64) != 0 ? leakTraceObject.retainedHeapByteSize : num, (i & 128) != 0 ? leakTraceObject.retainedObjectCount : num2);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public static /* synthetic */ String toString$shark$default(LeakTraceObject leakTraceObject, String str, String str2, boolean z, String str3, int i, Object obj) throws NullPointerException {
+        if ((i & 8) != 0) {
+            str3 = leakTraceObject.getTypeName();
+        }
+        return leakTraceObject.toString$shark(str, str2, z, str3);
+    }
+
+    public final long component1() {
+        return this.objectId;
+    }
+
+    public final ObjectType component2() {
+        return this.type;
+    }
+
+    public final String component3() {
+        return this.className;
+    }
+
+    public final Set<String> component4() {
+        return this.labels;
+    }
+
+    public final LeakingStatus component5() {
+        return this.leakingStatus;
+    }
+
+    public final String component6() {
+        return this.leakingStatusReason;
+    }
+
+    public final Integer component7() {
+        return this.retainedHeapByteSize;
+    }
+
+    public final Integer component8() {
+        return this.retainedObjectCount;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final LeakTraceObject copy(long j, ObjectType type, String className, Set<String> labels, LeakingStatus leakingStatus, String leakingStatusReason, Integer num, Integer num2) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(type, "type");
+        Intrinsics.checkNotNullParameter(className, "className");
+        Intrinsics.checkNotNullParameter(labels, "labels");
+        Intrinsics.checkNotNullParameter(leakingStatus, "leakingStatus");
+        Intrinsics.checkNotNullParameter(leakingStatusReason, "leakingStatusReason");
+        return new LeakTraceObject(j, type, className, labels, leakingStatus, leakingStatusReason, num, num2);
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof LeakTraceObject)) {
+            return false;
+        }
+        LeakTraceObject leakTraceObject = (LeakTraceObject) obj;
+        return this.objectId == leakTraceObject.objectId && this.type == leakTraceObject.type && Intrinsics.m٩٤٦(this.className, leakTraceObject.className) && Intrinsics.m٩٤٦(this.labels, leakTraceObject.labels) && this.leakingStatus == leakTraceObject.leakingStatus && Intrinsics.m٩٤٦(this.leakingStatusReason, leakTraceObject.leakingStatusReason) && Intrinsics.m٩٤٦(this.retainedHeapByteSize, leakTraceObject.retainedHeapByteSize) && Intrinsics.m٩٤٦(this.retainedObjectCount, leakTraceObject.retainedObjectCount);
+    }
+
+    public final String getClassName() {
+        return this.className;
+    }
+
+    public final String getClassSimpleName() {
+        return AbstractC٠٩٠٢.m١٩٠٤(this.className);
+    }
+
+    public final Set<String> getLabels() {
+        return this.labels;
+    }
+
+    public final LeakingStatus getLeakingStatus() {
+        return this.leakingStatus;
+    }
+
+    public final String getLeakingStatusReason() {
+        return this.leakingStatusReason;
+    }
+
+    public final long getObjectId() {
+        return this.objectId;
+    }
+
+    public final Integer getRetainedHeapByteSize() {
+        return this.retainedHeapByteSize;
+    }
+
+    public final Integer getRetainedObjectCount() {
+        return this.retainedObjectCount;
+    }
+
+    public final ObjectType getType() {
+        return this.type;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final String getTypeName() throws NullPointerException {
+        String strName = this.type.name();
+        Locale US = Locale.US;
+        Intrinsics.checkNotNullExpressionValue(US, "US");
+        String lowerCase = strName.toLowerCase(US);
+        Intrinsics.checkNotNullExpressionValue(lowerCase, "toLowerCase(...)");
+        return lowerCase;
+    }
+
+    public int hashCode() {
+        int i = android.support.v4.media.session.इॡॵग.ञड़ख़ॡ((this.leakingStatus.hashCode() + ((this.labels.hashCode() + android.support.v4.media.session.इॡॵग.ञड़ख़ॡ((this.type.hashCode() + (Long.hashCode(this.objectId) * 31)) * 31, 31, this.className)) * 31)) * 31, 31, this.leakingStatusReason);
+        Integer num = this.retainedHeapByteSize;
+        int iHashCode = (i + (num == null ? 0 : num.hashCode())) * 31;
+        Integer num2 = this.retainedObjectCount;
+        return iHashCode + (num2 != null ? num2.hashCode() : 0);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final void setLeakingStatusReason(String str) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(str, "<set-?>");
+        this.leakingStatusReason = str;
+    }
+
+    public String toString() {
+        return toString$shark$default(this, "", "\u200b  ", true, null, 8, null);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final String toString$shark(String firstLinePrefix, String additionalLinesPrefix, boolean z, String typeName) throws NullPointerException {
+        String str;
+        String str2;
+        Intrinsics.checkNotNullParameter(firstLinePrefix, "firstLinePrefix");
+        Intrinsics.checkNotNullParameter(additionalLinesPrefix, "additionalLinesPrefix");
+        Intrinsics.checkNotNullParameter(typeName, "typeName");
+        int i = AbstractC٠٩٥٩.f١٦٨٦[this.leakingStatus.ordinal()];
+        if (i == 1) {
+            str = "UNKNOWN";
+        } else if (i == 2) {
+            str = androidx.viewpager.widget.षग़य़ख.छकवध(new StringBuilder("NO ("), this.leakingStatusReason, ')');
+        } else {
+            if (i != 3) {
+                throw new NoWhenBranchMatchedException();
+            }
+            str = androidx.viewpager.widget.षग़य़ख.छकवध(new StringBuilder("YES ("), this.leakingStatusReason, ')');
+        }
+        String str3 = "" + firstLinePrefix + this.className + ' ' + typeName;
+        if (z) {
+            str3 = str3 + '\n' + additionalLinesPrefix + "Leaking: " + str;
+        }
+        Integer num = this.retainedHeapByteSize;
+        if (num != null) {
+            C١٠٠٦ r0 = Companion;
+            long jIntValue = num.intValue();
+            r0.getClass();
+            if (jIntValue < 1000) {
+                str2 = jIntValue + " B";
+            } else {
+                double d = jIntValue;
+                double d2 = 1000;
+                int iLog = (int) (Math.log(d) / Math.log(d2));
+                str2 = String.format("%.1f %sB", Arrays.copyOf(new Object[]{Double.valueOf(d / Math.pow(d2, iLog)), Character.valueOf("kMGTPE".charAt(iLog - 1))}, 2));
+                Intrinsics.checkNotNullExpressionValue(str2, "format(...)");
+            }
+            str3 = str3 + '\n' + additionalLinesPrefix + "Retaining " + str2 + " in " + this.retainedObjectCount + " objects";
+        }
+        Iterator it = this.labels.iterator();
+        while (it.hasNext()) {
+            str3 = str3 + '\n' + additionalLinesPrefix + ((String) it.next());
+        }
+        return str3;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/LeakTraceReference.java
+// ============================================================================
+package kshark;
+
+import java.io.Serializable;
+import kotlin.Metadata;
+import kotlin.NoWhenBranchMatchedException;
+import kotlin.enums.AbstractC٠٤٠٠;
+import kotlin.enums.InterfaceC٠٣٩٨;
+import kotlin.jvm.internal.Intrinsics;
+import kshark.internal.AbstractC٠٩٠٢;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public final class LeakTraceReference implements Serializable {
+    public static final C٠٩٢٤ Companion = new C٠٩٢٤();
+    private static final long serialVersionUID = 1;
+    private final LeakTraceObject originObject;
+    private final String owningClassName;
+    private final String referenceName;
+    private final ReferenceType referenceType;
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public enum ReferenceType {
+        INSTANCE_FIELD,
+        STATIC_FIELD,
+        LOCAL,
+        ARRAY_ENTRY;
+
+        private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(values());
+
+        public static InterfaceC٠٣٩٨ getEntries() {
+            return $ENTRIES;
+        }
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public LeakTraceReference(LeakTraceObject originObject, ReferenceType referenceType, String owningClassName, String referenceName) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(originObject, "originObject");
+        Intrinsics.checkNotNullParameter(referenceType, "referenceType");
+        Intrinsics.checkNotNullParameter(owningClassName, "owningClassName");
+        Intrinsics.checkNotNullParameter(referenceName, "referenceName");
+        this.originObject = originObject;
+        this.referenceType = referenceType;
+        this.owningClassName = owningClassName;
+        this.referenceName = referenceName;
+    }
+
+    public static /* synthetic */ LeakTraceReference copy$default(LeakTraceReference leakTraceReference, LeakTraceObject leakTraceObject, ReferenceType referenceType, String str, String str2, int i, Object obj) {
+        if ((i & 1) != 0) {
+            leakTraceObject = leakTraceReference.originObject;
+        }
+        if ((i & 2) != 0) {
+            referenceType = leakTraceReference.referenceType;
+        }
+        if ((i & 4) != 0) {
+            str = leakTraceReference.owningClassName;
+        }
+        if ((i & 8) != 0) {
+            str2 = leakTraceReference.referenceName;
+        }
+        return leakTraceReference.copy(leakTraceObject, referenceType, str, str2);
+    }
+
+    public final LeakTraceObject component1() {
+        return this.originObject;
+    }
+
+    public final ReferenceType component2() {
+        return this.referenceType;
+    }
+
+    public final String component3() {
+        return this.owningClassName;
+    }
+
+    public final String component4() {
+        return this.referenceName;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final LeakTraceReference copy(LeakTraceObject originObject, ReferenceType referenceType, String owningClassName, String referenceName) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(originObject, "originObject");
+        Intrinsics.checkNotNullParameter(referenceType, "referenceType");
+        Intrinsics.checkNotNullParameter(owningClassName, "owningClassName");
+        Intrinsics.checkNotNullParameter(referenceName, "referenceName");
+        return new LeakTraceReference(originObject, referenceType, owningClassName, referenceName);
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof LeakTraceReference)) {
+            return false;
+        }
+        LeakTraceReference leakTraceReference = (LeakTraceReference) obj;
+        return Intrinsics.m٩٤٦(this.originObject, leakTraceReference.originObject) && this.referenceType == leakTraceReference.referenceType && Intrinsics.m٩٤٦(this.owningClassName, leakTraceReference.owningClassName) && Intrinsics.m٩٤٦(this.referenceName, leakTraceReference.referenceName);
+    }
+
+    public final LeakTraceObject getOriginObject() {
+        return this.originObject;
+    }
+
+    public final String getOwningClassName() {
+        return this.owningClassName;
+    }
+
+    public final String getOwningClassSimpleName() {
+        return AbstractC٠٩٠٢.m١٩٠٤(this.owningClassName);
+    }
+
+    public final String getReferenceDisplayName() {
+        int i = AbstractC١٠٠٥.f١٧٦٤[this.referenceType.ordinal()];
+        if (i == 1) {
+            return androidx.viewpager.widget.षग़य़ख.छकवध(new StringBuilder("["), this.referenceName, ']');
+        }
+        if (i == 2 || i == 3) {
+            return this.referenceName;
+        }
+        if (i == 4) {
+            return "<Java Local>";
+        }
+        throw new NoWhenBranchMatchedException();
+    }
+
+    public final String getReferenceGenericName() {
+        int i = AbstractC١٠٠٥.f١٧٦٤[this.referenceType.ordinal()];
+        if (i == 1) {
+            return "[x]";
+        }
+        if (i == 2 || i == 3) {
+            return this.referenceName;
+        }
+        if (i == 4) {
+            return "<Java Local>";
+        }
+        throw new NoWhenBranchMatchedException();
+    }
+
+    public final String getReferenceName() {
+        return this.referenceName;
+    }
+
+    public final ReferenceType getReferenceType() {
+        return this.referenceType;
+    }
+
+    public int hashCode() {
+        return this.referenceName.hashCode() + android.support.v4.media.session.इॡॵग.ञड़ख़ॡ((this.referenceType.hashCode() + (this.originObject.hashCode() * 31)) * 31, 31, this.owningClassName);
+    }
+
+    public String toString() {
+        StringBuilder sb = new StringBuilder("LeakTraceReference(originObject=");
+        sb.append(this.originObject);
+        sb.append(", referenceType=");
+        sb.append(this.referenceType);
+        sb.append(", owningClassName=");
+        sb.append(this.owningClassName);
+        sb.append(", referenceName=");
+        return androidx.viewpager.widget.षग़य़ख.छकवध(sb, this.referenceName, ')');
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/LibraryLeak.java
+// ============================================================================
+package kshark;
+
+import java.util.List;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+import kshark.internal.AbstractC٠٩٠٢;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public final class LibraryLeak extends Leak {
+    public static final C٠٩٣٠ Companion = new C٠٩٣٠();
+    private static final long serialVersionUID = 3943636164568681903L;
+    private final String description;
+    private final LeakTrace leakTrace;
+    private final List<LeakTrace> leakTraces;
+    private final ReferencePattern pattern;
+    private final Integer retainedHeapByteSize;
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public LibraryLeak(List<LeakTrace> leakTraces, ReferencePattern pattern, String description) throws NullPointerException {
+        super(null);
+        Intrinsics.checkNotNullParameter(leakTraces, "leakTraces");
+        Intrinsics.checkNotNullParameter(pattern, "pattern");
+        Intrinsics.checkNotNullParameter(description, "description");
+        this.leakTraces = leakTraces;
+        this.pattern = pattern;
+        this.description = description;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public static /* synthetic */ LibraryLeak copy$default(LibraryLeak libraryLeak, List list, ReferencePattern referencePattern, String str, int i, Object obj) {
+        if ((i & 1) != 0) {
+            list = libraryLeak.leakTraces;
+        }
+        if ((i & 2) != 0) {
+            referencePattern = libraryLeak.pattern;
+        }
+        if ((i & 4) != 0) {
+            str = libraryLeak.description;
+        }
+        return libraryLeak.copy(list, referencePattern, str);
+    }
+
+    public final List<LeakTrace> component1() {
+        return this.leakTraces;
+    }
+
+    public final ReferencePattern component2() {
+        return this.pattern;
+    }
+
+    public final String component3() {
+        return this.description;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final LibraryLeak copy(List<LeakTrace> leakTraces, ReferencePattern pattern, String description) throws NullPointerException {
+        Intrinsics.checkNotNullParameter(leakTraces, "leakTraces");
+        Intrinsics.checkNotNullParameter(pattern, "pattern");
+        Intrinsics.checkNotNullParameter(description, "description");
+        return new LibraryLeak(leakTraces, pattern, description);
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof LibraryLeak)) {
+            return false;
+        }
+        LibraryLeak libraryLeak = (LibraryLeak) obj;
+        return Intrinsics.m٩٤٦(this.leakTraces, libraryLeak.leakTraces) && Intrinsics.m٩٤٦(this.pattern, libraryLeak.pattern) && Intrinsics.m٩٤٦(this.description, libraryLeak.description);
+    }
+
+    public final String getDescription() {
+        return this.description;
+    }
+
+    @Override // kshark.Leak
+    public List<LeakTrace> getLeakTraces() {
+        return this.leakTraces;
+    }
+
+    public final ReferencePattern getPattern() {
+        return this.pattern;
+    }
+
+    @Override // kshark.Leak
+    public String getShortDescription() {
+        return this.pattern.toString();
+    }
+
+    @Override // kshark.Leak
+    public String getSignature() {
+        return AbstractC٠٩٠٢.m١٩٠٣(this.pattern.toString());
+    }
+
+    public int hashCode() {
+        return this.description.hashCode() + ((this.pattern.hashCode() + (this.leakTraces.hashCode() * 31)) * 31);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public final LeakTrace leakTraceFromV20$shark() throws NullPointerException {
+        LeakTrace leakTrace = this.leakTrace;
+        Intrinsics.m٩٤٨(leakTrace);
+        return leakTrace.fromV20$shark(this.retainedHeapByteSize);
+    }
+
+    @Override // kshark.Leak
+    public String toString() {
+        StringBuilder sb = new StringBuilder("Leak pattern: ");
+        sb.append(this.pattern);
+        sb.append("\nDescription: ");
+        sb.append(this.description);
+        sb.append('\n');
+        return androidx.viewpager.widget.षग़य़ख.छकवध(sb, super.toString(), '\n');
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/ObjectInspectors.java
+// ============================================================================
+package kshark;
+
+import java.util.ArrayList;
+import java.util.EnumSet;
+import java.util.Iterator;
+import java.util.LinkedHashSet;
+import java.util.List;
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.collections.C٠٣٨٠;
+import kotlin.enums.AbstractC٠٤٠٠;
+import kotlin.enums.InterfaceC٠٣٩٨;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.C٠٤٣٢;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.text.Regex;
+import kshark.internal.C٠٨٨٣;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public abstract class ObjectInspectors implements InterfaceC٠٩٤٤ {
+    private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES;
+    private static final /* synthetic */ ObjectInspectors[] $VALUES;
+    private static final String ANONYMOUS_CLASS_NAME_PATTERN = "^.+\\$\\d+$";
+    private static final Regex ANONYMOUS_CLASS_NAME_PATTERN_REGEX;
+    public static final C٠٩٨٦ Companion;
+    private static final List<Object> jdkLeakingObjectFilters;
+    private final Function1<AbstractC٠٩٦٦, Boolean> leakingObjectFilter;
+    public static final ObjectInspectors KEYED_WEAK_REFERENCE = new KEYED_WEAK_REFERENCE("KEYED_WEAK_REFERENCE", 0);
+    public static final ObjectInspectors CLASSLOADER = new CLASSLOADER("CLASSLOADER", 1);
+    public static final ObjectInspectors CLASS = new ObjectInspectors("CLASS", 2) { // from class: kshark.ObjectInspectors.CLASS
+        {
+            DefaultConstructorMarker defaultConstructorMarker = null;
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        @Override // kshark.ObjectInspectors, kshark.InterfaceC٠٩٤٤
+        public void inspect(C٠٩٩٦ reporter) throws NullPointerException {
+            Intrinsics.checkNotNullParameter(reporter, "reporter");
+            if (reporter.f١٧٤٨ instanceof C٠٩٤٣) {
+                reporter.f١٧٥١.add("a class is never leaking");
+            }
+        }
+    };
+    public static final ObjectInspectors ANONYMOUS_CLASS = new ObjectInspectors("ANONYMOUS_CLASS", 3) { // from class: kshark.ObjectInspectors.ANONYMOUS_CLASS
+        {
+            DefaultConstructorMarker defaultConstructorMarker = null;
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        @Override // kshark.ObjectInspectors, kshark.InterfaceC٠٩٤٤
+        public void inspect(C٠٩٩٦ reporter) throws NullPointerException {
+            Intrinsics.checkNotNullParameter(reporter, "reporter");
+            AbstractC٠٩٦٦ r1 = reporter.f١٧٤٨;
+            if (r1 instanceof C٠٩٢١) {
+                C٠٩٤٣ r2 = ((C٠٩٢١) r1).m١٩٢٦();
+                if (ObjectInspectors.ANONYMOUS_CLASS_NAME_PATTERN_REGEX.matches(r2.m١٩٤١())) {
+                    C٠٩٤٣ r3 = r2.m١٩٤٦();
+                    Intrinsics.m٩٤٨(r3);
+                    boolean z = Intrinsics.m٩٤٦(r3.m١٩٤١(), "java.lang.Object");
+                    LinkedHashSet linkedHashSet = reporter.f١٧٥٠;
+                    if (!z) {
+                        linkedHashSet.add("Anonymous subclass of " + r3.m١٩٤١());
+                    } else {
+                        try {
+                            Class[] interfaces = Class.forName(r2.m١٩٤١()).getInterfaces();
+                            Intrinsics.m٩٤٨(interfaces);
+                            linkedHashSet.add(!(interfaces.length == 0) ? "Anonymous class implementing ".concat(interfaces[0].getName()) : "Anonymous subclass of java.lang.Object");
+                        } catch (ClassNotFoundException unused) {
+                        }
+                    }
+                }
+            }
+        }
+    };
+    public static final ObjectInspectors THREAD = new THREAD("THREAD", 4);
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public static final class CLASSLOADER extends ObjectInspectors {
+        public CLASSLOADER(String str, int i) {
+            super(str, i, null);
+        }
+
+        /* JADX INFO: Access modifiers changed from: private */
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        public static final Unit inspect$lambda$0(C٠٩٩٦ whenInstanceOf, C٠٩٢١ it) throws NullPointerException {
+            Intrinsics.checkNotNullParameter(whenInstanceOf, "$this$whenInstanceOf");
+            Intrinsics.checkNotNullParameter(it, "it");
+            whenInstanceOf.f١٧٥١.add("A ClassLoader is never leaking");
+            return Unit.f٨٣٩;
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        @Override // kshark.ObjectInspectors, kshark.InterfaceC٠٩٤٤
+        public void inspect(C٠٩٩٦ reporter) throws NullPointerException {
+            Intrinsics.checkNotNullParameter(reporter, "reporter");
+            reporter.m١٩٩٢(C٠٤٣٢.m٩٦٢(ClassLoader.class), new C١٠٠٢(19));
+        }
+    }
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public static final class KEYED_WEAK_REFERENCE extends ObjectInspectors {
+        private final Function1<AbstractC٠٩٦٦, Boolean> leakingObjectFilter;
+
+        public KEYED_WEAK_REFERENCE(String str, int i) {
+            super(str, i, null);
+            this.leakingObjectFilter = new C٠٩٣٩(21);
+        }
+
+        /* JADX INFO: Access modifiers changed from: private */
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        public static final boolean leakingObjectFilter$lambda$2(AbstractC٠٩٦٦ heapObject) throws NullPointerException {
+            Intrinsics.checkNotNullParameter(heapObject, "heapObject");
+            C٠٩٧٨ graph = heapObject.mo٢٠٠٤();
+            Intrinsics.checkNotNullParameter(graph, "graph");
+            List list = (List) graph.f١٧١٦.m٣٧٩("KEYED_WEAK_REFERENCE", new C٠٩٢٨(graph, 3));
+            ArrayList arrayList = new ArrayList();
+            for (Object obj : list) {
+                C٠٨٨٣ r3 = (C٠٨٨٣) obj;
+                if (r3.f١٥٢٠ && r3.f١٥٢٣) {
+                    arrayList.add(obj);
+                }
+            }
+            if (!arrayList.isEmpty()) {
+                int size = arrayList.size();
+                int i = 0;
+                while (i < size) {
+                    Object obj2 = arrayList.get(i);
+                    i++;
+                    if (((C٠٨٨٣) obj2).f١٥٢١.f١٦٧٣ == heapObject.mo٢٠٠٣()) {
+                        return true;
+                    }
+                }
+            }
+            return false;
+        }
+
+        @Override // kshark.ObjectInspectors
+        public Function1<AbstractC٠٩٦٦, Boolean> getLeakingObjectFilter$shark() {
+            return this.leakingObjectFilter;
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        @Override // kshark.ObjectInspectors, kshark.InterfaceC٠٩٤٤
+        public void inspect(C٠٩٩٦ reporter) throws NullPointerException {
+            Intrinsics.checkNotNullParameter(reporter, "reporter");
+            C٠٩٧٨ graph = reporter.f١٧٤٨.mo٢٠٠٤();
+            Intrinsics.checkNotNullParameter(graph, "graph");
+            List<C٠٨٨٣> list = (List) graph.f١٧١٦.m٣٧٩("KEYED_WEAK_REFERENCE", new C٠٩٢٨(graph, 3));
+            long j = reporter.f١٧٤٨.mo٢٠٠٣();
+            for (C٠٨٨٣ r3 : list) {
+                if (r3.f١٥٢١.f١٦٧٣ == j) {
+                    LinkedHashSet linkedHashSet = reporter.f١٧٤٩;
+                    String str = r3.f١٥٢٢;
+                    linkedHashSet.add(str.length() > 0 ? "ObjectWatcher was watching this because ".concat(str) : "ObjectWatcher was watching this");
+                    LinkedHashSet linkedHashSet2 = reporter.f١٧٥٠;
+                    linkedHashSet2.add("key = ".concat(r3.f١٥٢٤));
+                    Long l = r3.f١٥٢٥;
+                    if (l != null) {
+                        linkedHashSet2.add("watchDurationMillis = " + l);
+                    }
+                    Long l2 = r3.f١٥١٩;
+                    if (l2 != null) {
+                        linkedHashSet2.add("retainedDurationMillis = " + l2);
+                    }
+                }
+            }
+        }
+    }
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public static final class THREAD extends ObjectInspectors {
+        public THREAD(String str, int i) {
+            super(str, i, null);
+        }
+
+        /* JADX INFO: Access modifiers changed from: private */
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        public static final Unit inspect$lambda$0(C٠٩٩٦ whenInstanceOf, C٠٩٢١ instance) throws NullPointerException {
+            Intrinsics.checkNotNullParameter(whenInstanceOf, "$this$whenInstanceOf");
+            Intrinsics.checkNotNullParameter(instance, "instance");
+            C٠٩٣٣ r3 = instance.m١٩٢١(C٠٤٣٢.m٩٦٢(Thread.class));
+            Intrinsics.m٩٤٨(r3);
+            String str = r3.f١٦٥١.m٢٠٠٠();
+            whenInstanceOf.f١٧٥٠.add("Thread name: '" + str + '\'');
+            return Unit.f٨٣٩;
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        @Override // kshark.ObjectInspectors, kshark.InterfaceC٠٩٤٤
+        public void inspect(C٠٩٩٦ reporter) throws NullPointerException {
+            Intrinsics.checkNotNullParameter(reporter, "reporter");
+            reporter.m١٩٩٢(C٠٤٣٢.m٩٦٢(Thread.class), new C١٠٠٢(20));
+        }
+    }
+
+    private static final /* synthetic */ ObjectInspectors[] $values() {
+        return new ObjectInspectors[]{KEYED_WEAK_REFERENCE, CLASSLOADER, CLASS, ANONYMOUS_CLASS, THREAD};
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    static {
+        int i = 0;
+        ObjectInspectors[] objectInspectorsArr$values = $values();
+        $VALUES = objectInspectorsArr$values;
+        $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(objectInspectorsArr$values);
+        Companion = new C٠٩٨٦();
+        ANONYMOUS_CLASS_NAME_PATTERN_REGEX = new Regex(ANONYMOUS_CLASS_NAME_PATTERN);
+        EnumSet inspectors = EnumSet.allOf(ObjectInspectors.class);
+        Intrinsics.checkNotNullExpressionValue(inspectors, "allOf(...)");
+        Intrinsics.checkNotNullParameter(inspectors, "inspectors");
+        ArrayList arrayList = new ArrayList();
+        Iterator it = inspectors.iterator();
+        while (it.hasNext()) {
+            Function1<AbstractC٠٩٦٦, Boolean> leakingObjectFilter$shark = ((ObjectInspectors) it.next()).getLeakingObjectFilter$shark();
+            if (leakingObjectFilter$shark != null) {
+                arrayList.add(leakingObjectFilter$shark);
+            }
+        }
+        ArrayList arrayList2 = new ArrayList(C٠٣٨٠.m٨٨٤(arrayList, 10));
+        int size = arrayList.size();
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            final Function1 function1 = (Function1) obj;
+            final int i2 = 0;
+            arrayList2.add(new Object(function1, i2) { // from class: kshark.ॸबउढ
+
+                /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+                public final Function1 f١٧٥٧;
+
+                /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+                {
+                    switch (i2) {
+                        case 1:
+                            Intrinsics.checkNotNullParameter(function1, "produceNewData");
+                            this.f١٧٥٧ = function1;
+                            break;
+                        default:
+                            this.f١٧٥٧ = function1;
+                            break;
+                    }
+                }
+            });
+        }
+        jdkLeakingObjectFilters = arrayList2;
+    }
+
+    public /* synthetic */ ObjectInspectors(String str, int i, DefaultConstructorMarker defaultConstructorMarker) {
+        this(str, i);
+    }
+
+    public static InterfaceC٠٣٩٨ getEntries() {
+        return $ENTRIES;
+    }
+
+    public static ObjectInspectors valueOf(String str) {
+        return (ObjectInspectors) Enum.valueOf(ObjectInspectors.class, str);
+    }
+
+    public static ObjectInspectors[] values() {
+        return (ObjectInspectors[]) $VALUES.clone();
+    }
+
+    public Function1<AbstractC٠٩٦٦, Boolean> getLeakingObjectFilter$shark() {
+        return this.leakingObjectFilter;
+    }
+
+    @Override // kshark.InterfaceC٠٩٤٤
+    public abstract /* synthetic */ void inspect(C٠٩٩٦ r1);
+
+    private ObjectInspectors(String str, int i) {
+        super(str, i);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/OnAnalysisProgressListener$Step.java
+// ============================================================================
+package kshark;
+
+import kotlin.Metadata;
+import kotlin.enums.AbstractC٠٤٠٠;
+import kotlin.enums.InterfaceC٠٣٩٨;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public enum OnAnalysisProgressListener$Step {
+    PARSING_HEAP_DUMP,
+    EXTRACTING_METADATA,
+    FINDING_RETAINED_OBJECTS,
+    FINDING_PATHS_TO_RETAINED_OBJECTS,
+    FINDING_DOMINATORS,
+    INSPECTING_OBJECTS,
+    COMPUTING_NATIVE_RETAINED_SIZE,
+    COMPUTING_RETAINED_SIZE,
+    BUILDING_LEAK_TRACES,
+    REPORTING_HEAP_ANALYSIS;
+
+    private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(values());
+
+    public static InterfaceC٠٣٩٨ getEntries() {
+        return $ENTRIES;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/PrimitiveType.java
+// ============================================================================
+package kshark;
+
+import java.util.ArrayList;
+import java.util.Map;
+import kotlin.Metadata;
+import kotlin.Pair;
+import kotlin.collections.C٠٣٦٩;
+import kotlin.enums.AbstractC٠٤٠٠;
+import kotlin.enums.InterfaceC٠٣٩٨;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public enum PrimitiveType {
+    BOOLEAN(4, 1),
+    CHAR(5, 2),
+    FLOAT(6, 4),
+    DOUBLE(7, 8),
+    BYTE(8, 1),
+    SHORT(9, 2),
+    INT(10, 4),
+    LONG(11, 8);
+
+    public static final int REFERENCE_HPROF_TYPE = 2;
+    private static final Map<Integer, Integer> byteSizeByHprofType;
+    private static final Map<Integer, PrimitiveType> primitiveTypeByHprofType;
+    private final int byteSize;
+    private final int hprofType;
+    private static final /* synthetic */ InterfaceC٠٣٩٨ $ENTRIES = AbstractC٠٤٠٠.m٨٩٦(values());
+    public static final C٠٩٢٣ Companion = new C٠٩٢٣();
+
+    static {
+        PrimitiveType[] primitiveTypeArrValues = values();
+        ArrayList arrayList = new ArrayList(primitiveTypeArrValues.length);
+        for (PrimitiveType primitiveType : primitiveTypeArrValues) {
+            arrayList.add(new Pair(Integer.valueOf(primitiveType.hprofType), Integer.valueOf(primitiveType.byteSize)));
+        }
+        byteSizeByHprofType = C٠٣٦٩.m٨٦٩(arrayList);
+        PrimitiveType[] primitiveTypeArrValues2 = values();
+        ArrayList arrayList2 = new ArrayList(primitiveTypeArrValues2.length);
+        for (PrimitiveType primitiveType2 : primitiveTypeArrValues2) {
+            arrayList2.add(new Pair(Integer.valueOf(primitiveType2.hprofType), primitiveType2));
+        }
+        primitiveTypeByHprofType = C٠٣٦٩.m٨٦٩(arrayList2);
+    }
+
+    PrimitiveType(int i, int i2) {
+        this.hprofType = i;
+        this.byteSize = i2;
+    }
+
+    public static InterfaceC٠٣٩٨ getEntries() {
+        return $ENTRIES;
+    }
+
+    public final int getByteSize() {
+        return this.byteSize;
+    }
+
+    public final int getHprofType() {
+        return this.hprofType;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: kshark/ReferencePattern.java
+// ============================================================================
+package kshark;
+
+import java.io.Serializable;
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes4.dex */
+@Metadata
+public abstract class ReferencePattern implements Serializable {
+    public static final C٠٩٨٩ Companion = new C٠٩٨٩();
+    private static final long serialVersionUID = -5113635523713591133L;
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public static final class InstanceFieldPattern extends ReferencePattern {
+        public static final C٠٩٣٧ Companion = new C٠٩٣٧();
+        private static final long serialVersionUID = 6649791455204159802L;
+        private final String className;
+        private final String fieldName;
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public InstanceFieldPattern(String className, String fieldName) throws NullPointerException {
+            super(null);
+            Intrinsics.checkNotNullParameter(className, "className");
+            Intrinsics.checkNotNullParameter(fieldName, "fieldName");
+            this.className = className;
+            this.fieldName = fieldName;
+        }
+
+        public static /* synthetic */ InstanceFieldPattern copy$default(InstanceFieldPattern instanceFieldPattern, String str, String str2, int i, Object obj) {
+            if ((i & 1) != 0) {
+                str = instanceFieldPattern.className;
+            }
+            if ((i & 2) != 0) {
+                str2 = instanceFieldPattern.fieldName;
+            }
+            return instanceFieldPattern.copy(str, str2);
+        }
+
+        public final String component1() {
+            return this.className;
+        }
+
+        public final String component2() {
+            return this.fieldName;
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        public final InstanceFieldPattern copy(String className, String fieldName) throws NullPointerException {
+            Intrinsics.checkNotNullParameter(className, "className");
+            Intrinsics.checkNotNullParameter(fieldName, "fieldName");
+            return new InstanceFieldPattern(className, fieldName);
+        }
+
+        public boolean equals(Object obj) {
+            if (this == obj) {
+                return true;
+            }
+            if (!(obj instanceof InstanceFieldPattern)) {
+                return false;
+            }
+            InstanceFieldPattern instanceFieldPattern = (InstanceFieldPattern) obj;
+            return Intrinsics.m٩٤٦(this.className, instanceFieldPattern.className) && Intrinsics.m٩٤٦(this.fieldName, instanceFieldPattern.fieldName);
+        }
+
+        public final String getClassName() {
+            return this.className;
+        }
+
+        public final String getFieldName() {
+            return this.fieldName;
+        }
+
+        public int hashCode() {
+            return this.fieldName.hashCode() + (this.className.hashCode() * 31);
+        }
+
+        public String toString() {
+            return "instance field " + this.className + '#' + this.fieldName;
+        }
+    }
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public static final class JavaLocalPattern extends ReferencePattern {
+        public static final C٠٩٩٧ Companion = new C٠٩٩٧();
+        private static final long serialVersionUID = -8985446122829543654L;
+        private final String threadName;
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public JavaLocalPattern(String threadName) throws NullPointerException {
+            super(null);
+            Intrinsics.checkNotNullParameter(threadName, "threadName");
+            this.threadName = threadName;
+        }
+
+        public static /* synthetic */ JavaLocalPattern copy$default(JavaLocalPattern javaLocalPattern, String str, int i, Object obj) {
+            if ((i & 1) != 0) {
+                str = javaLocalPattern.threadName;
+            }
+            return javaLocalPattern.copy(str);
+        }
+
+        public final String component1() {
+            return this.threadName;
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        public final JavaLocalPattern copy(String threadName) throws NullPointerException {
+            Intrinsics.checkNotNullParameter(threadName, "threadName");
+            return new JavaLocalPattern(threadName);
+        }
+
+        public boolean equals(Object obj) {
+            if (this == obj) {
+                return true;
+            }
+            return (obj instanceof JavaLocalPattern) && Intrinsics.m٩٤٦(this.threadName, ((JavaLocalPattern) obj).threadName);
+        }
+
+        public final String getThreadName() {
+            return this.threadName;
+        }
+
+        public int hashCode() {
+            return this.threadName.hashCode();
+        }
+
+        public String toString() {
+            return "local variable on thread " + this.threadName;
+        }
+    }
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public static final class NativeGlobalVariablePattern extends ReferencePattern {
+        public static final C٠٩٤١ Companion = new C٠٩٤١();
+        private static final long serialVersionUID = -2651328076202244933L;
+        private final String className;
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public NativeGlobalVariablePattern(String className) throws NullPointerException {
+            super(null);
+            Intrinsics.checkNotNullParameter(className, "className");
+            this.className = className;
+        }
+
+        public static /* synthetic */ NativeGlobalVariablePattern copy$default(NativeGlobalVariablePattern nativeGlobalVariablePattern, String str, int i, Object obj) {
+            if ((i & 1) != 0) {
+                str = nativeGlobalVariablePattern.className;
+            }
+            return nativeGlobalVariablePattern.copy(str);
+        }
+
+        public final String component1() {
+            return this.className;
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        public final NativeGlobalVariablePattern copy(String className) throws NullPointerException {
+            Intrinsics.checkNotNullParameter(className, "className");
+            return new NativeGlobalVariablePattern(className);
+        }
+
+        public boolean equals(Object obj) {
+            if (this == obj) {
+                return true;
+            }
+            return (obj instanceof NativeGlobalVariablePattern) && Intrinsics.m٩٤٦(this.className, ((NativeGlobalVariablePattern) obj).className);
+        }
+
+        public final String getClassName() {
+            return this.className;
+        }
+
+        public int hashCode() {
+            return this.className.hashCode();
+        }
+
+        public String toString() {
+            return "native global variable referencing " + this.className;
+        }
+    }
+
+    /* JADX INFO: compiled from: proguard-dic-5.txt */
+    @Metadata
+    public static final class StaticFieldPattern extends ReferencePattern {
+        public static final C٠٩٦٨ Companion = new C٠٩٦٨();
+        private static final long serialVersionUID = 7656908128775899611L;
+        private final String className;
+        private final String fieldName;
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public StaticFieldPattern(String className, String fieldName) throws NullPointerException {
+            super(null);
+            Intrinsics.checkNotNullParameter(className, "className");
+            Intrinsics.checkNotNullParameter(fieldName, "fieldName");
+            this.className = className;
+            this.fieldName = fieldName;
+        }
+
+        public static /* synthetic */ StaticFieldPattern copy$default(StaticFieldPattern staticFieldPattern, String str, String str2, int i, Object obj) {
+            if ((i & 1) != 0) {
+                str = staticFieldPattern.className;
+            }
+            if ((i & 2) != 0) {
+                str2 = staticFieldPattern.fieldName;
+            }
+            return staticFieldPattern.copy(str, str2);
+        }
+
+        public final String component1() {
+            return this.className;
+        }
+
+        public final String component2() {
+            return this.fieldName;
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+        public final StaticFieldPattern copy(String className, String fieldName) throws NullPointerException {
+            Intrinsics.checkNotNullParameter(className, "className");
+            Intrinsics.checkNotNullParameter(fieldName, "fieldName");
+            return new StaticFieldPattern(className, fieldName);
+        }
+
+        public boolean equals(Object obj) {
+            if (this == obj) {
+                return true;
+            }
+            if (!(obj instanceof StaticFieldPattern)) {
+                return false;
+            }
+            StaticFieldPattern staticFieldPattern = (StaticFieldPattern) obj;
+            return Intrinsics.m٩٤٦(this.className, staticFieldPattern.className) && Intrinsics.m٩٤٦(this.fieldName, staticFieldPattern.fieldName);
+        }
+
+        public final String getClassName() {
+            return this.className;
+        }
+
+        public final String getFieldName() {
+            return this.fieldName;
+        }
+
+        public int hashCode() {
+            return this.fieldName.hashCode() + (this.className.hashCode() * 31);
+        }
+
+        public String toString() {
+            return "static field " + this.className + '#' + this.fieldName;
+        }
+    }
+
+    public /* synthetic */ ReferencePattern(DefaultConstructorMarker defaultConstructorMarker) {
+        this();
+    }
+
+    private ReferencePattern() {
+    }
+}

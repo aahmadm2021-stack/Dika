@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/el">
+  <View
+      android:id="@id/blank_time"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  <ImageView
+      android:id="@id/g0"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:src="@mipmap/gq"
+      app:layout_constraintDimensionRatio="1125:1131"
+      app:layout_constraintTop_toTopOf="ani" />
+  <View
+      android:id="@id/blank_top"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="375:267"
+      app:layout_constraintTop_toTopOf="ani" />
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/p"
+      app:barBackColor="@color/a8t"
+      app:layout_constraintTop_toTopOf="ani"
+      app:leftImgRes="@drawable/fc"
+      app:title="@string/az4"
+      app:titleColor="@color/a9t" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/ge"
+      android:layout_width="@dimen/lh"
+      android:layout_height="@dimen/hg"
+      android:layout_marginTop="@dimen/l6"
+      android:layout_marginEnd="@dimen/g8"
+      app:d_radius="@dimen/ls"
+      app:drawableType="avb"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintTop_toBottomOf="@id/toolbar"
+      app:solidColor="@color/f2" />
+  <TextView
+      android:id="@id/b4v"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/hg"
+      android:textSize="@dimen/fp"
+      android:textStyle="bold"
+      android:textColor="@color/m3"
+      android:gravity="center"
+      app:layout_constraintBottom_toBottomOf="@id/ge"
+      app:layout_constraintEnd_toStartOf="@id/a9h"
+      app:layout_constraintStart_toStartOf="@id/ge"
+      app:layout_constraintTop_toTopOf="@id/ge" />
+  <ImageView
+      android:id="@id/a9h"
+      android:layout_width="@dimen/ey"
+      android:layout_height="@dimen/l6"
+      android:src="@mipmap/su"
+      android:layout_marginEnd="@dimen/ls"
+      app:layout_constraintBottom_toBottomOf="@id/ge"
+      app:layout_constraintEnd_toEndOf="@id/ge"
+      app:layout_constraintTop_toTopOf="@id/ge" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/bg_time_list"
+      android:layout_width="@dimen/lh"
+      android:layout_height="0dp"
+      android:layout_marginTop="@dimen/k9"
+      app:d_radius="@dimen/ls"
+      app:drawableType="avb"
+      app:layout_constraintBottom_toBottomOf="@id/time_list"
+      app:layout_constraintEnd_toEndOf="@id/ge"
+      app:layout_constraintStart_toStartOf="@id/ge"
+      app:layout_constraintTop_toTopOf="@id/time_list"
+      app:solidColor="@color/f2" />
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@id/time_list"
+      android:layout_width="@dimen/lh"
+      android:layout_height="wrap_content"
+      android:paddingTop="@dimen/iy"
+      android:paddingBottom="@dimen/iy"
+      android:layout_marginTop="@dimen/k9"
+      android:paddingVertical="@dimen/iy"
+      app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+      app:layout_constraintEnd_toEndOf="@id/ge"
+      app:layout_constraintStart_toStartOf="@id/ge"
+      app:layout_constraintTop_toBottomOf="@id/ge" />
+  <androidx.constraintlayout.widget.Group
+      android:id="@id/ys"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      app:constraint_referenced_ids="bg_time_list,time_list" />
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:orientation="vertical"
+      app:layout_constraintBottom_toBottomOf="ani"
+      app:layout_constraintTop_toBottomOf="@id/blank_top">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@id/awv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/at6"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:scrollbars="0x0"
+          android:overScrollMode="never" />
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

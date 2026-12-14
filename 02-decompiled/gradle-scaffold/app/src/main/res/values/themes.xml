@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themes extracted from resources.arsc (values: 10 entries) -->
+<resources>
+  <style name="cy" parent="android:Theme.Material.Dialog.Alert">
+    <item name="android:buttonBarButtonStyle">@style/a14</item>
+  </style>
+  <style name="cz" parent="android:Theme.Material.Light.Dialog.Alert">
+    <item name="android:buttonBarButtonStyle">@style/a14</item>
+  </style>
+  <style name="i8" parent="android:Theme.Light.NoTitleBar">
+    <item name="android:backgroundDimAmount">0.4</item>
+    <item name="android:windowBackground">@color/a7g</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:windowIsFloating">true</item>
+    <item name="android:windowIsTranslucent">false</item>
+    <item name="android:windowAnimationStyle">@null</item>
+    <item name="android:windowFullscreen">false</item>
+    <item name="android:backgroundDimEnabled">false</item>
+  </style>
+  <style name="i9" parent="android:Theme.Light.NoTitleBar">
+    <item name="android:windowBackground">@android:color/transparent</item>
+    <item name="android:windowFrame">@android:color/transparent</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:windowIsFloating">true</item>
+    <item name="android:windowIsTranslucent">false</item>
+    <item name="android:windowContentOverlay">@null</item>
+    <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+    <item name="android:windowSoftInputMode">adjustPan</item>
+  </style>
+  <style name="in" parent="android:Theme.Material.Light.NoActionBar">
+    <item name="android:textColorHintInverse">@color/j</item>
+    <item name="android:textColorHint">@color/i</item>
+    <item name="android:textColorLink">?android:attr/colorAccent</item>
+    <item name="android:buttonBarStyle">?attr/dv</item>
+    <item name="android:buttonBarButtonStyle">?attr/dr</item>
+    <item name="android:textColorLinkInverse">?android:attr/colorAccent</item>
+  </style>
+  <style name="io" parent="android:Theme.Material.Light.NoActionBar">
+    <item name="android:textColorHintInverse">@color/i</item>
+    <item name="android:textColorHint">@color/j</item>
+    <item name="android:textColorLink">?android:attr/colorAccent</item>
+    <item name="android:buttonBarStyle">?attr/dv</item>
+    <item name="android:buttonBarButtonStyle">?attr/dr</item>
+    <item name="android:textColorLinkInverse">?android:attr/colorAccent</item>
+  </style>
+  <style name="pf" parent="android:Theme.DeviceDefault">
+    <item name="android:windowBackground">@android:color/transparent</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:windowIsTranslucent">true</item>
+    <item name="android:windowContentOverlay">@null</item>
+    <item name="android:colorBackgroundCacheHint">@null</item>
+    <item name="android:statusBarColor">@android:color/transparent</item>
+  </style>
+  <style name="rf" parent="android:Theme">
+    <item name="android:windowBackground">@android:color/transparent</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:windowIsFloating">true</item>
+    <item name="android:windowIsTranslucent">true</item>
+    <item name="android:windowContentOverlay">@null</item>
+    <item name="android:backgroundDimEnabled">false</item>
+  </style>
+  <style name="a3y" parent="android:Theme.Light.NoTitleBar">
+    <item name="android:windowBackground">@color/a8t</item>
+    <item name="android:windowFrame">@null</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:windowIsFloating">true</item>
+    <item name="android:windowIsTranslucent">true</item>
+    <item name="android:backgroundDimEnabled">true</item>
+  </style>
+  <style name="a41" parent="android:Theme.Light.NoTitleBar">
+    <item name="android:windowBackground">@color/a8t</item>
+    <item name="android:windowFrame">@null</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:windowIsFloating">true</item>
+    <item name="android:windowIsTranslucent">true</item>
+    <item name="android:backgroundDimEnabled">true</item>
+  </style>
+</resources>

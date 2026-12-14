@@ -1,0 +1,356 @@
+# 00 — MANDATORY AI BUILD & SOURCE MAP (READ THIS FIRST!)
+
+> **STOP — READ THIS ENTIRE FILE BEFORE WRITING ANY CODE.**
+> You are working on an **existing JADX-decompiled Android application**: `com.dika.mobile`.
+> Files are **UI-FIRST ordered** so screens, layouts, colors, and Activities appear right at the top.
+> **STRICT ANTI-MIXING RULE**: Never swap tabs, child Fragments, Dialogs, Room types (Audio/Voice Mic-Grid vs Video Live Camera), or Role screens (`Master` vs `Slave`, `MineCenter`/Self vs `UserInfo`/Visitor). Follow Sections 2 & 3 below 1-to-1!
+
+## 1. Exact App Identity & Entry Points
+- **Package / ApplicationId**: `com.dika.mobile`
+- **App Label**: `Dika`
+- **Version**: `1.1.1.0` (`minSdk=24`, `targetSdk=36`)
+- **Application Class**: `com.pairip.application.Application`
+- **Launcher Activity**: `com.dika.mobile.ui.launch.activity.SplashActivity`
+- **Declared Activities (114)**:
+  - `com.dika.mobile.ui.launch.activity.SplashActivity`
+  - `com.dika.mobile.room.RoomFrameActivity`
+  - `com.dika.mobile.room.audio.activity.MusicPlayerListActivity`
+  - `com.dika.mobile.room.audio.activity.ScanLocalMusicListActivity`
+  - `com.dika.mobile.room.avroom.activity.AudioRoomBlackListActivity`
+  - `com.dika.mobile.room.avroom.activity.CustomRoomBackgroundActivity`
+  - `com.dika.mobile.room.avroom.activity.RoomChoosePhotoActivity`
+  - `com.dika.mobile.room.avroom.activity.RoomFinishedActivity`
+  - `com.dika.mobile.room.avroom.activity.RoomInviteActivity`
+  - `com.dika.mobile.room.avroom.activity.RoomLevelRecordActivity`
+  - `com.dika.mobile.room.avroom.activity.RoomManagerListActivity`
+  - `com.dika.mobile.room.avroom.activity.RoomPersonalChatDialog`
+  - `com.dika.mobile.room.avroom.activity.RoomPlayTipActivity`
+  - `com.dika.mobile.room.avroom.activity.RoomSelectBackgroundActivity`
+  - `com.dika.mobile.room.avroom.activity.RoomSettingsActivity`
+  - `com.dika.mobile.room.avroom.activity.RoomSettingsByAudienceActivity`
+  - `com.dika.mobile.room.avroom.activity.RoomTopicActivity`
+  - `com.dika.mobile.room.avroom.activity.VideoRoomMasterFinishedActivity`
+  - `com.dika.mobile.room.avroom.activity.redpackage.RoomLuckyBagRecordActivity`
+  - `com.dika.mobile.room.gift.activity.SendGiftActivity`
+  - `com.dika.mobile.ui.BiuniqueGuideActivity`
+  - `com.dika.mobile.ui.MainActivity`
+  - `com.dika.mobile.ui.RoomNotificationActivity`
+  - `com.dika.mobile.ui.ThemePreViewActivity`
+  - `com.dika.mobile.ui.example.DebugToolActivity`
+
+## 2. Exact Screen Hierarchy Tree (Parent Activity -> Tabs / Fragments -> Dialogs)
+- **`MainActivity`** *(Root Tab Shell)*
+  - Hosted Tabs / Child Fragments: `LivePagerFragment`, `MessageListFragment`, `MineFragment`
+- **`RoomFrameActivity`**
+  - Hosted Tabs / Child Fragments: `LivePreviewFragment`, `AudioRoomDetailFragment`, `VideoRoomMasterDetailFragment`, `VideoRoomSlaveDetailFragment`, `VideoRoomMasterMultiDetailFragment`, `VideoRoomSlaveMultiDetailFragment`, `VideoRoomMasterBiuniqueDetailFragment`, `VideoRoomSlaveBiuniqueDetailFragment`
+- **`ThemePreViewActivity`**
+  - Hosted Tabs / Child Fragments: `LivePagerFragment`, `MessageListFragment`, `MineFragment`
+- **`UserInfoActivity`**
+  - Hosted Tabs / Child Fragments: `UserInfoMedalListFragment`, `UserInfoDressUpListFragment`, `UserInfoGiftListFragment`
+- **`BillsActivity`**
+  - Hosted Tabs / Child Fragments: `BillBaseMvpFragment`
+- **`MedalListActivity`**
+  - Hosted Tabs / Child Fragments: `MedalListFragment`
+- **`RankingChatListActivity`**
+  - Hosted Tabs / Child Fragments: `RankingChatListFragment`
+- **`SystemPhotoSelectionActivity`**
+  - Hosted Tabs / Child Fragments: `SelectionFragment`
+- **`VisitorsListActivity`**
+  - Hosted Tabs / Child Fragments: `VisitorsListFragment`
+- **`RoomSettingsActivity`**
+  - Owned Dialogs / BottomSheets: `MultiMicroApplySettingsDialog`
+- **`SendGiftActivity`**
+  - Owned Dialogs / BottomSheets: `LuckyDrawDialog`
+- **`LivePagerFragment`**
+  - Hosted Tabs / Child Fragments: `LivePagerNationStreamFragment`, `LivePagerAttentionStreamFragment`, `LivePagerTagStreamFragment`, `LiveSubPagerFragment`
+- **`AudioRoomDetailFragment`**
+  - Hosted Tabs / Child Fragments: `AudioPkCreatePkDialogFragment`
+  - Owned Dialogs / BottomSheets: `AudioPkCreatePkDialogFragment`, `AudioPkInvitedUserDialog`, `RoomModelMusicModeDialog`, `MovieListDialog`, `AudioPkMatchWaitingDialog`, `RoomModeMusicListDialog`, `MultiMicroApplySettingsDialog`, `AudioPkInviteFriendsListDialog`
+- **`LiveSubPagerFragment`**
+  - Hosted Tabs / Child Fragments: `LivePagerSubRoomListFragment`
+- **`PersonalChatFragment`**
+  - Hosted Tabs / Child Fragments: `MessageFragment`
+- **`AudioPkCreatePkDialogFragment`**
+  - Owned Dialogs / BottomSheets: `AudioPkRankDialog`
+- **`BillBaseMvpFragment`**
+  - Owned Dialogs / BottomSheets: `BillFilterPopupItemAdapter`
+- **`DressUpMallItemFragment`**
+  - Owned Dialogs / BottomSheets: `DressUpPreviewUserInfoDialog`
+- **`LivePreviewFragment`**
+  - Owned Dialogs / BottomSheets: `RoomSelectBackgroundDialog`
+- **`MedalListFragment`**
+  - Owned Dialogs / BottomSheets: `MedalInfoDetailDialog`
+- **`MessageListFragment`**
+  - Owned Dialogs / BottomSheets: `CustomAlertDialog`
+- **`UserInfoMedalListFragment`**
+  - Owned Dialogs / BottomSheets: `MedalInfoDetailDialog`
+- **`VideoRoomMasterDetailFragment`**
+  - Owned Dialogs / BottomSheets: `PaidLiveListDetailDialog`, `PkPreparedStartSearchDialog`, `PkPreparedStartDialog`, `PaidLiveDetailDialog`, `PaidLivePrepareDialog`, `MicroApplyListDialog`
+- **`VideoRoomMasterMultiDetailFragment`**
+  - Owned Dialogs / BottomSheets: `MultiMicroApplySettingsDialog`
+- **`VideoRoomSlaveDetailFragment`**
+  - Owned Dialogs / BottomSheets: `PaidLiveListDetailDialog`, `PaidLivePrepareDialog`, `PaidLiveDetailDialog`
+- **`VideoRoomSlaveMultiDetailFragment`**
+  - Owned Dialogs / BottomSheets: `MultiMicroApplySettingsDialog`
+
+### Room Types (Audio vs Video), VIP, Bombs & SVGA Placement Lock
+- **Audio/Voice Rooms vs Video Rooms**: Audio (`33` classes: mic seats/audio-only) MUST NOT be merged with Video Live (`68` classes: camera Master/Slave/PK/PaidLive).
+  - Audio Room Screens: `AudioRoomBlackListActivity`, `AudioRoomBlackAdapter`, `MultiMicroApplyAdapter`, `MultiMicroApplySettingsDialog`, `MultiMicroApplyListFragment`, `MultiMicroInviteListFragment`
+  - Video Room Screens: `VideoRoomMasterFinishedActivity`, `PaidLiveDetailAdapter`, `PaidLiveListDetailAdapter`, `PaidLivePrepareAdapter`, `VideoLiveRewardListAdapter`, `VideoLiveTaskListAdapter`
+- **VIP System (`50` classes, `2` assets)**: Separate VIP Buyer/Sender, VIP Holder (badge/mount/frame/stealth), and Non-VIP upsell.
+- **Frames & Entrances Store (`78` classes, `0` assets)**: Preview in Mall -> Buy/Gift to Friend (`buyProp`/`giveProp`) -> Equip in Bag/Wardrobe (`wear`/`takeOff`) -> Render Frame around Avatar & Play Entrance Mount `.svga` on Room Join.
+- **Bombs / LuckyBox / RedPacket (`36` classes)**: Launch trigger -> Room Countdown Broadcast -> Claim/Grab payout -> SVGA explosion overlay.
+- **Gifts & `.svga` Playback (`235` gift classes, `150` `.svga`/anim refs)**: Gift Tray/Backpack -> sends gift -> Room `SVGAImageView` overlay plays gift/entrance/bomb animation. Full map in `02-decompiled/LIVE_VIP_GIFTS_BOMBS_ROOMS_MAP.md` & `02_ARCHITECTURE_API_AND_NAVIGATION.md`.
+- **Audio/Voice Room Complete Blueprint (`73` screens/dialogs, `39` XML layouts, `75` icons/drawables, `15` settings)**: Follow `02-decompiled/AUDIO_VOICE_ROOM_BLUEPRINT.md` and the Audio/Voice Room section in `03_RESOURCES_VALUES_AND_LAYOUTS.md` for exact mic-grid `spanCount`, boss seat vs guest seats, top/bottom bars, settings controls, and slot-by-slot icons.
+- **Backend & H5 Reconstruction (`266` endpoints, `383` DTOs, `217` switch dispatchers, `83` JSBridge methods)**: Do NOT guess API paths or JSON fields; inspect `02-decompiled/BACKEND_AND_H5_BLUEPRINT.md`, `05-real-backend-starter/`, & `API_AND_STORAGE_MAP.md` for every `UriProvider`/Retrofit endpoint, DTO/`JSONObject` schema, WebSocket `Attachment`/`switch` opcode, and `WebView` `@JavascriptInterface` contract.
+
+## 3. Exact Screen -> Layout -> Labels Wireframe Map (Build These Screens Without Swapping!)
+- `SplashActivity` -> Layout: `res/layout/activity_main_splash.xml`
+- `MainActivity` -> Layout: `res/layout/activity_main.xml`
+- `LoginActivity` -> Layout: `res/layout/au.xml` · Labels: ["Contact us", "Login with Google", "Login with Mobile", "By signing up, you agree to our"]
+- `PasswordLoginActivity` -> Layout: `res/layout/activity_pwd_login.xml`
+- `RoomFrameActivity` -> Layout: `res/layout/activity_room.xml`
+- `MusicPlayerListActivity` -> Layout: `res/layout/b2.xml` · Labels: ["Cancel", "Enter song name"]
+- `ScanLocalMusicListActivity` -> Layout: `res/layout/bj.xml`
+- `AudioRoomBlackListActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `CustomRoomBackgroundActivity` -> Layout: `res/layout/activity_custom_room_background.xml`
+- `RoomChoosePhotoActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `RoomFinishedActivity` -> Layout: `res/layout/activity_room_finished.xml`
+- `RoomInviteActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `RoomLevelRecordActivity` -> Layout: `res/layout/be.xml`
+- `RoomManagerListActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `RoomPlayTipActivity` -> Layout: `res/layout/activity_room_play_tip.xml`
+- `RoomSelectBackgroundActivity` -> Layout: `res/layout/bg.xml` · Labels: ["Customize"]
+- `RoomSettingsActivity` -> Layout: `res/layout/bh.xml` · Labels: ["Room name", "Please set the room title", "Password", "Please set the room password", "Theme", "Cover Photo of the Room"]
+- `RoomSettingsByAudienceActivity` -> Layout: `res/layout/bi.xml` · Labels: ["All notifications", "Lucky Gift Notification", "Gift Announcement", "Room entry information", "Including room entry barrage, room entry banner and car special effects.", "Gift special effects"]
+- `RoomTopicActivity` -> Layout: `res/layout/room_topic_edit.xml`
+- `VideoRoomMasterFinishedActivity` -> Layout: `res/layout/activity_video_room_master_finished.xml`
+- `RoomLuckyBagRecordActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `SendGiftActivity` -> Layout: `res/layout/activity_send_gift.xml`
+- `BiuniqueGuideActivity` -> Layout: `res/layout/ls.xml` · Labels: ["Get 2 free matches", "Start your random romance with one click", "We'll give you 2 free matches.", "Exclusive benefits", "Random match", "Free"]
+- `RoomNotificationActivity` -> Layout: `res/layout/layout_transparent.xml`
+- `ThemePreViewActivity` -> Layout: `res/layout/activity_preview_theme.xml`
+- `DebugToolActivity` -> Layout: `res/layout/activity_debug_tool.xml`
+- `DebugLazyFragmentActivity` -> Layout: `res/layout/activity_debug_lazy_fragment.xml`
+- `VerificationLoginAuthDebugActivity` -> Layout: `res/layout/activity_verify_login.xml`
+- `FindExerciseActivity` -> Layout: `res/layout/ae.xml` · Labels: ["Permanent", "Limited"]
+- `GiftBroadcastListActivity` -> Layout: `res/layout/activity_gift_broadcast_list.xml`
+- `GiftBroadcastRecordListActivity` -> Layout: `res/layout/activity_gift_broadcast_record_list.xml`
+- `RankListActivity` -> Layout: `res/layout/e5.xml`
+- `NimMiddleProcessActivity` -> Layout: `res/layout/layout_transparent.xml`
+- `CompleteInfoActivity` -> Layout: `res/layout/activity_complete_info.xml`
+- `ForgetPasswordActivity` -> Layout: `res/layout/activity_forget_psw.xml`
+- `SelectCountryActivity` -> Layout: `res/layout/as.xml` · Labels: ["Search country", "Search"]
+- `VerificationLoginAuthActivity` -> Layout: `res/layout/activity_verify_login.xml`
+- `BillsActivity` -> Layout: `res/layout/activity_bill.xml`
+- `AboutActivity` -> Layout: `res/layout/a2.xml` · Labels: ["Dika", "Dika Technology Co., Ltd."]
+- `FeedbackActivity` -> Layout: `res/layout/ad.xml` · Labels: ["Feedback content", "Please describe your problem and situation in detail, thank you for your valuable comments..", "Submit"]
+- `LanguageActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `ResetBindPhoneActivity` -> Layout: `res/layout/activity_binder_phone_number.xml`
+- `ResetPwdActivity` -> Layout: `res/layout/activity_reset_pwd.xml`
+- `SettingActivity` -> Layout: `res/layout/bn.xml` · Labels: ["Language", "Account", "Reset Password", "Clear Cache", "About Us", "Child Safety Policy"]
+- `TestDomainActivity` -> Layout: `res/layout/activity_test_domain.xml`
+- `AudioRoomDetailFragment` [Inside: `RoomFrameActivity`] -> Layout: `res/layout/fragment_audio_room_detail.xml`
+- `LivePreviewFragment` [Inside: `RoomFrameActivity`] -> Layout: `res/layout/gt.xml` · Labels: ["Guest live", "Live title", "0/15", "Write a live title", "Video multi-person room rules", "Start live"]
+- `VideoRoomMasterBiuniqueDetailFragment` [Inside: `RoomFrameActivity`] -> Layout: `res/layout/fragment_video_master_biunique_room_detail.xml`
+- `VideoRoomMasterDetailFragment` [Inside: `RoomFrameActivity`] -> Layout: `res/layout/fragment_video_master_room_detail.xml`
+- `VideoRoomMasterMultiDetailFragment` [Inside: `RoomFrameActivity`] -> Layout: `res/layout/fragment_video_master_multi_room_detail.xml`
+- `VideoRoomSlaveBiuniqueDetailFragment` [Inside: `RoomFrameActivity`] -> Layout: `res/layout/fragment_video_slave_biunique_room_detail.xml`
+- `VideoRoomSlaveDetailFragment` [Inside: `RoomFrameActivity`] -> Layout: `res/layout/fragment_video_slave_room_detail.xml`
+- `VideoRoomSlaveMultiDetailFragment` [Inside: `RoomFrameActivity`] -> Layout: `res/layout/fragment_video_slave_multi_room_detail.xml`
+- `AudioPkCreatePkDialogFragment` [Inside: `AudioRoomDetailFragment`] -> Layout: `res/layout/g5.xml` · Labels: ["ROOM CHALLENGE", "Fight for the Room", "Invite another room and cheer for your own room", "0", "0", "0"]
+- `LivePagerAttentionStreamFragment` [Inside: `LivePagerFragment`] -> Layout: `res/layout/gi.xml`
+- `LivePagerFragment` [Inside: `MainActivity`, `ThemePreViewActivity`] -> Layout: `res/layout/gj.xml`
+- `LivePagerNationStreamFragment` [Inside: `LivePagerFragment`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `LivePagerSubRoomListFragment` [Inside: `LiveSubPagerFragment`] -> Layout: `res/layout/layout_home_live_head.xml`
+- `LivePagerTagStreamFragment` [Inside: `LivePagerFragment`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `LiveSubPagerFragment` [Inside: `LivePagerFragment`] -> Layout: `res/layout/gk.xml` · Labels: ["Activity Center"]
+- `BillBaseMvpFragment` [Inside: `BillsActivity`] -> Layout: `res/layout/fc.xml`
+- `MedalListFragment` [Inside: `MedalListActivity`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `UserInfoDressUpListFragment` [Inside: `UserInfoActivity`] -> Layout: `res/layout/activity_user_info.xml`
+- `UserInfoGiftListFragment` [Inside: `UserInfoActivity`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `UserInfoMedalListFragment` [Inside: `UserInfoActivity`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `MineFragment` [Inside: `MainActivity`, `ThemePreViewActivity`] -> Layout: `res/layout/gv.xml` · Labels: ["0", "Friends", "0", "Follow", "0", "Fans"]
+- `MessageListFragment` [Inside: `MainActivity`, `ThemePreViewActivity`] -> Layout: `res/layout/gz.xml` · Labels: ["Message"]
+- `VisitorsListFragment` [Inside: `VisitorsListActivity`] -> Layout: `res/layout/ho.xml` · Labels: ["0", "0", "0", "Total visitors", "Total views", "Today's visitor"]
+- `RankingChatListFragment` [Inside: `RankingChatListActivity`] -> Layout: `res/layout/ha.xml`
+- `MultiMicroApplyListFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `MultiMicroInviteListFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `RoomLevelContributerRankFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `RoomLevelContributionFragment` -> Layout: `res/layout/hf.xml`
+- `RoomLevelRewardFragment` -> Layout: `res/layout/gp.xml` · Labels: ["View reward details>"]
+- `RoomLevelTaskFragment` -> Layout: `res/layout/gq.xml`
+- `PkPreparedStartFriendItemFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `RoomLuckyBagFragment` -> Layout: `res/layout/hg.xml` · Labels: ["Coins", "*This amount includes handling fees, and the actual amount issued is %d coins", "Quantity", "Send", "Anyone who opens the luck bag may get coins"]
+- `WorldLuckyBagFragment` -> Layout: `res/layout/hp.xml` · Labels: ["Coins", "*This amount includes handling fees, and the actual amount issued is %d coins", "super lucky bag will be displayed in all rooms!", "Send", "Anyone who opens the luck bag may get coins"]
+- `RoomGameDetailFragment` -> Layout: `res/layout/fragment_game_room_detail.xml`
+- `PersonalChatFragment` -> Layout: `res/layout/h1.xml` · Labels: ["Follow each other and become friends, do you follow?", "Follow"]
+- `MyPlantRewordFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `PlantRankListFragment` -> Layout: `res/layout/mg.xml` · Labels: ["Today", "Yesterday", "Weekly"]
+- `PlantRewardListFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `PlantRuleListFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `FindInfomationFragment` -> Layout: `res/layout/gf.xml` · Labels: ["Discover", "Not found yet", "Event", "more>>", "Limited-time event", "Permanent event"]
+- `MicroApplyListDialog` [Inside: `VideoRoomMasterDetailFragment`] -> Layout: `res/layout/f5.xml` · Labels: ["Guest live", "Apply member: %d", "Guest live"]
+- `MultiMicroApplySettingsDialog` [Inside: `RoomSettingsActivity`, `AudioRoomDetailFragment`] -> Layout: `res/layout/m6.xml` · Labels: ["Setting", "Save", "4 seats", "6 seats", "9 seats", "Room Seat"]
+- `RoomSelectBackgroundDialog` [Inside: `LivePreviewFragment`] -> Layout: `res/layout/fj.xml` · Labels: ["Theme", "Customize", "Save"]
+- `MovieListDialog` [Inside: `AudioRoomDetailFragment`] -> Layout: `res/layout/mc.xml` · Labels: ["upload"]
+- `PaidLiveDetailDialog` [Inside: `VideoRoomMasterDetailFragment`, `VideoRoomSlaveDetailFragment`] -> Layout: `res/layout/dr.xml` · Labels: ["Ticket gift", "X 1", "View all", "Cancel"]
+- `PaidLiveListDetailDialog` [Inside: `VideoRoomMasterDetailFragment`, `VideoRoomSlaveDetailFragment`] -> Layout: `res/layout/ds.xml` · Labels: ["Ticket gift"]
+- `PaidLivePrepareDialog` [Inside: `VideoRoomMasterDetailFragment`, `VideoRoomSlaveDetailFragment`] -> Layout: `res/layout/dt.xml` · Labels: ["Choose ticket gift", "Confirm"]
+- `AudioPkInviteFriendsListDialog` [Inside: `AudioRoomDetailFragment`] -> Layout: `res/layout/di.xml` · Labels: ["Invite friends"]
+- `AudioPkInvitedUserDialog` [Inside: `AudioRoomDetailFragment`] -> Layout: `res/layout/d0.xml` · Labels: ["Invite friends", "Reject", "Agree"]
+- `AudioPkMatchWaitingDialog` [Inside: `AudioRoomDetailFragment`] -> Layout: `res/layout/d4.xml` · Labels: ["Matching...", "Please wait in line."]
+- `AudioPkRankDialog` [Inside: `AudioPkCreatePkDialogFragment`] -> Layout: `res/layout/g7.xml` · Labels: ["Room ranking", "%s", "%s", "%s"]
+- `PkPreparedStartDialog` [Inside: `VideoRoomMasterDetailFragment`] -> Layout: `res/layout/dz.xml` · Labels: ["Rule", "Random", "Friends"]
+- `PkPreparedStartSearchDialog` [Inside: `VideoRoomMasterDetailFragment`] -> Layout: `res/layout/e1.xml` · Labels: ["Search", "Search ID", "Cancel"]
+- `RoomModeMusicListDialog` [Inside: `AudioRoomDetailFragment`] -> Layout: `res/layout/ei.xml` · Labels: ["Default music"]
+- `RoomModelMusicModeDialog` [Inside: `AudioRoomDetailFragment`] -> Layout: `res/layout/ej.xml` · Labels: ["Mode control", "Default", "Lyrical", "Rock", "Cancel", "Confirm"]
+- `LuckyDrawDialog` [Inside: `SendGiftActivity`] -> Layout: `res/layout/ey.xml` · Labels: ["Draw", "1 time", "Draw", "10 times", "Draw", "50 times"]
+- `DressUpPreviewUserInfoDialog` [Inside: `DressUpMallItemFragment`] -> Layout: `res/layout/fv.xml` · Labels: ["Home", "Cancel", "Buy", "Previewing"]
+- `MedalInfoDetailDialog` [Inside: `MedalListFragment`, `UserInfoMedalListFragment`] -> Layout: `res/layout/f3.xml`
+- `RoomPersonalChatDialog` -> Layout: `res/layout/activity_room_chat.xml`
+- `MicroAudioApplyListDialog` -> Layout: `res/layout/cw.xml` · Labels: ["Application List", "Apply member: %d", "Guest live"]
+
+## 4. Files in This Flat Upload Pack (15 files, zero subfolders)
+- `00_READ_THIS_FIRST_AI_GUIDE.md`
+- `01_PROJECT_AND_MANIFEST.md`
+- `02_ARCHITECTURE_API_AND_NAVIGATION.md`
+- `03_RESOURCES_VALUES_AND_LAYOUTS.md`
+- `04_APP_SOURCE_PART_01.java.txt`
+- `04_APP_SOURCE_PART_02.java.txt`
+- `04_APP_SOURCE_PART_03.java.txt`
+- `04_APP_SOURCE_PART_04.java.txt`
+- `04_APP_SOURCE_PART_05.java.txt`
+- `04_APP_SOURCE_PART_06.java.txt`
+- `04_APP_SOURCE_PART_07.java.txt`
+- `04_APP_SOURCE_PART_08.java.txt`
+- `05_R8_PRIORITY_LOGIC_PART_01.java.txt`
+- `05_R8_PRIORITY_LOGIC_PART_02.java.txt`
+- `05_R8_PRIORITY_LOGIC_PART_03.java.txt`
+
+## 5. Ground-Truth Code & UI Inventory
+- **UI-First JADX App Classes (2632 total, top UI classes)**:
+  - `com/dika/mobile/ui/launch/activity/SplashActivity.java`
+  - `com/dika/mobile/ui/MainActivity.java`
+  - `com/dika/mobile/ui/login/activity/LoginActivity.java`
+  - `com/dika/mobile/ui/login/activity/PasswordLoginActivity.java`
+  - `com/dika/mobile/room/RoomFrameActivity.java`
+  - `com/dika/mobile/room/audio/activity/MusicPlayerListActivity.java`
+  - `com/dika/mobile/room/audio/activity/ScanLocalMusicListActivity.java`
+  - `com/dika/mobile/room/avroom/activity/AudioRoomBlackListActivity.java`
+  - `com/dika/mobile/room/avroom/activity/CustomRoomBackgroundActivity.java`
+  - `com/dika/mobile/room/avroom/activity/RoomChoosePhotoActivity.java`
+  - `com/dika/mobile/room/avroom/activity/RoomFinishedActivity.java`
+  - `com/dika/mobile/room/avroom/activity/RoomInviteActivity.java`
+  - `com/dika/mobile/room/avroom/activity/RoomLevelRecordActivity.java`
+  - `com/dika/mobile/room/avroom/activity/RoomManagerListActivity.java`
+  - `com/dika/mobile/room/avroom/activity/RoomPersonalChatDialog.java`
+  - `com/dika/mobile/room/avroom/activity/RoomPlayTipActivity.java`
+  - `com/dika/mobile/room/avroom/activity/RoomSelectBackgroundActivity.java`
+  - `com/dika/mobile/room/avroom/activity/RoomSettingsActivity.java`
+  - `com/dika/mobile/room/avroom/activity/RoomSettingsByAudienceActivity.java`
+  - `com/dika/mobile/room/avroom/activity/RoomTopicActivity.java`
+  - `com/dika/mobile/room/avroom/activity/VideoRoomMasterFinishedActivity.java`
+  - `com/dika/mobile/room/avroom/activity/redpackage/RoomLuckyBagRecordActivity.java`
+  - `com/dika/mobile/room/gift/activity/SendGiftActivity.java`
+  - `com/dika/mobile/ui/BiuniqueGuideActivity.java`
+  - `com/dika/mobile/ui/RoomNotificationActivity.java`
+  - `com/dika/mobile/ui/ThemePreViewActivity.java`
+  - `com/dika/mobile/ui/example/DebugToolActivity.java`
+  - `com/dika/mobile/ui/example/lazyFragment/DebugLazyFragmentActivity.java`
+  - `com/dika/mobile/ui/example/verify/VerificationLoginAuthDebugActivity.java`
+  - `com/dika/mobile/ui/find/activity/FindExerciseActivity.java`
+  - `com/dika/mobile/ui/find/activity/GiftBroadcastListActivity.java`
+  - `com/dika/mobile/ui/find/activity/GiftBroadcastRecordListActivity.java`
+  - `com/dika/mobile/ui/home/activity/RankListActivity.java`
+  - `com/dika/mobile/ui/launch/activity/NimMiddleProcessActivity.java`
+  - `com/dika/mobile/ui/login/activity/CompleteInfoActivity.java`
+  - `com/dika/mobile/ui/login/activity/ForgetPasswordActivity.java`
+  - `com/dika/mobile/ui/login/activity/SelectCountryActivity.java`
+  - `com/dika/mobile/ui/login/activity/VerificationLoginAuthActivity.java`
+  - `com/dika/mobile/ui/me/bills/activity/BillsActivity.java`
+  - `com/dika/mobile/ui/me/setting/activity/AboutActivity.java`
+- **High-Signal R8 Logic Classes (20 sampled)**:
+  - `p٠٠٢/C٠٧٨٤.java`
+  - `p٠٠٦/C٢٣٨٣.java`
+  - `p٠٠٦/C٢٣٨٥.java`
+  - `p٠٠٧/C٢٣٨٨.java`
+  - `p٠٠٧/C٢٣٩١.java`
+  - `p٠٠٨/C٢٤٠٢.java`
+  - `p٠٠٩/C٢٤٠٥.java`
+  - `p٠٠٩/C٢٤٠٦.java`
+  - `p٠٠٩/C٢٤٠٧.java`
+  - `p٠١٧/C٢٤٣٣.java`
+  - `p٠١٧/C٢٤٣٦.java`
+  - `p٠١٧/C٢٤٣٧.java`
+  - `p٠٢٠/C٠٨٥٥.java`
+  - `p٠٢٠/C٠٨٥٦.java`
+  - `p٠٢٠/C٠٨٥٩.java`
+  - `p٠٢٠/C٠٨٦٠.java`
+  - `p٠٢٠/C٢٤٧١.java`
+  - `p٠٢١/C٢٥٠٠.java`
+  - `p٠٢١/C٢٥٠٥.java`
+  - `p٠٢٣/C٠٨٩٣.java`
+- **XML Layouts (30 prioritized)**:
+  - `res/layout-land/r_.xml`
+  - `res/layout-land/rg.xml`
+  - `res/layout-land/s9.xml`
+  - `res/layout-ldrtl/rd.xml`
+  - `res/layout-sw600dp/ch.xml`
+  - `res/layout-sw600dp/s3.xml`
+  - `res/layout-v26/rx.xml`
+  - `res/layout-v26/x.xml`
+  - `res/layout-watch/i.xml`
+  - `res/layout-watch/k.xml`
+  - `res/layout/a.xml`
+  - `res/layout/a0.xml`
+  - `res/layout/a1.xml`
+  - `res/layout/a2.xml`
+  - `res/layout/a3.xml`
+  - `res/layout/a4.xml`
+  - `res/layout/a5.xml`
+  - `res/layout/a6.xml`
+  - `res/layout/a7.xml`
+  - `res/layout/a8.xml`
+  - `res/layout/a9.xml`
+  - `res/layout/a_.xml`
+  - `res/layout/aa.xml`
+  - `res/layout/ab.xml`
+  - `res/layout/ac.xml`
+  - `res/layout/ad.xml`
+  - `res/layout/ae.xml`
+  - `res/layout/af.xml`
+  - `res/layout/ag.xml`
+  - `res/layout/ah.xml`
+- **Detected API URLs**:
+  - `https://dika-eee6a-default-rtdb.firebaseio.com`
+  - `https://www.turingfraud.net:30013`
+  - `https://res.dikalive.com/`
+  - `https://pic.vchat-onlie.com/country/flag/ic_pakistan.png`
+  - `https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails&id=`
+  - `https://www.baidu.com/`
+  - `https://www.dikalive.com/`
+  - `wss://im.dikalive.com/`
+  - `https://game-res.dikalive.com/dika`
+  - `https://game.dikalive.com`
+  - `https://beta.dika.wooyavip.com/`
+  - `https://dika.res.wooyavip.com/`
+  - `wss://dika.im.wooyavip.com/`
+  - `https://beta.games.shijianline.cn/dika`
+  - `https://dika.game.wooyavip.com`
+  - `https://profile.csdnimg.cn/F/7/B/1_hmily_lcq`
+  - `https://hule.games.dikalive.com/Dika-web/betslots/?ver=1.0.2`
+  - `https://res.dikachat.com/mark/bg/bg_video_water_mark_txt`
+  - `https://res.dikachat.com/mark/icon/ic_video_water_mark_txt_`
+  - `https://res.dikachat.com/face/advanced-beauty.zip`
+
+## 6. Ready-to-Use Arabic Prompt (Copy & Paste into Google AI Studio / AI IDE)
+```text
+اقرأ أولاً ملف 00_READ_THIS_FIRST_AI_GUIDE.md ثم 02_ARCHITECTURE_API_AND_NAVIGATION.md (شجرة الشاشات + جدول الأدوار + أنظمة الغرف/VIP/القنابل/متجر الإطارات والدخوليات/الهدايا) ثم افتح 03_RESOURCES_VALUES_AND_LAYOUTS.md و04_APP_SOURCE_PART_01.java.txt.
+أنت تعمل على التطبيق الفعلي (com.dika.mobile) انطلاقاً من شاشة البداية (com.dika.mobile.ui.launch.activity.SplashActivity).
+قواعد صارمة لمنع الخلط:
+1) التزم بشجرة الاحتواء (القسم 2): كل تبويب/Fragment وDialog يبقى داخل شاشته الأب المحددة فقط، ولا تنقل محتوى شاشة إلى مكان شاشة أخرى.
+2) افصل تماماً بين الغرف الصوتية (مقاعد مايك وصوت فقط: التزم بشاشاتها وإعداداتها وأيقوناتها من `AUDIO_VOICE_ROOM_BLUEPRINT.md` وقسم Audio/Voice Room في `03_RESOURCES_VALUES_AND_LAYOUTS.md`) وغرف الفيديو (كاميرا Master/Slave وبث مدفوع وPK)، ولا تدمج واجهاتهما.
+3) التزم بجدول الشاشات والأدوار: افصل بين شاشات المالك والزائر، المضيف Master مقابل المساعد Slave، وإدارة العائلة/النادي مقابل الأعضاء، مع الالتزام بمكان وتشغيل ملفات .svga للهدايا والـ VIP والقنابل وإطارات ودخوليات المتجر.
+4) قبل كتابة أي كود، اذكر لي اسم الحزمة، وشاشة البداية، وشجرة التبويبات الرئيسية و5 شاشات/ملفات layout حقيقية قرأتها.
+```

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_gift_wall_state_eidt_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/p"
+      app:hasRightTitle="true"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintTop_toTopOf="ani"
+      app:rightTitle="@string/b50"
+      app:rightTitleColor="@color/mp"
+      app:rightTitleSize="@dimen/gm"
+      app:title="@string/asn"
+      app:titleColor="@color/c6"
+      app:titleSize="@dimen/gm" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/b6o"
+      android:layout_width="@dimen/el"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/f5"
+      android:textColor="@color/c6"
+      android:layout_marginTop="@dimen/f5"
+      android:text="@string/yq"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/g8"
+      android:layout_marginEnd="@dimen/g8"
+      app:layout_constraintEnd_toStartOf="@id/ne"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintTop_toBottomOf="@id/toolbar" />
+  <androidx.appcompat.widget.AppCompatCheckBox
+      android:id="@id/ne"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/hu"
+      android:textSize="@dimen/fp"
+      android:textColor="#ffffc71f"
+      android:background="@null"
+      android:button="@drawable/qa"
+      android:text="@string/yo"
+      android:includeFontPadding="false"
+      android:textDirection="locale"
+      android:paddingStart="@dimen/ku"
+      android:paddingEnd="@dimen/el"
+      android:layout_marginEnd="@dimen/g8"
+      app:layout_constraintBottom_toBottomOf="@id/b6o"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintTop_toTopOf="@id/b6o" />
+  <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+      android:id="@id/awv"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/el"
+      android:layout_marginTop="@dimen/hu"
+      app:layout_constraintBottom_toBottomOf="ani"
+      app:layout_constraintEnd_toEndOf="ani"
+      app:layout_constraintStart_toStartOf="ani"
+      app:layout_constraintTop_toBottomOf="@id/b6o">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/at6"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:overScrollMode="never"
+        app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+        app:spanCount="4" />
+  </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

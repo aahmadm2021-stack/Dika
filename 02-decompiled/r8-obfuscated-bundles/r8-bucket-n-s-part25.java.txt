@@ -1,0 +1,4656 @@
+// Consolidated R8/ProGuard Obfuscated Classes — Group [n-s] (part 25)
+
+// ============================================================================
+// ORIGINAL PATH: p٣٤٧/C٤٢٩٧.java
+// ============================================================================
+package p٣٤٧;
+
+import android.animation.Animator;
+import com.dika.mobile.room.avroom.widget.micro.SvgaMicroWaveView;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: ॾॼतथ.फ़घझओ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class C٤٢٩٧ implements Animator.AnimatorListener {
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public boolean f١٤٧٧٢;
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final /* synthetic */ SvgaMicroWaveView f١٤٧٧٣;
+
+    public C٤٢٩٧(SvgaMicroWaveView svgaMicroWaveView) {
+        this.f١٤٧٧٣ = svgaMicroWaveView;
+    }
+
+    public final void onAnimationCancel(Animator animator) {
+        Intrinsics.checkNotNullParameter(animator, "animation");
+        this.f١٤٧٧٢ = true;
+    }
+
+    public final void onAnimationEnd(Animator animator) {
+        Intrinsics.checkNotNullParameter(animator, "animation");
+        if (this.f١٤٧٧٢) {
+            return;
+        }
+        this.f١٤٧٧٣.ङछॿश();
+    }
+
+    public final void onAnimationRepeat(Animator animator) {
+        Intrinsics.checkNotNullParameter(animator, "animation");
+    }
+
+    public final void onAnimationStart(Animator animator) {
+        Intrinsics.checkNotNullParameter(animator, "animation");
+        this.f١٤٧٧٢ = false;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٤٧/C٤٢٩٨.java
+// ============================================================================
+package p٣٤٧;
+
+import com.dika.mobile.room.avroom.widget.micro.AudioMicView;
+import com.juxiao.library_utils.log.LogUtil;
+import com.tongdaxing.xchat_core.manager.svg.SVGAParserManager;
+
+/* JADX INFO: renamed from: ॾॼतथ.ॺटॸऎ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class C٤٢٩٨ implements SVGAParserManager.SVGAParserManagerCallback {
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final /* synthetic */ AudioMicView f١٤٧٧٤;
+
+    public C٤٢٩٨(AudioMicView audioMicView) {
+        this.f١٤٧٧٤ = audioMicView;
+    }
+
+    public final void onComplete() {
+        AudioMicView audioMicView = this.f١٤٧٧٤;
+        if (audioMicView.f٥٢٧٤) {
+            return;
+        }
+        audioMicView.m٥١٤٢();
+    }
+
+    public final void onError() {
+        LogUtil.w("AudioMicView", "onError");
+        int i = AudioMicView.f٥٢٧١;
+        this.f١٤٧٧٤.m٥١٤٢();
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٤٧/C٤٣٠٠.java
+// ============================================================================
+package p٣٤٧;
+
+import android.animation.ValueAnimator;
+import android.content.Context;
+import android.graphics.Rect;
+import android.support.v4.media.session.AbstractC٠٠٠٠;
+import android.util.AttributeSet;
+import android.view.MotionEvent;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.animation.LinearInterpolator;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import androidx.appcompat.widget.AppCompatImageView;
+import androidx.appcompat.widget.AppCompatTextView;
+import androidx.cardview.widget.CardView;
+import androidx.datastore.preferences.protobuf.DescriptorProtos$Edition;
+import com.blankj.utilcode.util.AbstractC١٢٨٧;
+import com.blankj.utilcode.util.AbstractC١٢٩٥;
+import com.dika.mobile.room.avroom.widget.micro.SvgaMicroWaveView;
+import com.juxiao.androidx.widget.MicroWaveView;
+import com.juxiao.library_utils.log.LogUtil;
+import com.tongdaxing.erban.libcommon.glide.रझॵऋ;
+import com.tongdaxing.erban.libcommon.widget.NickNameView;
+import com.tongdaxing.erban.libcommon.widget.image.RecycledImageView;
+import com.tongdaxing.xchat_core.AppGlobalVariable;
+import com.tongdaxing.xchat_core.R;
+import com.tongdaxing.xchat_core.auth.IAuthCore;
+import com.tongdaxing.xchat_core.bean.IMChatRoomMember;
+import com.tongdaxing.xchat_core.bean.RoomQueueInfo;
+import com.tongdaxing.xchat_core.bean.user.VipDetailInfo;
+import com.tongdaxing.xchat_core.constant.Dimens;
+import com.tongdaxing.xchat_core.faceu.surface.SurfaceSource;
+import com.tongdaxing.xchat_core.manager.room.AvRoomDataManager;
+import com.tongdaxing.xchat_core.manager.room.IMNetEaseManager;
+import com.tongdaxing.xchat_core.manager.rtc.RtcEngineManager;
+import com.tongdaxing.xchat_core.manager.rtc.VideoDisplayCanvas;
+import com.tongdaxing.xchat_core.room.view.RtcDisplayView;
+import com.tongdaxing.xchat_framework.coremanager.CoreManager;
+import com.tongdaxing.xchat_framework.util.util.DESUtils;
+import com.tongdaxing.xchat_framework.util.util.VipResUtil;
+import io.reactivex.disposables.ओथऱछ;
+import io.reactivex.internal.functions.षग़य़ख;
+import io.reactivex.internal.observers.LambdaObserver;
+import p٠١٨.AbstractC٢٤٤٠;
+import p٠٧٦.C٢٨٢٨;
+import p٠٨٥.C٢٨٥٤;
+import p١٥٢.AbstractC٣١٩٠;
+import p٢٦٠.ViewOnClickListenerC٣٧٦٧;
+import p٣٢٥.C٤١٨٠;
+import ॶऄॡढ.ईॽॺड;
+
+/* JADX INFO: renamed from: ॾॼतथ.ॿऋओह, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class C٤٣٠٠ extends FrameLayout {
+
+    /* JADX INFO: renamed from: अधबह, reason: contains not printable characters */
+    public int f١٤٧٧٧;
+
+    /* JADX INFO: renamed from: अरचॶ, reason: contains not printable characters */
+    public final AppCompatTextView f١٤٧٧٨;
+
+    /* JADX INFO: renamed from: इरउच, reason: contains not printable characters */
+    public ओथऱछ f١٤٧٧٩;
+
+    /* JADX INFO: renamed from: ऍरछय, reason: contains not printable characters */
+    public int f١٤٧٨٠;
+
+    /* JADX INFO: renamed from: ऎऄगज, reason: contains not printable characters */
+    public View.OnClickListener f١٤٧٨١;
+
+    /* JADX INFO: renamed from: ओठउख, reason: contains not printable characters */
+    public final View f١٤٧٨٢;
+
+    /* JADX INFO: renamed from: घसथॼ, reason: contains not printable characters */
+    public final ImageView f١٤٧٨٣;
+
+    /* JADX INFO: renamed from: ङऎअइ, reason: contains not printable characters */
+    public final MicroWaveView f١٤٧٨٤;
+
+    /* JADX INFO: renamed from: ङछॿश, reason: contains not printable characters */
+    public long f١٤٧٨٥;
+
+    /* JADX INFO: renamed from: छऎएध, reason: contains not printable characters */
+    public ValueAnimator f١٤٧٨٦;
+
+    /* JADX INFO: renamed from: छकवध, reason: contains not printable characters */
+    public int f١٤٧٨٧;
+
+    /* JADX INFO: renamed from: छबऩआ, reason: contains not printable characters */
+    public boolean f١٤٧٨٨;
+
+    /* JADX INFO: renamed from: जरॽऎ, reason: contains not printable characters */
+    public RoomQueueInfo f١٤٧٨٩;
+
+    /* JADX INFO: renamed from: ढऒॶख़, reason: contains not printable characters */
+    public final RecycledImageView f١٤٧٩٠;
+
+    /* JADX INFO: renamed from: थछबॼ, reason: contains not printable characters */
+    public int f١٤٧٩١;
+
+    /* JADX INFO: renamed from: दॾउऑ, reason: contains not printable characters */
+    public final CardView f١٤٧٩٢;
+
+    /* JADX INFO: renamed from: पखऊय, reason: contains not printable characters */
+    public final RecycledImageView f١٤٧٩٣;
+
+    /* JADX INFO: renamed from: भधगप, reason: contains not printable characters */
+    public final AppCompatImageView f١٤٧٩٤;
+
+    /* JADX INFO: renamed from: मऔॵॸ, reason: contains not printable characters */
+    public boolean f١٤٧٩٥;
+
+    /* JADX INFO: renamed from: यॿळप, reason: contains not printable characters */
+    public boolean f١٤٧٩٦;
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public float f١٤٧٩٧;
+
+    /* JADX INFO: renamed from: ळउॷठ, reason: contains not printable characters */
+    public float f١٤٧٩٨;
+
+    /* JADX INFO: renamed from: ऴइवम, reason: contains not printable characters */
+    public final NickNameView f١٤٧٩٩;
+
+    /* JADX INFO: renamed from: सग़मब, reason: contains not printable characters */
+    public RtcDisplayView f١٤٨٠٠;
+
+    /* JADX INFO: renamed from: ड़ॴतॿ, reason: contains not printable characters */
+    public final View f١٤٨٠١;
+
+    /* JADX INFO: renamed from: फ़घझओ, reason: contains not printable characters */
+    public final View f١٤٨٠٢;
+
+    /* JADX INFO: renamed from: ॺटॸऎ, reason: contains not printable characters */
+    public float f١٤٨٠٣;
+
+    /* JADX INFO: renamed from: ॻड़इर, reason: contains not printable characters */
+    public final SvgaMicroWaveView f١٤٨٠٤;
+
+    /* JADX INFO: renamed from: ॿऋओह, reason: contains not printable characters */
+    public final FrameLayout f١٤٨٠٥;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public float f١٤٨٠٦;
+
+    public C٤٣٠٠(Context context) {
+        super(context, (AttributeSet) null, 0);
+        this.f١٤٧٨٥ = 0L;
+        this.f١٤٧٧٧ = DescriptorProtos$Edition.EDITION_PROTO3_VALUE;
+        this.f١٤٧٨٠ = AbstractC٢٤٤٠.m٨٣٤٥(getContext());
+        Dimens dimens = Dimens.INSTANCE;
+        this.f١٤٧٨٧ = dimens.getScreenWidth() - getWidth();
+        this.f١٤٧٩١ = (dimens.getScreenHeight() - dimens.getDecorViewPaddingBottom()) - this.f١٤٧٨٠;
+        this.f١٤٧٨٨ = false;
+        this.f١٤٧٩٥ = false;
+        this.f١٤٧٩٦ = false;
+        View.inflate(context, 2131493391, this);
+        this.f١٤٧٩٢ = findViewById(2131296811);
+        this.f١٤٨٠١ = findViewById(2131296518);
+        this.f١٤٧٩٠ = findViewById(2131297883);
+        this.f١٤٧٨٣ = findViewById(2131297884);
+        this.f١٤٧٩٩ = findViewById(2131299331);
+        this.f١٤٧٧٨ = findViewById(2131299332);
+        View viewFindViewById = findViewById(2131296766);
+        this.f١٤٧٨٢ = viewFindViewById;
+        this.f١٤٨٠٢ = findViewById(2131297503);
+        this.f١٤٨٠٥ = findViewById(2131297172);
+        this.f١٤٧٨٤ = findViewById(2131299631);
+        this.f١٤٨٠٤ = findViewById(2131298775);
+        this.f١٤٧٩٤ = findViewById(2131297823);
+        this.f١٤٧٩٣ = findViewById(2131297707);
+        viewFindViewById.setOnClickListener(new ViewOnClickListenerC٣٧٦٧(this, 16));
+        this.f١٤٧٧٩ = new ओथऱछ();
+    }
+
+    private void setDownMicVisible(boolean z) {
+        int i = z ? 0 : 8;
+        this.f١٤٧٨٢.setVisibility(i);
+        this.f١٤٨٠٢.setVisibility(i);
+    }
+
+    public final void onAttachedToWindow() {
+        super/*android.view.View*/.onAttachedToWindow();
+        LambdaObserver lambdaObserver = IMNetEaseManager.get().getAgoraChatRoomEventProcessor().ॺलऎऑ(new ईॽॺड(this, 21), षग़य़ख.ॺलऎऑ, षग़य़ख.षग़य़ख);
+        ओथऱछ r1 = this.f١٤٧٧٩;
+        if (r1 != null) {
+            r1.षग़य़ख(lambdaObserver);
+        }
+    }
+
+    public final void onDetachedFromWindow() {
+        super/*android.view.View*/.onDetachedFromWindow();
+        ओथऱछ r0 = this.f١٤٧٧٩;
+        if (r0 != null) {
+            r0.dispose();
+            this.f١٤٧٧٩ = null;
+        }
+    }
+
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        View.OnClickListener onClickListener;
+        float f;
+        float f2;
+        float f3;
+        C٢٨٢٨ r5;
+        int i;
+        float f4;
+        float f5;
+        if (motionEvent == null) {
+            return false;
+        }
+        ValueAnimator valueAnimator = this.f١٤٧٨٦;
+        if (valueAnimator != null && valueAnimator.isRunning()) {
+            return false;
+        }
+        getParent().requestDisallowInterceptTouchEvent(true);
+        int action = motionEvent.getAction();
+        if (action == 0) {
+            this.f١٤٧٩٨ = getX();
+            this.f١٤٨٠٣ = getY();
+            this.f١٤٧٩٧ = motionEvent.getRawX();
+            this.f١٤٨٠٦ = motionEvent.getRawY();
+            this.f١٤٧٨٥ = System.currentTimeMillis();
+            Dimens dimens = Dimens.INSTANCE;
+            this.f١٤٧٨٧ = dimens.getScreenWidth() - getWidth();
+            this.f١٤٧٩١ = (dimens.getScreenHeight() - dimens.getDecorViewPaddingBottom()) - this.f١٤٧٨٠;
+            return true;
+        }
+        if (action != 1) {
+            if (action == 2) {
+                float rawX = (motionEvent.getRawX() + this.f١٤٧٩٨) - this.f١٤٧٩٧;
+                float f6 = rawX >= 0.0f ? rawX : 0.0f;
+                float f7 = this.f١٤٧٨٧;
+                if (f6 > f7) {
+                    f6 = f7;
+                }
+                setX(f6);
+                float rawY = (motionEvent.getRawY() + this.f١٤٨٠٣) - this.f١٤٨٠٦;
+                float f8 = this.f١٤٧٨٠;
+                if (rawY < f8) {
+                    rawY = f8;
+                }
+                if (rawY > this.f١٤٧٩١ - getHeight()) {
+                    rawY = this.f١٤٧٩١ - getHeight();
+                }
+                setY(rawY);
+                return true;
+            }
+        } else {
+            if (System.currentTimeMillis() - this.f١٤٧٨٥ < 150) {
+                if (getVisibility() != 0 || (onClickListener = this.f١٤٧٨١) == null) {
+                    return true;
+                }
+                onClickListener.onClick(this.f١٤٨٠١);
+                return true;
+            }
+            C٢٨٢٨ r6 = C٢٨٢٨.m٩١٨٧();
+            int i2 = this.f١٤٧٧٧;
+            C٤٣٠٠ r2 = (C٤٣٠٠) r6.f١٠٨١٠.get(i2);
+            if (r2 != null) {
+                float x = r2.getX();
+                float x2 = r2.getX();
+                int i3 = r6.f١٠٨١١;
+                float f9 = i3;
+                float f10 = x2 + f9;
+                float y = r2.getY();
+                int i4 = r6.f١٠٨٠٩;
+                float f11 = i4;
+                float f12 = (y - f11) + r6.f١٠٨٠٤;
+                int i5 = r6.f١٠٨١٩;
+                float f13 = i5;
+                float f14 = f12 + f13;
+                if (!r2.f١٤٧٩٥) {
+                    float f15 = r6.f١٠٨١٢;
+                    x += f15;
+                    f10 -= f15;
+                    f12 += f15;
+                    f14 -= f15;
+                }
+                float f16 = f14;
+                float f17 = f12;
+                if (r6.m٩١٨٩(i2, x, f10, f12, f16)) {
+                    int i6 = r6.f١٠٨١٤;
+                    float f18 = i6;
+                    int iMax = Math.max(((int) x) / 10, ((int) (f18 - f10)) / 10);
+                    float f19 = r6.f١٠٨٠٧ - i4;
+                    int iMax2 = Math.max(iMax, Math.max(((int) (f17 - f11)) / 10, ((int) (f19 - f16)) / 10));
+                    if (iMax2 <= 0) {
+                        return true;
+                    }
+                    float f20 = x;
+                    int i7 = 0;
+                    float f21 = f17;
+                    while (i7 < iMax2) {
+                        float f22 = f19;
+                        int i8 = (int) f20;
+                        int i9 = (int) f21;
+                        int i10 = i6;
+                        float f23 = f18;
+                        Rect rect = new Rect(i8, i9, i8 + i3, i9 + i5);
+                        float f24 = i7 * 10;
+                        float f25 = x - f24;
+                        float f26 = f17 - f24;
+                        int i11 = 0;
+                        while (i11 <= i7) {
+                            float f27 = ((i7 - i11) * 10) + f26;
+                            float f28 = f27 + f13;
+                            if (f27 <= f11) {
+                                f28 = f11 + f13;
+                                f27 = f11;
+                            }
+                            if (f28 >= f22) {
+                                f27 = f22 - f13;
+                                f = f22;
+                            } else {
+                                f = f28;
+                            }
+                            float f29 = f25;
+                            int i12 = 0;
+                            while (i12 <= i7) {
+                                int i13 = i12;
+                                float f30 = f29 + ((i7 - i12) * 10);
+                                float f31 = f30 + f9;
+                                if (f30 <= 0.0f) {
+                                    f31 = f9 + 0.0f;
+                                    f30 = 0.0f;
+                                }
+                                if (f31 >= f23) {
+                                    f30 = i10 - i3;
+                                    f3 = f23;
+                                } else {
+                                    f3 = f31;
+                                }
+                                C٢٨٢٨ r27 = r6;
+                                int i14 = (int) f30;
+                                float f32 = f30;
+                                int i15 = (int) f27;
+                                int i16 = i2;
+                                int i17 = i3;
+                                int i18 = (int) f;
+                                if (rect.contains(i14, i15, (int) f3, i18)) {
+                                    r5 = r27;
+                                    i = i16;
+                                    f4 = f27;
+                                    f5 = f;
+                                } else {
+                                    r5 = r27;
+                                    i = i16;
+                                    f4 = f27;
+                                    f5 = f;
+                                    if (!r5.m٩١٨٩(i, f32, f3, f4, f5)) {
+                                        r2.m١١٤٥٨(f32, f4 + f11);
+                                        return true;
+                                    }
+                                }
+                                float f33 = f29 + ((i7 + i13) * 10);
+                                float f34 = f33 + f9;
+                                if (f33 <= 0.0f) {
+                                    f34 = f9;
+                                    f33 = 0.0f;
+                                }
+                                if (f34 >= f23) {
+                                    f33 = i10 - i17;
+                                    f34 = f23;
+                                }
+                                r6 = r5;
+                                i2 = i;
+                                if (!rect.contains((int) f33, i15, (int) f34, i18) && !r6.m٩١٨٩(i2, f33, f34, f4, f5)) {
+                                    r2.m١١٤٥٨(f33, f4 + f11);
+                                    return true;
+                                }
+                                i12 = i13 + 1;
+                                i7 = i7;
+                                f = f5;
+                                x = x;
+                                i3 = i17;
+                                f27 = f4;
+                                i11 = i11;
+                            }
+                            float f35 = x;
+                            int i19 = i7;
+                            int i20 = i11;
+                            int i21 = i3;
+                            float f36 = f26 + ((i19 + i20) * 10);
+                            float f37 = f36 + f13;
+                            if (f36 < f11) {
+                                f37 = f11 + f13;
+                                f36 = f11;
+                            }
+                            if (f37 > f22) {
+                                f36 = f22 - f13;
+                                f37 = f22;
+                            }
+                            float f38 = f36;
+                            int i22 = 0;
+                            while (i22 <= i19) {
+                                float f39 = f29 + ((i19 - i22) * 10);
+                                float f40 = f39 + f9;
+                                if (f39 <= 0.0f) {
+                                    f40 = f9;
+                                    f39 = 0.0f;
+                                }
+                                if (f40 > f23) {
+                                    f39 = i10 - i21;
+                                    f40 = f23;
+                                }
+                                int i23 = i19;
+                                int i24 = (int) f38;
+                                int i25 = i22;
+                                float f41 = f9;
+                                int i26 = (int) f37;
+                                if (!rect.contains((int) f39, i24, (int) f40, i26) && !r6.m٩١٨٩(i2, f39, f40, f38, f37)) {
+                                    r2.m١١٤٥٨(f39, f38 + f11);
+                                    return true;
+                                }
+                                float f42 = f29 + ((i23 + i25) * 10);
+                                float f43 = f42 + f41;
+                                if (f42 <= 0.0f) {
+                                    f42 = 0.0f;
+                                    f43 = f41;
+                                }
+                                if (f43 >= f23) {
+                                    f42 = i10 - i21;
+                                    f2 = f23;
+                                } else {
+                                    f2 = f43;
+                                }
+                                float f44 = f42;
+                                if (!rect.contains((int) f44, i24, (int) f2, i26) && !r6.m٩١٨٩(i2, f44, f2, f38, f37)) {
+                                    r2.m١١٤٥٨(f44, f38 + f11);
+                                    return true;
+                                }
+                                i22 = i25 + 1;
+                                i19 = i23;
+                                f9 = f41;
+                            }
+                            int i27 = i19;
+                            i11 = i20 + 1;
+                            f26 = f26;
+                            f25 = f29;
+                            x = f35;
+                            i7 = i27;
+                            i3 = i21;
+                        }
+                        float f45 = f26;
+                        float f46 = f25;
+                        i7++;
+                        f19 = f22;
+                        i6 = i10;
+                        f18 = f23;
+                        f21 = f45;
+                        f20 = f46;
+                    }
+                    return true;
+                }
+            }
+        }
+        return true;
+    }
+
+    public void setOnMicroContentClickListener(View.OnClickListener onClickListener) {
+        this.f١٤٧٨١ = onClickListener;
+    }
+
+    public void setPipMode(boolean z) {
+        AbstractC١٢٨٧.m٣٤٩٠("GuestMicroViewPip", AbstractC٠٠٠٠.m١١(AbstractC٣١٩٠.m٩٧٩٥("setPipMode: ", ", micPosition: ", z), this.f١٤٧٧٧, ", blankPosition: 0"));
+        this.f١٤٧٩٦ = z;
+        View viewFindViewById = findViewById(2131296860);
+        ViewGroup.LayoutParams layoutParams = viewFindViewById.getLayoutParams();
+        layoutParams.width = -1;
+        layoutParams.height = -1;
+        viewFindViewById.setLayoutParams(layoutParams);
+        FrameLayout.LayoutParams layoutParams2 = getLayoutParams();
+        if (layoutParams2 == null) {
+            layoutParams2 = new FrameLayout.LayoutParams(-2, -2);
+        }
+        CardView cardView = this.f١٤٧٩٢;
+        ViewGroup.LayoutParams layoutParams3 = cardView.getLayoutParams();
+        RecycledImageView recycledImageView = this.f١٤٧٩٣;
+        RecycledImageView recycledImageView2 = this.f١٤٧٩٠;
+        View view = this.f١٤٨٠١;
+        AppCompatTextView appCompatTextView = this.f١٤٧٧٨;
+        if (z) {
+            ((ViewGroup.LayoutParams) layoutParams2).width = AbstractC٢٤٤٠.m٨٣٣٩(getContext(), 60.0f);
+            ((ViewGroup.LayoutParams) layoutParams2).height = AbstractC٢٤٤٠.m٨٣٣٩(getContext(), 78.0f);
+            if (layoutParams3 != null) {
+                layoutParams3.width = AbstractC٢٤٤٠.m٨٣٣٩(getContext(), 54.0f);
+                layoutParams3.height = AbstractC٢٤٤٠.m٨٣٣٩(getContext(), 70.0f);
+                cardView.setLayoutParams(layoutParams3);
+            }
+            setDownMicVisible(false);
+            this.f١٤٧٩٩.setVisibility(8);
+            appCompatTextView.setVisibility(8);
+            this.f١٤٧٩٤.setVisibility(8);
+            view.setVisibility(8);
+            this.f١٤٨٠٤.setVisibility(8);
+            this.f١٤٧٨٤.setVisibility(8);
+            int i = AbstractC٢٤٤٠.m٨٣٣٩(getContext(), 36.0f);
+            C٢٨٥٤ layoutParams4 = recycledImageView2.getLayoutParams();
+            ((ViewGroup.MarginLayoutParams) layoutParams4).width = i;
+            ((ViewGroup.MarginLayoutParams) layoutParams4).height = i;
+            ((ViewGroup.MarginLayoutParams) layoutParams4).topMargin = 0;
+            layoutParams4.f١٠٩٣٨ = 0;
+            layoutParams4.f١٠٩٢٦ = 0;
+            recycledImageView2.setLayoutParams(layoutParams4);
+            int i2 = AbstractC٢٤٤٠.m٨٣٣٩(getContext(), 36.0f);
+            int i3 = AbstractC٢٤٤٠.m٨٣٣٩(getContext(), 36.0f);
+            ViewGroup.LayoutParams layoutParams5 = recycledImageView.getLayoutParams();
+            layoutParams5.width = i2;
+            layoutParams5.height = i3;
+            recycledImageView.setLayoutParams(layoutParams5);
+        } else {
+            ((ViewGroup.LayoutParams) layoutParams2).width = getResources().getDimensionPixelSize(2131165649);
+            ((ViewGroup.LayoutParams) layoutParams2).height = getResources().getDimensionPixelSize(2131165389);
+            if (layoutParams3 != null) {
+                layoutParams3.width = getResources().getDimensionPixelSize(2131165638);
+                layoutParams3.height = getResources().getDimensionPixelSize(2131165660);
+                cardView.setLayoutParams(layoutParams3);
+            }
+            int dimensionPixelSize = getResources().getDimensionPixelSize(R.dimen.dp_30);
+            int dimensionPixelSize2 = getResources().getDimensionPixelSize(R.dimen.dp_26);
+            C٢٨٥٤ layoutParams6 = recycledImageView2.getLayoutParams();
+            ((ViewGroup.MarginLayoutParams) layoutParams6).width = dimensionPixelSize;
+            ((ViewGroup.MarginLayoutParams) layoutParams6).height = dimensionPixelSize;
+            ((ViewGroup.MarginLayoutParams) layoutParams6).topMargin = dimensionPixelSize2;
+            layoutParams6.f١٠٩٣٨ = 0;
+            layoutParams6.f١٠٩٢٦ = -1;
+            recycledImageView2.setLayoutParams(layoutParams6);
+            int dimensionPixelSize3 = getResources().getDimensionPixelSize(R.dimen.dp_28);
+            int dimensionPixelSize4 = getResources().getDimensionPixelSize(R.dimen.dp_30);
+            ViewGroup.LayoutParams layoutParams7 = recycledImageView.getLayoutParams();
+            layoutParams7.width = dimensionPixelSize3;
+            layoutParams7.height = dimensionPixelSize4;
+            recycledImageView.setLayoutParams(layoutParams7);
+            view.setVisibility(0);
+            setDownMicVisible(true);
+            RoomQueueInfo roomQueueInfo = this.f١٤٧٨٩;
+            if (roomQueueInfo != null) {
+                setupView(roomQueueInfo);
+            } else {
+                appCompatTextView.setVisibility(0);
+            }
+        }
+        setLayoutParams(layoutParams2);
+    }
+
+    public void setupView(RoomQueueInfo roomQueueInfo) {
+        IMChatRoomMember iMChatRoomMember;
+        IMChatRoomMember iMChatRoomMember2;
+        IMChatRoomMember iMChatRoomMember3;
+        IMChatRoomMember iMChatRoomMember4;
+        StringBuilder sb = new StringBuilder("setupView--");
+        sb.append(this.f١٤٨٠٠ == null);
+        LogUtil.d("ॿऋओह", sb.toString());
+        this.f١٤٧٨٩ = roomQueueInfo;
+        this.f١٤٧٧٧ = roomQueueInfo.mRoomMicInfo.getPosition();
+        IMChatRoomMember iMChatRoomMember5 = roomQueueInfo.mChatRoomMember;
+        if (iMChatRoomMember5 == null) {
+            return;
+        }
+        if (this.f١٤٨٠٠ == null) {
+            this.f١٤٧٩٤.setVisibility(8);
+            RecycledImageView recycledImageView = this.f١٤٧٩٠;
+            recycledImageView.setVisibility(0);
+            ImageView imageView = this.f١٤٧٨٣;
+            imageView.setVisibility(0);
+            String mic_wave_vgg_url = iMChatRoomMember5.getMic_wave_vgg_url();
+            MicroWaveView microWaveView = this.f١٤٧٨٤;
+            SvgaMicroWaveView svgaMicroWaveView = this.f١٤٨٠٤;
+            if (mic_wave_vgg_url != null && !iMChatRoomMember5.getMic_wave_vgg_url().isEmpty()) {
+                try {
+                    this.f١٤٧٨٨ = true;
+                    svgaMicroWaveView.setSvga(DESUtils.DESAndBase64DecryptByCar(iMChatRoomMember5.getMic_wave_vgg_url()));
+                    svgaMicroWaveView.setVisibility(this.f١٤٧٩٦ ? 8 : 0);
+                    microWaveView.setVisibility(8);
+                } catch (Exception e) {
+                    LogUtil.e("ॿऋओह", e.getMessage());
+                }
+            } else if (iMChatRoomMember5.getVip() != null) {
+                this.f١٤٧٨٨ = true;
+                int vipMicWaveResource = VipResUtil.getVipMicWaveResource(iMChatRoomMember5.getVip().getVipGrade());
+                svgaMicroWaveView.setSvga(vipMicWaveResource > 0 ? AppGlobalVariable.INSTANCE.getResourceOnlinePathById(vipMicWaveResource) : "");
+                svgaMicroWaveView.setVisibility(this.f١٤٧٩٦ ? 8 : 0);
+                microWaveView.setVisibility(8);
+            } else {
+                this.f١٤٧٨٨ = false;
+                microWaveView.setVisibility(this.f١٤٧٩٦ ? 8 : 0);
+                svgaMicroWaveView.setVisibility(8);
+            }
+            recycledImageView.setImageResource(2131624897);
+            VipDetailInfo vip = iMChatRoomMember5.getVip();
+            View view = this.f١٤٨٠١;
+            CardView cardView = this.f١٤٧٩٢;
+            if (vip != null) {
+                cardView.setRadius(0.0f);
+                view.setBackgroundResource(VipResUtil.getVipVideoGuestMicroBackgroundResources(iMChatRoomMember5.getVip().getVipGrade()));
+                this.f١٤٧٩٥ = true;
+            } else {
+                cardView.setRadius(AbstractC١٢٩٥.m٣٥١١(12.0f));
+                view.setBackgroundResource(0);
+            }
+            रझॵऋ.ढऒॶख़(imageView, iMChatRoomMember5.getAvatar());
+            boolean zIsOwner = AvRoomDataManager.get().isOwner(iMChatRoomMember5.getAccount());
+            AppCompatTextView appCompatTextView = this.f١٤٧٧٨;
+            if (zIsOwner) {
+                appCompatTextView.setText(R.string.coming_soon_link_to_micro_with_broadcast);
+            } else {
+                String avatar = iMChatRoomMember5.getAvatar();
+                iMChatRoomMember5.getGender();
+                रझॵऋ.इॡॵग(recycledImageView, avatar, true, 100);
+                String nick = iMChatRoomMember5.getNick();
+                NickNameView nickNameView = this.f١٤٧٩٩;
+                nickNameView.setText(nick);
+                if (iMChatRoomMember5.getVip() != null) {
+                    nickNameView.setVipGrade(Integer.valueOf(iMChatRoomMember5.getVip().getVipGrade()));
+                }
+                C٢٨٥٤ layoutParams = appCompatTextView.getLayoutParams();
+                layoutParams.setMarginEnd(AbstractC٢٤٤٠.m٨٣٣٩(getContext(), 5.0f));
+                layoutParams.setMarginStart(AbstractC٢٤٤٠.m٨٣٣٩(getContext(), 5.0f));
+                appCompatTextView.setText(R.string.link_to_micro_with_broadcast);
+                nickNameView.setVisibility(0);
+            }
+        }
+        String account = iMChatRoomMember5.getAccount();
+        if (roomQueueInfo.isVideoMicroType()) {
+            RtcDisplayView rtcDisplayView = this.f١٤٨٠٠;
+            if (rtcDisplayView != null) {
+                rtcDisplayView.release();
+            }
+            FrameLayout frameLayout = this.f١٤٨٠٥;
+            if (frameLayout.getChildCount() != 0) {
+                frameLayout.removeAllViews();
+            }
+            boolean zIsBackgroundState = roomQueueInfo.mRoomMicInfo.isBackgroundState();
+            RecycledImageView recycledImageView2 = this.f١٤٧٩٣;
+            if (zIsBackgroundState) {
+                recycledImageView2.setVisibility(0);
+                return;
+            }
+            recycledImageView2.setVisibility(8);
+            if (AvRoomDataManager.get().isOwner(account)) {
+                RtcDisplayView rtcDisplayViewAddRtcDisplayView = RtcEngineManager.get().addRtcDisplayView(getContext(), 0, false, account, Boolean.TRUE, this.f١٤٨٠٥, (ViewGroup.LayoutParams) null);
+                this.f١٤٨٠٠ = rtcDisplayViewAddRtcDisplayView;
+                SurfaceSource.INSTANCE.setAgoraBeauty(rtcDisplayViewAddRtcDisplayView.getRenderTextureView());
+                VideoDisplayCanvas videoDisplayCanvasCreateVideoDisplayCanvas = RtcEngineManager.get().createVideoDisplayCanvas(Integer.parseInt(account), this.f١٤٨٠٠);
+                videoDisplayCanvasCreateVideoDisplayCanvas.getAgoraVideoCanvas().mirrorMode = 2;
+                RtcEngineManager.get().setupLocalVideo(videoDisplayCanvasCreateVideoDisplayCanvas);
+            } else {
+                RoomQueueInfo roomQueueMemberInfoByMicPosition = AvRoomDataManager.get().getRoomQueueMemberInfoByMicPosition(roomQueueInfo.mRoomMicInfo.getPosition());
+                StringBuilder sb2 = new StringBuilder(" refreshCustomRoomOwnerView -- ");
+                sb2.append((roomQueueMemberInfoByMicPosition == null || (iMChatRoomMember4 = roomQueueMemberInfoByMicPosition.mChatRoomMember) == null || !iMChatRoomMember4.getAccount().equals(String.valueOf(((IAuthCore) CoreManager.getCore(IAuthCore.class)).getCurrentUid()))) ? false : true);
+                LogUtil.d("ॿऋओह", sb2.toString());
+                if (RtcEngineManager.get().getAudioOrganization() == 0 || AvRoomDataManager.get().isRoomOwner() || (roomQueueMemberInfoByMicPosition != null && (iMChatRoomMember3 = roomQueueMemberInfoByMicPosition.mChatRoomMember) != null && iMChatRoomMember3.getAccount().equals(String.valueOf(((IAuthCore) CoreManager.getCore(IAuthCore.class)).getCurrentUid())))) {
+                    this.f١٤٨٠٠ = RtcEngineManager.get().addRtcDisplayView(getContext(), 0, false, account, Boolean.TRUE, this.f١٤٨٠٥, (ViewGroup.LayoutParams) null);
+                }
+                RtcEngineManager.get().setupRemoteVideo(RtcEngineManager.get().createVideoDisplayCanvas(Integer.parseInt(account), this.f١٤٨٠٠));
+            }
+        } else if (!AvRoomDataManager.get().isOwner(account)) {
+            RoomQueueInfo roomQueueMemberInfoByMicPosition2 = AvRoomDataManager.get().getRoomQueueMemberInfoByMicPosition(roomQueueInfo.mRoomMicInfo.getPosition());
+            StringBuilder sb3 = new StringBuilder(" refreshCustomRoomOwnerView -- ");
+            sb3.append((roomQueueMemberInfoByMicPosition2 == null || (iMChatRoomMember2 = roomQueueMemberInfoByMicPosition2.mChatRoomMember) == null || !iMChatRoomMember2.getAccount().equals(String.valueOf(((IAuthCore) CoreManager.getCore(IAuthCore.class)).getCurrentUid()))) ? false : true);
+            LogUtil.d("ॿऋओह", sb3.toString());
+            if (RtcEngineManager.get().getAudioOrganization() == 0 || AvRoomDataManager.get().isRoomOwner() || (roomQueueMemberInfoByMicPosition2 != null && (iMChatRoomMember = roomQueueMemberInfoByMicPosition2.mChatRoomMember) != null && iMChatRoomMember.getAccount().equals(String.valueOf(((IAuthCore) CoreManager.getCore(IAuthCore.class)).getCurrentUid())))) {
+                RtcEngineManager.get().setupRemoteVideo(RtcEngineManager.get().createVideoDisplayCanvas(Integer.parseInt(account), (RtcDisplayView) null));
+            }
+        }
+        if (AvRoomDataManager.get().isOwner(account)) {
+            m١١٤٥٧();
+            return;
+        }
+        boolean zIsVideoLiveRoom = AvRoomDataManager.get().isVideoLiveRoom();
+        View view2 = this.f١٤٨٠٢;
+        View view3 = this.f١٤٧٨٢;
+        if (zIsVideoLiveRoom && AvRoomDataManager.get().isRoomOwner()) {
+            view3.setVisibility(0);
+            view2.setVisibility(0);
+        } else {
+            view3.setVisibility(8);
+            view2.setVisibility(8);
+        }
+    }
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final void m١١٤٥٦() {
+        LogUtil.d("ॿऋओह", "release--");
+        RtcDisplayView rtcDisplayView = this.f١٤٨٠٠;
+        if (rtcDisplayView != null) {
+            rtcDisplayView.release();
+            this.f١٤٨٠٠ = null;
+        }
+        this.f١٤٧٨١ = null;
+        this.f١٤٧٨٩ = null;
+        this.f١٤٨٠٥.removeAllViews();
+    }
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final void m١١٤٥٧() {
+        IMChatRoomMember iMChatRoomMember;
+        StringBuilder sb = new StringBuilder("startFirstFrame--roomQueueInfo ");
+        sb.append(this.f١٤٧٨٩ == null);
+        LogUtil.d("ॿऋओह", sb.toString());
+        RoomQueueInfo roomQueueInfo = this.f١٤٧٨٩;
+        if (roomQueueInfo == null || (iMChatRoomMember = roomQueueInfo.mChatRoomMember) == null) {
+            return;
+        }
+        LogUtil.d("ॿऋओह", "startFirstFrame--isVideoMicroType " + this.f١٤٧٨٩.isVideoMicroType());
+        boolean zIsVideoMicroType = this.f١٤٧٨٩.isVideoMicroType();
+        RecycledImageView recycledImageView = this.f١٤٧٩٠;
+        if (zIsVideoMicroType) {
+            recycledImageView.setVisibility(8);
+            this.f١٤٨٠٤.setVisibility(8);
+            this.f١٤٧٨٤.setVisibility(8);
+            VipDetailInfo vip = iMChatRoomMember.getVip();
+            View view = this.f١٤٨٠١;
+            CardView cardView = this.f١٤٧٩٢;
+            if (vip != null) {
+                cardView.setRadius(0.0f);
+                view.setBackgroundResource(VipResUtil.getVipVideoGuestMicroBackgroundResources(iMChatRoomMember.getVip().getVipGrade()));
+            } else {
+                cardView.setRadius(AbstractC١٢٩٥.m٣٥١١(12.0f));
+                view.setBackgroundResource(0);
+            }
+        } else {
+            String avatar = iMChatRoomMember.getAvatar();
+            iMChatRoomMember.getGender();
+            रझॵऋ.इॡॵग(recycledImageView, avatar, true, 100);
+        }
+        String account = iMChatRoomMember.getAccount();
+        boolean zIsVideoLiveRoom = AvRoomDataManager.get().isVideoLiveRoom();
+        View view2 = this.f١٤٨٠٢;
+        View view3 = this.f١٤٧٨٢;
+        if (zIsVideoLiveRoom && (AvRoomDataManager.get().isRoomOwner() || AvRoomDataManager.get().isOwner(account))) {
+            view3.setVisibility(0);
+            view2.setVisibility(0);
+        } else {
+            view3.setVisibility(8);
+            view2.setVisibility(8);
+        }
+        this.f١٤٧٩٤.setVisibility(0);
+        this.f١٤٧٧٨.setVisibility(8);
+        String nick = iMChatRoomMember.getNick();
+        NickNameView nickNameView = this.f١٤٧٩٩;
+        nickNameView.setText(nick);
+        if (iMChatRoomMember.getVip() != null) {
+            nickNameView.setVipGrade(Integer.valueOf(iMChatRoomMember.getVip().getVipGrade()));
+        }
+        nickNameView.setVisibility(0);
+    }
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final void m١١٤٥٨(float f, float f2) {
+        float x = getX();
+        float y = getY();
+        long jSqrt = (long) ((((float) Math.sqrt(Math.pow(f2 - y, 2.0d) + Math.pow(f - x, 2.0d))) / 100.0f) * 100.0f);
+        ValueAnimator valueAnimatorOfFloat = ValueAnimator.ofFloat(new float[]{0.0f, 1.0f});
+        this.f١٤٧٨٦ = valueAnimatorOfFloat;
+        valueAnimatorOfFloat.setDuration(jSqrt);
+        this.f١٤٧٨٦.setInterpolator(new LinearInterpolator());
+        this.f١٤٧٨٦.addUpdateListener(new C٤١٨٠(this, x, f, y, f2));
+        ValueAnimator valueAnimator = this.f١٤٧٨٦;
+        if (valueAnimator == null || valueAnimator.isRunning()) {
+            return;
+        }
+        this.f١٤٧٨٦.start();
+    }
+
+    public FrameLayout.LayoutParams getParams() {
+        FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(-2, -2);
+        if (AvRoomDataManager.get().isBiuniqueVideoRoom()) {
+            layoutParams.gravity = 8388661;
+            layoutParams.setMargins(layoutParams.leftMargin, getResources().getDimensionPixelOffset(2131166195), AbstractC٢٤٤٠.m٨٣٣٩(getContext(), 20.0f), layoutParams.bottomMargin);
+            return layoutParams;
+        }
+        layoutParams.gravity = 8388693;
+        layoutParams.setMargins(layoutParams.leftMargin, layoutParams.topMargin, AbstractC٢٤٤٠.m٨٣٣٩(getContext(), 10.0f), getResources().getDimensionPixelOffset(2131166194));
+        return layoutParams;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٤٧/C٤٣٠١.java
+// ============================================================================
+package p٣٤٧;
+
+import com.dika.mobile.room.avroom.other.InterfaceC١٥١٥;
+import com.dika.mobile.room.avroom.widget.micro.AudioMicView;
+import com.tongdaxing.erban.libcommon.ext.ळउॷठ;
+import com.tongdaxing.xchat_core.bean.IMChatRoomMember;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: ॾॼतथ.ॿशऔठ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final /* synthetic */ class C٤٣٠١ implements Function1 {
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final /* synthetic */ int f١٤٨٠٧;
+
+    /* JADX INFO: renamed from: ळउॷठ, reason: contains not printable characters */
+    public final /* synthetic */ int f١٤٨٠٨;
+
+    /* JADX INFO: renamed from: ॺटॸऎ, reason: contains not printable characters */
+    public final /* synthetic */ IMChatRoomMember f١٤٨٠٩;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public final /* synthetic */ AudioMicView f١٤٨١٠;
+
+    public /* synthetic */ C٤٣٠١(AudioMicView audioMicView, int i, IMChatRoomMember iMChatRoomMember, int i2) {
+        this.f١٤٨٠٧ = i2;
+        this.f١٤٨١٠ = audioMicView;
+        this.f١٤٨٠٨ = i;
+        this.f١٤٨٠٩ = iMChatRoomMember;
+    }
+
+    public final Object invoke(Object obj) {
+        int i = this.f١٤٨٠٨;
+        AudioMicView audioMicView = this.f١٤٨١٠;
+        IMChatRoomMember iMChatRoomMember = this.f١٤٨٠٩;
+        switch (this.f١٤٨٠٧) {
+            case 0:
+                InterfaceC١٥١٥ r6 = audioMicView.f٥٢٧٧;
+                if (r6 != null) {
+                    r6.mo٤٨٦٩(iMChatRoomMember, i);
+                }
+                break;
+            default:
+                ळउॷठ r7 = (ळउॷठ) obj;
+                int i2 = AudioMicView.f٥٢٧١;
+                Intrinsics.checkNotNullParameter(r7, "$this$setThrottleClickListener");
+                C٤٣٠١ r3 = new C٤٣٠١(audioMicView, i, iMChatRoomMember, 0);
+                r7.getClass();
+                Intrinsics.checkNotNullParameter(r3, "onThrottleClick");
+                r7.ॿशऔठ = r3;
+                break;
+        }
+        return Unit.ओथऱछ;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٤٧/RunnableC٤٢٧٨.java
+// ============================================================================
+package p٣٤٧;
+
+import com.dika.mobile.room.avroom.widget.micro.AudioMicroView;
+
+/* JADX INFO: renamed from: ॾॼतथ.ऍरछय, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class RunnableC٤٢٧٨ implements Runnable {
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final /* synthetic */ int f١٤٧٢٧;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public final /* synthetic */ AudioMicroView f١٤٧٢٨;
+
+    public /* synthetic */ RunnableC٤٢٧٨(AudioMicroView audioMicroView, int i) {
+        this.f١٤٧٢٧ = i;
+        this.f١٤٧٢٨ = audioMicroView;
+    }
+
+    public final void run() {
+        switch (this.f١٤٧٢٧) {
+            case 0:
+                AudioMicroView.m٥١٤٧(this.f١٤٧٢٨);
+                break;
+            default:
+                AudioMicroView.m٥١٤٧(this.f١٤٧٢٨);
+                break;
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٤٧/RunnableC٤٢٨٣.java
+// ============================================================================
+package p٣٤٧;
+
+import com.dika.mobile.room.avroom.widget.micro.AudioRoomPipView;
+
+/* JADX INFO: renamed from: ॾॼतथ.छऎएध, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final /* synthetic */ class RunnableC٤٢٨٣ implements Runnable {
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final /* synthetic */ int f١٤٧٣٩;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public final /* synthetic */ AudioRoomPipView f١٤٧٤٠;
+
+    public /* synthetic */ RunnableC٤٢٨٣(AudioRoomPipView audioRoomPipView, int i) {
+        this.f١٤٧٣٩ = i;
+        this.f١٤٧٤٠ = audioRoomPipView;
+    }
+
+    public final void run() {
+        AudioRoomPipView audioRoomPipView = this.f١٤٧٤٠;
+        switch (this.f١٤٧٣٩) {
+            case 0:
+                int i = AudioRoomPipView.f٥٣٠٨;
+                audioRoomPipView.m٥١٧١();
+                break;
+            default:
+                int i2 = AudioRoomPipView.f٥٣٠٨;
+                audioRoomPipView.m٥١٧٢();
+                break;
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٤٧/RunnableC٤٢٩٩.java
+// ============================================================================
+package p٣٤٧;
+
+import android.util.SparseArray;
+import com.dika.mobile.room.avroom.widget.micro.AudioMicNormalLayout;
+
+/* JADX INFO: renamed from: ॾॼतथ.ॺलऎऑ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final /* synthetic */ class RunnableC٤٢٩٩ implements Runnable {
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final /* synthetic */ int f١٤٧٧٥;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public final /* synthetic */ AudioMicNormalLayout f١٤٧٧٦;
+
+    public /* synthetic */ RunnableC٤٢٩٩(AudioMicNormalLayout audioMicNormalLayout, int i) {
+        this.f١٤٧٧٥ = i;
+        this.f١٤٧٧٦ = audioMicNormalLayout;
+    }
+
+    public final void run() {
+        AudioMicNormalLayout audioMicNormalLayout = this.f١٤٧٧٦;
+        switch (this.f١٤٧٧٥) {
+            case 0:
+                SparseArray sparseArray = AudioMicNormalLayout.f٥٢٥١;
+                audioMicNormalLayout.m٥١٢٦();
+                break;
+            case 1:
+                SparseArray sparseArray2 = AudioMicNormalLayout.f٥٢٥١;
+                audioMicNormalLayout.m٥١٢٦();
+                break;
+            default:
+                SparseArray sparseArray3 = AudioMicNormalLayout.f٥٢٥١;
+                audioMicNormalLayout.m٥١٢٦();
+                break;
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٤٨/C٤٣٠٢.java
+// ============================================================================
+package p٣٤٨;
+
+import com.tongdaxing.xchat_core.model.BaseMvpModel;
+
+/* JADX INFO: renamed from: ॿइऊऩ.ओथऱछ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class C٤٣٠٢ extends BaseMvpModel {
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٤٩/AbstractC٤٣٠٣.java
+// ============================================================================
+package p٣٤٩;
+
+import android.content.pm.PackageInfo;
+import android.content.pm.PackageManager;
+import android.content.pm.Signature;
+import android.content.pm.SigningInfo;
+
+/* JADX INFO: renamed from: ॿऋओह.ओथऱछ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public abstract class AbstractC٤٣٠٣ {
+    /* JADX INFO: renamed from: इॡॵग, reason: contains not printable characters */
+    public static boolean m١١٤٦٠(PackageManager packageManager, String str, byte[] bArr, int i) {
+        return packageManager.hasSigningCertificate(str, bArr, i);
+    }
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public static Signature[] m١١٤٦١(SigningInfo signingInfo) {
+        return signingInfo.getApkContentsSigners();
+    }
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public static Signature[] m١١٤٦٢(SigningInfo signingInfo) {
+        return signingInfo.getSigningCertificateHistory();
+    }
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public static long m١١٤٦٣(PackageInfo packageInfo) {
+        return packageInfo.getLongVersionCode();
+    }
+
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public static boolean m١١٤٦٤(SigningInfo signingInfo) {
+        return signingInfo.hasMultipleSigners();
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٠/C٤٣٠٥.java
+// ============================================================================
+package p٣٥٠;
+
+import android.widget.EditText;
+import com.dika.mobile.room.audio.activity.MusicPlayerListActivity;
+import com.tongdaxing.erban.libcommon.ext.ळउॷठ;
+import com.tongdaxing.erban.libcommon.ext.ॺलऎऑ;
+import com.tongdaxing.xchat_core.player.IPlayerCore;
+import com.tongdaxing.xchat_framework.coremanager.CoreManager;
+import java.util.List;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: ॿऐॻञ.ओथऱछ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final /* synthetic */ class C٤٣٠٥ implements Function1 {
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final /* synthetic */ int f١٤٨١٢;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public final /* synthetic */ MusicPlayerListActivity f١٤٨١٣;
+
+    public /* synthetic */ C٤٣٠٥(MusicPlayerListActivity musicPlayerListActivity, int i) {
+        this.f١٤٨١٢ = i;
+        this.f١٤٨١٣ = musicPlayerListActivity;
+    }
+
+    /* JADX WARN: Type inference failed for: r3v0, types: [androidx.activity.अधबह, com.dika.mobile.room.audio.activity.MusicPlayerListActivity] */
+    public final Object invoke(Object obj) {
+        ?? r3 = this.f١٤٨١٣;
+        switch (this.f١٤٨١٢) {
+            case 0:
+                r3.f٤٢٦٠ = (List) obj;
+                r3.m٤١١٥();
+                r3.f٤٢٥٧ = CoreManager.getCore(IPlayerCore.class).getCurrent();
+                r3.m٤١١٦();
+                break;
+            case 1:
+                ळउॷठ r6 = (ळउॷठ) obj;
+                int i = MusicPlayerListActivity.f٤٢٥٤;
+                Intrinsics.checkNotNullParameter(r6, "$this$setThrottleClickListener");
+                C٤٣٠٥ r0 = new C٤٣٠٥(r3, 7);
+                r6.getClass();
+                Intrinsics.checkNotNullParameter(r0, "onThrottleClick");
+                r6.ॿशऔठ = r0;
+                break;
+            case 2:
+                ळउॷठ r7 = (ळउॷठ) obj;
+                int i2 = MusicPlayerListActivity.f٤٢٥٤;
+                Intrinsics.checkNotNullParameter(r7, "$this$setThrottleClickListener");
+                C٤٣٠٥ r1 = new C٤٣٠٥(r3, 6);
+                r7.getClass();
+                Intrinsics.checkNotNullParameter(r1, "onThrottleClick");
+                r7.ॿशऔठ = r1;
+                break;
+            case 3:
+                ळउॷठ r8 = (ळउॷठ) obj;
+                int i3 = MusicPlayerListActivity.f٤٢٥٤;
+                Intrinsics.checkNotNullParameter(r8, "$this$setThrottleClickListener");
+                C٤٣٠٥ r2 = new C٤٣٠٥(r3, 8);
+                r8.getClass();
+                Intrinsics.checkNotNullParameter(r2, "onThrottleClick");
+                r8.ॿशऔठ = r2;
+                break;
+            case 4:
+                int i4 = MusicPlayerListActivity.f٤٢٥٤;
+                r3.onReloadData();
+                break;
+            case 5:
+                int i5 = MusicPlayerListActivity.f٤٢٥٤;
+                r3.getOnBackPressedDispatcher().m١٢٥();
+                break;
+            case 6:
+                ॺलऎऑ.ङछॿश(r3.f٤٢٦٢);
+                ॺलऎऑ.ढऒॶख़(r3.f٤٢٥٥);
+                EditText editText = r3.f٤٢٥٦;
+                if (editText != null) {
+                    editText.setText("");
+                }
+                r3.f٤٢٧٢ = "";
+                r3.showKeyboard(false);
+                break;
+            case 7:
+                ॺलऎऑ.ढऒॶख़(r3.f٤٢٦٢);
+                ॺलऎऑ.अधबह(r3.f٤٢٥٥);
+                r3.showKeyboard(true);
+                break;
+            case 8:
+                EditText editText2 = r3.f٤٢٥٦;
+                if (editText2 != null) {
+                    editText2.setText("");
+                }
+                r3.f٤٢٧٢ = "";
+                break;
+            case 9:
+                ळउॷठ r9 = (ळउॷठ) obj;
+                int i6 = MusicPlayerListActivity.f٤٢٥٤;
+                Intrinsics.checkNotNullParameter(r9, "$this$setThrottleClickListener");
+                C٤٣٠٥ r4 = new C٤٣٠٥(r3, 5);
+                r9.getClass();
+                Intrinsics.checkNotNullParameter(r4, "onThrottleClick");
+                r9.ॿशऔठ = r4;
+                break;
+            default:
+                ळउॷठ r10 = (ळउॷठ) obj;
+                int i7 = MusicPlayerListActivity.f٤٢٥٤;
+                Intrinsics.checkNotNullParameter(r10, "$this$setThrottleClickListener");
+                C٤٣٠٥ r5 = new C٤٣٠٥(r3, 4);
+                r10.getClass();
+                Intrinsics.checkNotNullParameter(r5, "onThrottleClick");
+                r10.ॿशऔठ = r5;
+                break;
+        }
+        return Unit.ओथऱछ;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٠/HandlerC٤٣٠٤.java
+// ============================================================================
+package p٣٥٠;
+
+import android.os.Handler;
+import android.os.Looper;
+import android.os.Message;
+import com.dika.mobile.room.audio.activity.ScanLocalMusicListActivity;
+import java.lang.ref.WeakReference;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: ॿऐॻञ.इॡॵग, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class HandlerC٤٣٠٤ extends Handler {
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final WeakReference f١٤٨١١;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public HandlerC٤٣٠٤(ScanLocalMusicListActivity scanLocalMusicListActivity) {
+        super(Looper.getMainLooper());
+        Intrinsics.checkNotNullParameter(scanLocalMusicListActivity, "view");
+        this.f١٤٨١١ = new WeakReference(scanLocalMusicListActivity);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalStateException */
+    public final void handleMessage(Message message) throws IllegalStateException, IllegalArgumentException {
+        ScanLocalMusicListActivity scanLocalMusicListActivity;
+        Intrinsics.checkNotNullParameter(message, "msg");
+        super.handleMessage(message);
+        if (message.what != 0 || (scanLocalMusicListActivity = (ScanLocalMusicListActivity) this.f١٤٨١١.get()) == null) {
+            return;
+        }
+        scanLocalMusicListActivity.m٤١٢٥();
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٠/HandlerC٤٣٠٦.java
+// ============================================================================
+package p٣٥٠;
+
+import android.os.Handler;
+import android.os.Looper;
+import android.os.Message;
+import com.dika.mobile.room.audio.activity.MusicPlayerListActivity;
+import java.lang.ref.WeakReference;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: ॿऐॻञ.ञड़ख़ॡ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class HandlerC٤٣٠٦ extends Handler {
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final WeakReference f١٤٨١٤;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public HandlerC٤٣٠٦(MusicPlayerListActivity musicPlayerListActivity) {
+        super(Looper.getMainLooper());
+        Intrinsics.checkNotNullParameter(musicPlayerListActivity, "view");
+        this.f١٤٨١٤ = new WeakReference(musicPlayerListActivity);
+    }
+
+    public final void handleMessage(Message message) {
+        MusicPlayerListActivity musicPlayerListActivity;
+        Intrinsics.checkNotNullParameter(message, "msg");
+        super.handleMessage(message);
+        if (message.what != 0 || (musicPlayerListActivity = (MusicPlayerListActivity) this.f١٤٨١٤.get()) == null) {
+            return;
+        }
+        musicPlayerListActivity.m٤١١٥();
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥١/AbstractC٤٣٠٩.java
+// ============================================================================
+package p٣٥١;
+
+import android.content.BroadcastReceiver;
+import android.util.SparseArray;
+
+/* JADX INFO: renamed from: ॿगक़ढ.ओथऱछ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public abstract class AbstractC٤٣٠٩ extends BroadcastReceiver {
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public static final SparseArray f١٤٨١٩ = new SparseArray();
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public static int f١٤٨٢٠ = 1;
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٢/AbstractC٤٣١٠.java
+// ============================================================================
+package p٣٥٢;
+
+import android.R;
+
+/* JADX INFO: renamed from: ॿञऱआ.ओथऱछ, reason: contains not printable characters */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public abstract class AbstractC٤٣١٠ {
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public static final int[] f١٤٨٢١ = {R.attr.orientation};
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/AbstractC٤٣٢٤.java
+// ============================================================================
+package p٣٥٣;
+
+import android.content.Context;
+import android.graphics.Rect;
+import android.view.MenuItem;
+import android.view.View;
+import android.widget.AdapterView;
+import android.widget.FrameLayout;
+import android.widget.HeaderViewListAdapter;
+import android.widget.ListAdapter;
+import android.widget.PopupWindow;
+
+/* JADX INFO: renamed from: ॿशऔठ.ढऒॶख़, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public abstract class AbstractC٤٣٢٤ implements InterfaceC٤٣٣٣, InterfaceC٤٣١٦, AdapterView.OnItemClickListener {
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public Rect f١٤٨٦٣;
+
+    /* JADX INFO: renamed from: अरचॶ, reason: contains not printable characters */
+    public static boolean m١١٥٠٢(MenuC٤٣٣٥ r5) {
+        int size = r5.f١٤٩٣٦.size();
+        for (int i = 0; i < size; i++) {
+            MenuItem item = r5.getItem(i);
+            if (item.isVisible() && item.getIcon() != null) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /* JADX INFO: renamed from: ऍरछय, reason: contains not printable characters */
+    public static int m١١٥٠٣(ListAdapter listAdapter, Context context, int i) {
+        int iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(0, 0);
+        int iMakeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(0, 0);
+        int count = listAdapter.getCount();
+        int i2 = 0;
+        int i3 = 0;
+        FrameLayout frameLayout = null;
+        View view = null;
+        for (int i4 = 0; i4 < count; i4++) {
+            int itemViewType = listAdapter.getItemViewType(i4);
+            if (itemViewType != i3) {
+                view = null;
+                i3 = itemViewType;
+            }
+            if (frameLayout == null) {
+                frameLayout = new FrameLayout(context);
+            }
+            view = listAdapter.getView(i4, view, frameLayout);
+            view.measure(iMakeMeasureSpec, iMakeMeasureSpec2);
+            int measuredWidth = view.getMeasuredWidth();
+            if (measuredWidth >= i) {
+                return i;
+            }
+            if (measuredWidth > i2) {
+                i2 = measuredWidth;
+            }
+        }
+        return i2;
+    }
+
+    public final void onItemClick(AdapterView adapterView, View view, int i, long j) {
+        HeaderViewListAdapter headerViewListAdapter = (ListAdapter) adapterView.getAdapter();
+        (headerViewListAdapter instanceof HeaderViewListAdapter ? (C٤٣٢٨) headerViewListAdapter.getWrappedAdapter() : (C٤٣٢٨) headerViewListAdapter).f١٤٨٩٨.m١١٥٦٤((MenuItem) headerViewListAdapter.getItem(i), this, !(this instanceof ViewOnKeyListenerC٤٣٣٦) ? 0 : 4);
+    }
+
+    /* JADX INFO: renamed from: अधबह, reason: contains not printable characters */
+    public abstract void mo١١٥٧٣(boolean z);
+
+    /* JADX INFO: renamed from: घसथॼ, reason: contains not printable characters */
+    public abstract void mo١١٥٧٨(boolean z);
+
+    /* JADX INFO: renamed from: ङछॿश, reason: contains not printable characters */
+    public abstract void mo١١٥٧٩(View view);
+
+    /* JADX INFO: renamed from: छऎएध, reason: contains not printable characters */
+    public abstract void mo١١٥٨٠(int i);
+
+    /* JADX INFO: renamed from: ढऒॶख़, reason: contains not printable characters */
+    public abstract void mo١١٥٨٢(PopupWindow.OnDismissListener onDismissListener);
+
+    /* JADX INFO: renamed from: थछबॼ, reason: contains not printable characters */
+    public abstract void mo١١٥٨٣(MenuC٤٣٣٥ r1);
+
+    /* JADX INFO: renamed from: दॾउऑ, reason: contains not printable characters */
+    public abstract void mo١١٥٨٤(int i);
+
+    @Override // p٣٥٣.InterfaceC٤٣١٦
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final boolean mo١١٥١٢(C٤٣٢٥ r1) {
+        return false;
+    }
+
+    @Override // p٣٥٣.InterfaceC٤٣١٦
+    /* JADX INFO: renamed from: ळउॷठ, reason: contains not printable characters */
+    public final boolean mo١١٥١٣(C٤٣٢٥ r1) {
+        return false;
+    }
+
+    /* JADX INFO: renamed from: ऴइवम, reason: contains not printable characters */
+    public abstract void mo١١٥٨٥(int i);
+
+    @Override // p٣٥٣.InterfaceC٤٣١٦
+    /* JADX INFO: renamed from: छकवध, reason: contains not printable characters */
+    public final void mo١١٥٠٨(Context context, MenuC٤٣٣٥ r2) {
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/AbstractC٤٣٣١.java
+// ============================================================================
+package p٣٥٣;
+
+/* JADX INFO: renamed from: ॿशऔठ.षग़य़ख, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public abstract class AbstractC٤٣٣١ {
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/C٤٣١٣.java
+// ============================================================================
+package p٣٥٣;
+
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.BaseAdapter;
+import java.util.ArrayList;
+
+/* JADX INFO: renamed from: ॿशऔठ.इॡॵग, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class C٤٣١٣ extends BaseAdapter {
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public int f١٤٨٢٤ = -1;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public final /* synthetic */ C٤٣١٤ f١٤٨٢٥;
+
+    public C٤٣١٣(C٤٣١٤ r1) {
+        this.f١٤٨٢٥ = r1;
+        m١١٤٦٧();
+    }
+
+    public final int getCount() {
+        C٤٣١٤ r0 = this.f١٤٨٢٥;
+        MenuC٤٣٣٥ r1 = r0.f١٤٨٢٩;
+        r1.m١١٥٦٦();
+        int size = r1.f١٤٩٥٣.size();
+        r0.getClass();
+        return this.f١٤٨٢٤ < 0 ? size : size - 1;
+    }
+
+    public final long getItemId(int i) {
+        return i;
+    }
+
+    public final View getView(int i, View view, ViewGroup viewGroup) {
+        if (view == null) {
+            view = this.f١٤٨٢٥.f١٤٨٣١.inflate(2131492880, viewGroup, false);
+        }
+        ((InterfaceC٤٣٣٤) view).mo١١٥٤٩(getItem(i));
+        return view;
+    }
+
+    public final void notifyDataSetChanged() {
+        m١١٤٦٧();
+        super.notifyDataSetChanged();
+    }
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final void m١١٤٦٧() {
+        MenuC٤٣٣٥ r0 = this.f١٤٨٢٥.f١٤٨٢٩;
+        C٤٣٢٥ r1 = r0.f١٤٩٣٨;
+        if (r1 != null) {
+            r0.m١١٥٦٦();
+            ArrayList arrayList = r0.f١٤٩٥٣;
+            int size = arrayList.size();
+            for (int i = 0; i < size; i++) {
+                if (((C٤٣٢٥) arrayList.get(i)) == r1) {
+                    this.f١٤٨٢٤ = i;
+                    return;
+                }
+            }
+        }
+        this.f١٤٨٢٤ = -1;
+    }
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters and merged with bridge method [inline-methods] */
+    public final C٤٣٢٥ getItem(int i) {
+        C٤٣١٤ r0 = this.f١٤٨٢٥;
+        MenuC٤٣٣٥ r1 = r0.f١٤٨٢٩;
+        r1.m١١٥٦٦();
+        ArrayList arrayList = r1.f١٤٩٥٣;
+        r0.getClass();
+        int i2 = this.f١٤٨٢٤;
+        if (i2 >= 0 && i >= i2) {
+            i++;
+        }
+        return (C٤٣٢٥) arrayList.get(i);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/C٤٣١٤.java
+// ============================================================================
+package p٣٥٣;
+
+import android.content.Context;
+import android.content.ContextWrapper;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.WindowManager;
+import android.widget.AdapterView;
+import androidx.appcompat.view.menu.ExpandedMenuView;
+import androidx.room.C٠٩٢٥;
+import p٠٢٠.C٢٤٦٢;
+import p٠٢٠.DialogInterfaceC٢٤٨٨;
+
+/* JADX INFO: renamed from: ॿशऔठ.ईॽॺड, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class C٤٣١٤ implements InterfaceC٤٣١٦, AdapterView.OnItemClickListener {
+
+    /* JADX INFO: renamed from: छकवध, reason: contains not printable characters */
+    public InterfaceC٤٣١٢ f١٤٨٢٦;
+
+    /* JADX INFO: renamed from: थछबॼ, reason: contains not printable characters */
+    public C٤٣١٣ f١٤٨٢٧;
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public Context f١٤٨٢٨;
+
+    /* JADX INFO: renamed from: ळउॷठ, reason: contains not printable characters */
+    public MenuC٤٣٣٥ f١٤٨٢٩;
+
+    /* JADX INFO: renamed from: ॺटॸऎ, reason: contains not printable characters */
+    public ExpandedMenuView f١٤٨٣٠;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public LayoutInflater f١٤٨٣١;
+
+    public C٤٣١٤(ContextWrapper contextWrapper) {
+        this.f١٤٨٢٨ = contextWrapper;
+        this.f١٤٨٣١ = LayoutInflater.from(contextWrapper);
+    }
+
+    public final void onItemClick(AdapterView adapterView, View view, int i, long j) {
+        this.f١٤٨٢٩.m١١٥٦٤(this.f١٤٨٢٧.getItem(i), this, 0);
+    }
+
+    @Override // p٣٥٣.InterfaceC٤٣١٦
+    /* JADX INFO: renamed from: इॡॵग, reason: contains not printable characters */
+    public final void mo١١٥٧٤() {
+        C٤٣١٣ r0 = this.f١٤٨٢٧;
+        if (r0 != null) {
+            r0.notifyDataSetChanged();
+        }
+    }
+
+    @Override // p٣٥٣.InterfaceC٤٣١٦
+    /* JADX INFO: renamed from: छकवध, reason: contains not printable characters */
+    public final void mo١١٥٠٨(Context context, MenuC٤٣٣٥ r3) {
+        if (this.f١٤٨٢٨ != null) {
+            this.f١٤٨٢٨ = context;
+            if (this.f١٤٨٣١ == null) {
+                this.f١٤٨٣١ = LayoutInflater.from(context);
+            }
+        }
+        this.f١٤٨٢٩ = r3;
+        C٤٣١٣ r2 = this.f١٤٨٢٧;
+        if (r2 != null) {
+            r2.notifyDataSetChanged();
+        }
+    }
+
+    @Override // p٣٥٣.InterfaceC٤٣١٦
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final void mo١١٥٨١(InterfaceC٤٣١٢ r1) {
+        throw null;
+    }
+
+    @Override // p٣٥٣.InterfaceC٤٣١٦
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final boolean mo١١٥١٢(C٤٣٢٥ r1) {
+        return false;
+    }
+
+    @Override // p٣٥٣.InterfaceC٤٣١٦
+    /* JADX INFO: renamed from: ळउॷठ, reason: contains not printable characters */
+    public final boolean mo١١٥١٣(C٤٣٢٥ r1) {
+        return false;
+    }
+
+    @Override // p٣٥٣.InterfaceC٤٣١٦
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final void mo١١٥٨٦(MenuC٤٣٣٥ r2, boolean z) {
+        InterfaceC٤٣١٢ r0 = this.f١٤٨٢٦;
+        if (r0 != null) {
+            r0.mo١١٤٩٣(r2, z);
+        }
+    }
+
+    @Override // p٣٥٣.InterfaceC٤٣١٦
+    /* JADX INFO: renamed from: ॺटॸऎ, reason: contains not printable characters */
+    public final boolean mo١١٥٨٧(SubMenuC٤٣٢٢ r7) {
+        if (!r7.hasVisibleItems()) {
+            return false;
+        }
+        DialogInterfaceOnKeyListenerC٤٣٢١ r0 = new DialogInterfaceOnKeyListenerC٤٣٢١();
+        r0.f١٤٨٥٥ = r7;
+        Context context = r7.f١٤٩٣٩;
+        C٠٩٢٥ r1 = new C٠٩٢٥(context);
+        C٢٤٦٢ r4 = (C٢٤٦٢) r1.f٢٤٥٣;
+        C٤٣١٤ r3 = new C٤٣١٤(r4.f٩٧٦٥);
+        r0.f١٤٨٥٦ = r3;
+        r3.f١٤٨٢٦ = r0;
+        r7.m١١٥٦٨(r3, context);
+        C٤٣١٤ r2 = r0.f١٤٨٥٦;
+        if (r2.f١٤٨٢٧ == null) {
+            r2.f١٤٨٢٧ = new C٤٣١٣(r2);
+        }
+        r4.f٩٧٦٩ = r2.f١٤٨٢٧;
+        r4.f٩٧٦٤ = r0;
+        View view = r7.f١٤٩٣٣;
+        if (view != null) {
+            r4.f٩٧٦٢ = view;
+        } else {
+            r4.f٩٧٦٨ = r7.f١٤٩٤١;
+            r4.f٩٧٧٤ = r7.f١٤٩٣٧;
+        }
+        r4.f٩٧٦٧ = r0;
+        DialogInterfaceC٢٤٨٨ r5 = r1.m٢٧٦٩();
+        r0.f١٤٨٥٧ = r5;
+        r5.setOnDismissListener(r0);
+        WindowManager.LayoutParams attributes = r0.f١٤٨٥٧.getWindow().getAttributes();
+        attributes.type = 1003;
+        attributes.flags |= 131072;
+        r0.f١٤٨٥٧.show();
+        InterfaceC٤٣١٢ r6 = this.f١٤٨٢٦;
+        if (r6 == null) {
+            return true;
+        }
+        r6.mo١١٤٩٢(r7);
+        return true;
+    }
+
+    @Override // p٣٥٣.InterfaceC٤٣١٦
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public final boolean mo١١٥٨٨() {
+        return false;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/C٤٣١٧.java
+// ============================================================================
+package p٣٥٣;
+
+import android.R;
+import android.content.Context;
+import android.content.Intent;
+import android.content.res.ColorStateList;
+import android.graphics.PorterDuff;
+import android.graphics.drawable.Drawable;
+import android.view.ActionProvider;
+import android.view.ContextMenu;
+import android.view.KeyEvent;
+import android.view.MenuItem;
+import android.view.SubMenu;
+import android.view.View;
+import p١٠٩.InterfaceMenuItemC٣٠١٥;
+import p٢٥٢.AbstractC٣٧٢٨;
+import p٢٨٤.AbstractC٣٨٦٨;
+
+/* JADX INFO: renamed from: ॿशऔठ.ओथऱछ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class C٤٣١٧ implements InterfaceMenuItemC٣٠١٥ {
+
+    /* JADX INFO: renamed from: अधबह, reason: contains not printable characters */
+    public boolean f١٤٨٣٥;
+
+    /* JADX INFO: renamed from: इॡॵग, reason: contains not printable characters */
+    public int f١٤٨٣٦;
+
+    /* JADX INFO: renamed from: ईॽॺड, reason: contains not printable characters */
+    public char f١٤٨٣٧;
+
+    /* JADX INFO: renamed from: ऍरछय, reason: contains not printable characters */
+    public PorterDuff.Mode f١٤٨٣٨;
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public CharSequence f١٤٨٣٩;
+
+    /* JADX INFO: renamed from: ङछॿश, reason: contains not printable characters */
+    public boolean f١٤٨٤٠;
+
+    /* JADX INFO: renamed from: छऎएध, reason: contains not printable characters */
+    public int f١٤٨٤١;
+
+    /* JADX INFO: renamed from: छकवध, reason: contains not printable characters */
+    public CharSequence f١٤٨٤٢;
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public Intent f١٤٨٤٣;
+
+    /* JADX INFO: renamed from: थछबॼ, reason: contains not printable characters */
+    public ColorStateList f١٤٨٤٤;
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public int f١٤٨٤٥;
+
+    /* JADX INFO: renamed from: ळउॷठ, reason: contains not printable characters */
+    public Context f١٤٨٤٦;
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public CharSequence f١٤٨٤٧;
+
+    /* JADX INFO: renamed from: ॺटॸऎ, reason: contains not printable characters */
+    public CharSequence f١٤٨٤٨;
+
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public char f١٤٨٤٩;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public Drawable f١٤٨٥٠;
+
+    public final boolean collapseActionView() {
+        return false;
+    }
+
+    public final boolean expandActionView() {
+        return false;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    public final ActionProvider getActionProvider() throws UnsupportedOperationException {
+        throw new UnsupportedOperationException();
+    }
+
+    public final View getActionView() {
+        return null;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final int getAlphabeticModifiers() {
+        return this.f١٤٨٤٥;
+    }
+
+    public final char getAlphabeticShortcut() {
+        return this.f١٤٨٣٧;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final CharSequence getContentDescription() {
+        return this.f١٤٨٤٨;
+    }
+
+    public final int getGroupId() {
+        return 0;
+    }
+
+    public final Drawable getIcon() {
+        return this.f١٤٨٥٠;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final ColorStateList getIconTintList() {
+        return this.f١٤٨٤٤;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final PorterDuff.Mode getIconTintMode() {
+        return this.f١٤٨٣٨;
+    }
+
+    public final Intent getIntent() {
+        return this.f١٤٨٤٣;
+    }
+
+    public final int getItemId() {
+        return R.id.home;
+    }
+
+    public final ContextMenu.ContextMenuInfo getMenuInfo() {
+        return null;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final int getNumericModifiers() {
+        return this.f١٤٨٣٦;
+    }
+
+    public final char getNumericShortcut() {
+        return this.f١٤٨٤٩;
+    }
+
+    public final int getOrder() {
+        return 0;
+    }
+
+    public final SubMenu getSubMenu() {
+        return null;
+    }
+
+    public final CharSequence getTitle() {
+        return this.f١٤٨٣٩;
+    }
+
+    public final CharSequence getTitleCondensed() {
+        CharSequence charSequence = this.f١٤٨٤٧;
+        return charSequence != null ? charSequence : this.f١٤٨٣٩;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final CharSequence getTooltipText() {
+        return this.f١٤٨٤٢;
+    }
+
+    public final boolean hasSubMenu() {
+        return false;
+    }
+
+    public final boolean isActionViewExpanded() {
+        return false;
+    }
+
+    public final boolean isCheckable() {
+        return (this.f١٤٨٤١ & 1) != 0;
+    }
+
+    public final boolean isChecked() {
+        return (this.f١٤٨٤١ & 2) != 0;
+    }
+
+    public final boolean isEnabled() {
+        return (this.f١٤٨٤١ & 16) != 0;
+    }
+
+    public final boolean isVisible() {
+        return (this.f١٤٨٤١ & 8) == 0;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    public final MenuItem setActionProvider(ActionProvider actionProvider) throws UnsupportedOperationException {
+        throw new UnsupportedOperationException();
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    public final MenuItem setActionView(View view) throws UnsupportedOperationException {
+        throw new UnsupportedOperationException();
+    }
+
+    public final MenuItem setAlphabeticShortcut(char c) {
+        this.f١٤٨٣٧ = Character.toLowerCase(c);
+        return this;
+    }
+
+    public final MenuItem setCheckable(boolean z) {
+        this.f١٤٨٤١ = (z ? 1 : 0) | (this.f١٤٨٤١ & (-2));
+        return this;
+    }
+
+    public final MenuItem setChecked(boolean z) {
+        this.f١٤٨٤١ = (z ? 2 : 0) | (this.f١٤٨٤١ & (-3));
+        return this;
+    }
+
+    public final MenuItem setContentDescription(CharSequence charSequence) {
+        this.f١٤٨٤٨ = charSequence;
+        return this;
+    }
+
+    public final MenuItem setEnabled(boolean z) {
+        this.f١٤٨٤١ = (z ? 16 : 0) | (this.f١٤٨٤١ & (-17));
+        return this;
+    }
+
+    public final MenuItem setIcon(Drawable drawable) {
+        this.f١٤٨٥٠ = drawable;
+        m١١٤٨٦();
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final MenuItem setIconTintList(ColorStateList colorStateList) {
+        this.f١٤٨٤٤ = colorStateList;
+        this.f١٤٨٤٠ = true;
+        m١١٤٨٦();
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final MenuItem setIconTintMode(PorterDuff.Mode mode) {
+        this.f١٤٨٣٨ = mode;
+        this.f١٤٨٣٥ = true;
+        m١١٤٨٦();
+        return this;
+    }
+
+    public final MenuItem setIntent(Intent intent) {
+        this.f١٤٨٤٣ = intent;
+        return this;
+    }
+
+    public final MenuItem setNumericShortcut(char c) {
+        this.f١٤٨٤٩ = c;
+        return this;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    public final MenuItem setOnActionExpandListener(MenuItem.OnActionExpandListener onActionExpandListener) throws UnsupportedOperationException {
+        throw new UnsupportedOperationException();
+    }
+
+    public final MenuItem setShortcut(char c, char c2) {
+        this.f١٤٨٤٩ = c;
+        this.f١٤٨٣٧ = Character.toLowerCase(c2);
+        return this;
+    }
+
+    public final MenuItem setTitle(CharSequence charSequence) {
+        this.f١٤٨٣٩ = charSequence;
+        return this;
+    }
+
+    public final MenuItem setTitleCondensed(CharSequence charSequence) {
+        this.f١٤٨٤٧ = charSequence;
+        return this;
+    }
+
+    public final MenuItem setTooltipText(CharSequence charSequence) {
+        this.f١٤٨٤٢ = charSequence;
+        return this;
+    }
+
+    public final MenuItem setVisible(boolean z) {
+        this.f١٤٨٤١ = (this.f١٤٨٤١ & 8) | (z ? 0 : 8);
+        return this;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final InterfaceMenuItemC٣٠١٥ mo١١٥٢٠(ActionProviderVisibilityListenerC٤٣١٥ r1) throws UnsupportedOperationException {
+        throw new UnsupportedOperationException();
+    }
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final void m١١٤٨٦() {
+        Drawable drawable = this.f١٤٨٥٠;
+        if (drawable != null) {
+            if (this.f١٤٨٤٠ || this.f١٤٨٣٥) {
+                this.f١٤٨٥٠ = drawable;
+                Drawable drawableMutate = drawable.mutate();
+                this.f١٤٨٥٠ = drawableMutate;
+                if (this.f١٤٨٤٠) {
+                    AbstractC٣٧٢٨.m١٠٦٢٩(drawableMutate, this.f١٤٨٤٤);
+                }
+                if (this.f١٤٨٣٥) {
+                    AbstractC٣٧٢٨.m١٠٦٢٦(this.f١٤٨٥٠, this.f١٤٨٣٨);
+                }
+            }
+        }
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final ActionProviderVisibilityListenerC٤٣١٥ mo١١٥٢١() {
+        return null;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    public final MenuItem setActionView(int i) throws UnsupportedOperationException {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final MenuItem setAlphabeticShortcut(char c, int i) {
+        this.f١٤٨٣٧ = Character.toLowerCase(c);
+        this.f١٤٨٤٥ = KeyEvent.normalizeMetaState(i);
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    /* JADX INFO: renamed from: setContentDescription, reason: collision with other method in class */
+    public final InterfaceMenuItemC٣٠١٥ mo١١٥١٦setContentDescription(CharSequence charSequence) {
+        this.f١٤٨٤٨ = charSequence;
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final MenuItem setNumericShortcut(char c, int i) {
+        this.f١٤٨٤٩ = c;
+        this.f١٤٨٣٦ = KeyEvent.normalizeMetaState(i);
+        return this;
+    }
+
+    public final MenuItem setTitle(int i) {
+        this.f١٤٨٣٩ = this.f١٤٨٤٦.getResources().getString(i);
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    /* JADX INFO: renamed from: setTooltipText, reason: collision with other method in class */
+    public final InterfaceMenuItemC٣٠١٥ mo١١٥١٧setTooltipText(CharSequence charSequence) {
+        this.f١٤٨٤٢ = charSequence;
+        return this;
+    }
+
+    public final MenuItem setIcon(int i) {
+        this.f١٤٨٥٠ = AbstractC٣٨٦٨.getDrawable(this.f١٤٨٤٦, i);
+        m١١٤٨٦();
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final MenuItem setShortcut(char c, char c2, int i, int i2) {
+        this.f١٤٨٤٩ = c;
+        this.f١٤٨٣٦ = KeyEvent.normalizeMetaState(i);
+        this.f١٤٨٣٧ = Character.toLowerCase(c2);
+        this.f١٤٨٤٥ = KeyEvent.normalizeMetaState(i2);
+        return this;
+    }
+
+    public final MenuItem setOnMenuItemClickListener(MenuItem.OnMenuItemClickListener onMenuItemClickListener) {
+        return this;
+    }
+
+    public final void setShowAsAction(int i) {
+    }
+
+    public final MenuItem setShowAsActionFlags(int i) {
+        return this;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/C٤٣١٨.java
+// ============================================================================
+package p٣٥٣;
+
+import android.widget.PopupWindow;
+
+/* JADX INFO: renamed from: ॿशऔठ.घसथॼ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class C٤٣١٨ implements PopupWindow.OnDismissListener {
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final /* synthetic */ C٤٣٣٠ f١٤٨٥١;
+
+    public C٤٣١٨(C٤٣٣٠ r1) {
+        this.f١٤٨٥١ = r1;
+    }
+
+    public final void onDismiss() {
+        this.f١٤٨٥١.mo١١٥٢٧();
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/C٤٣١٩.java
+// ============================================================================
+package p٣٥٣;
+
+import android.view.CollapsibleActionView;
+import android.view.View;
+import android.widget.FrameLayout;
+import p٢١٠.InterfaceC٣٤٩٨;
+
+/* JADX INFO: renamed from: ॿशऔठ.ङछॿश, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class C٤٣١٩ extends FrameLayout implements InterfaceC٣٤٩٨ {
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final CollapsibleActionView f١٤٨٥٢;
+
+    public C٤٣١٩(View view) {
+        super(view.getContext());
+        this.f١٤٨٥٢ = (CollapsibleActionView) view;
+        addView(view);
+    }
+
+    @Override // p٢١٠.InterfaceC٣٤٩٨
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final void mo١١٤٩٠() {
+        this.f١٤٨٥٢.onActionViewExpanded();
+    }
+
+    @Override // p٢١٠.InterfaceC٣٤٩٨
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public final void mo١١٤٩١() {
+        this.f١٤٨٥٢.onActionViewCollapsed();
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/C٤٣٢٣.java
+// ============================================================================
+package p٣٥٣;
+
+import androidx.appcompat.widget.C٠٠٨٩;
+
+/* JADX INFO: renamed from: ॿशऔठ.ञड़ख़ॡ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class C٤٣٢٣ {
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final C٠٠٨٩ f١٤٨٦٠;
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final int f١٤٨٦١;
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final MenuC٤٣٣٥ f١٤٨٦٢;
+
+    public C٤٣٢٣(C٠٠٨٩ r1, MenuC٤٣٣٥ r2, int i) {
+        this.f١٤٨٦٠ = r1;
+        this.f١٤٨٦٢ = r2;
+        this.f١٤٨٦١ = i;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/C٤٣٢٥.java
+// ============================================================================
+package p٣٥٣;
+
+import android.content.Context;
+import android.content.Intent;
+import android.content.res.ColorStateList;
+import android.graphics.PorterDuff;
+import android.graphics.drawable.Drawable;
+import android.view.ActionProvider;
+import android.view.ContextMenu;
+import android.view.KeyEvent;
+import android.view.LayoutInflater;
+import android.view.MenuItem;
+import android.view.SubMenu;
+import android.view.View;
+import android.widget.LinearLayout;
+import com.bumptech.glide.AbstractC١٤٣٤;
+import java.util.ArrayList;
+import p١٠٩.InterfaceMenuItemC٣٠١٥;
+import p٢٥٢.AbstractC٣٧٢٨;
+import p٣١٤.C٤٠٨٩;
+
+/* JADX INFO: renamed from: ॿशऔठ.थछबॼ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class C٤٣٢٥ implements InterfaceMenuItemC٣٠١٥ {
+
+    /* JADX INFO: renamed from: अधबह, reason: contains not printable characters */
+    public SubMenuC٤٣٢٢ f١٤٨٦٤;
+
+    /* JADX INFO: renamed from: इॡॵग, reason: contains not printable characters */
+    public CharSequence f١٤٨٦٧;
+
+    /* JADX INFO: renamed from: ईॽॺड, reason: contains not printable characters */
+    public CharSequence f١٤٨٦٨;
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final int f١٤٨٧١;
+
+    /* JADX INFO: renamed from: ङछॿश, reason: contains not printable characters */
+    public final MenuC٤٣٣٥ f١٤٨٧٣;
+
+    /* JADX INFO: renamed from: छऎएध, reason: contains not printable characters */
+    public MenuItem.OnMenuItemClickListener f١٤٨٧٤;
+
+    /* JADX INFO: renamed from: जरॽऎ, reason: contains not printable characters */
+    public MenuItem.OnActionExpandListener f١٤٨٧٦;
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final int f١٤٨٧٧;
+
+    /* JADX INFO: renamed from: ढऒॶख़, reason: contains not printable characters */
+    public CharSequence f١٤٨٧٨;
+
+    /* JADX INFO: renamed from: थछबॼ, reason: contains not printable characters */
+    public Drawable f١٤٨٧٩;
+
+    /* JADX INFO: renamed from: दॾउऑ, reason: contains not printable characters */
+    public CharSequence f١٤٨٨٠;
+
+    /* JADX INFO: renamed from: भधगप, reason: contains not printable characters */
+    public int f١٤٨٨١;
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public Intent f١٤٨٨٢;
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final int f١٤٨٨٥;
+
+    /* JADX INFO: renamed from: सग़मब, reason: contains not printable characters */
+    public ActionProviderVisibilityListenerC٤٣١٥ f١٤٨٨٦;
+
+    /* JADX INFO: renamed from: ड़ॴतॿ, reason: contains not printable characters */
+    public View f١٤٨٨٧;
+
+    /* JADX INFO: renamed from: ॺटॸऎ, reason: contains not printable characters */
+    public char f١٤٨٨٩;
+
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public final int f١٤٨٩٠;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public char f١٤٨٩٢;
+
+    /* JADX INFO: renamed from: ळउॷठ, reason: contains not printable characters */
+    public int f١٤٨٨٣ = 4096;
+
+    /* JADX INFO: renamed from: छकवध, reason: contains not printable characters */
+    public int f١٤٨٧٥ = 4096;
+
+    /* JADX INFO: renamed from: ऍरछय, reason: contains not printable characters */
+    public int f١٤٨٦٩ = 0;
+
+    /* JADX INFO: renamed from: घसथॼ, reason: contains not printable characters */
+    public ColorStateList f١٤٨٧٢ = null;
+
+    /* JADX INFO: renamed from: ऴइवम, reason: contains not printable characters */
+    public PorterDuff.Mode f١٤٨٨٤ = null;
+
+    /* JADX INFO: renamed from: अरचॶ, reason: contains not printable characters */
+    public boolean f١٤٨٦٥ = false;
+
+    /* JADX INFO: renamed from: ओठउख, reason: contains not printable characters */
+    public boolean f١٤٨٧٠ = false;
+
+    /* JADX INFO: renamed from: फ़घझओ, reason: contains not printable characters */
+    public boolean f١٤٨٨٨ = false;
+
+    /* JADX INFO: renamed from: ॿऋओह, reason: contains not printable characters */
+    public int f١٤٨٩١ = 16;
+
+    /* JADX INFO: renamed from: इरउच, reason: contains not printable characters */
+    public boolean f١٤٨٦٦ = false;
+
+    public C٤٣٢٥(MenuC٤٣٣٥ r3, int i, int i2, int i3, int i4, CharSequence charSequence, int i5) {
+        this.f١٤٨٧٣ = r3;
+        this.f١٤٨٧١ = i2;
+        this.f١٤٨٨٥ = i;
+        this.f١٤٨٧٧ = i3;
+        this.f١٤٨٩٠ = i4;
+        this.f١٤٨٦٧ = charSequence;
+        this.f١٤٨٨١ = i5;
+    }
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public static void m١١٥١٥(int i, int i2, String str, StringBuilder sb) {
+        if ((i & i2) == i2) {
+            sb.append(str);
+        }
+    }
+
+    public final boolean collapseActionView() {
+        if ((this.f١٤٨٨١ & 8) == 0) {
+            return false;
+        }
+        if (this.f١٤٨٨٧ == null) {
+            return true;
+        }
+        MenuItem.OnActionExpandListener onActionExpandListener = this.f١٤٨٧٦;
+        if (onActionExpandListener == null || onActionExpandListener.onMenuItemActionCollapse(this)) {
+            return this.f١٤٨٧٣.mo١١٥٧١(this);
+        }
+        return false;
+    }
+
+    public final boolean expandActionView() {
+        if (!m١١٥١٨()) {
+            return false;
+        }
+        MenuItem.OnActionExpandListener onActionExpandListener = this.f١٤٨٧٦;
+        if (onActionExpandListener == null || onActionExpandListener.onMenuItemActionExpand(this)) {
+            return this.f١٤٨٧٣.mo١١٥٥٣(this);
+        }
+        return false;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    public final ActionProvider getActionProvider() throws UnsupportedOperationException {
+        throw new UnsupportedOperationException("This is not supported, use MenuItemCompat.getActionProvider()");
+    }
+
+    public final View getActionView() {
+        View view = this.f١٤٨٨٧;
+        if (view != null) {
+            return view;
+        }
+        ActionProviderVisibilityListenerC٤٣١٥ r0 = this.f١٤٨٨٦;
+        if (r0 == null) {
+            return null;
+        }
+        View viewOnCreateActionView = r0.f١٤٨٣٤.onCreateActionView(this);
+        this.f١٤٨٨٧ = viewOnCreateActionView;
+        return viewOnCreateActionView;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final int getAlphabeticModifiers() {
+        return this.f١٤٨٧٥;
+    }
+
+    public final char getAlphabeticShortcut() {
+        return this.f١٤٨٨٩;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final CharSequence getContentDescription() {
+        return this.f١٤٨٨٠;
+    }
+
+    public final int getGroupId() {
+        return this.f١٤٨٨٥;
+    }
+
+    public final Drawable getIcon() {
+        Drawable drawable = this.f١٤٨٧٩;
+        if (drawable != null) {
+            return m١١٥٢٢(drawable);
+        }
+        int i = this.f١٤٨٦٩;
+        if (i == 0) {
+            return null;
+        }
+        Drawable drawable2 = AbstractC١٤٣٤.m٣٩٣٩(this.f١٤٨٧٣.f١٤٩٣٩, i);
+        this.f١٤٨٦٩ = 0;
+        this.f١٤٨٧٩ = drawable2;
+        return m١١٥٢٢(drawable2);
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final ColorStateList getIconTintList() {
+        return this.f١٤٨٧٢;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final PorterDuff.Mode getIconTintMode() {
+        return this.f١٤٨٨٤;
+    }
+
+    public final Intent getIntent() {
+        return this.f١٤٨٨٢;
+    }
+
+    public final int getItemId() {
+        return this.f١٤٨٧١;
+    }
+
+    public final ContextMenu.ContextMenuInfo getMenuInfo() {
+        return null;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final int getNumericModifiers() {
+        return this.f١٤٨٨٣;
+    }
+
+    public final char getNumericShortcut() {
+        return this.f١٤٨٩٢;
+    }
+
+    public final int getOrder() {
+        return this.f١٤٨٧٧;
+    }
+
+    public final SubMenu getSubMenu() {
+        return this.f١٤٨٦٤;
+    }
+
+    public final CharSequence getTitle() {
+        return this.f١٤٨٦٧;
+    }
+
+    public final CharSequence getTitleCondensed() {
+        CharSequence charSequence = this.f١٤٨٦٨;
+        return charSequence != null ? charSequence : this.f١٤٨٦٧;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final CharSequence getTooltipText() {
+        return this.f١٤٨٧٨;
+    }
+
+    public final boolean hasSubMenu() {
+        return this.f١٤٨٦٤ != null;
+    }
+
+    public final boolean isActionViewExpanded() {
+        return this.f١٤٨٦٦;
+    }
+
+    public final boolean isCheckable() {
+        return (this.f١٤٨٩١ & 1) == 1;
+    }
+
+    public final boolean isChecked() {
+        return (this.f١٤٨٩١ & 2) == 2;
+    }
+
+    public final boolean isEnabled() {
+        return (this.f١٤٨٩١ & 16) != 0;
+    }
+
+    public final boolean isVisible() {
+        ActionProviderVisibilityListenerC٤٣١٥ r0 = this.f١٤٨٨٦;
+        if (r0 == null || !r0.f١٤٨٣٤.overridesItemVisibility()) {
+            return (this.f١٤٨٩١ & 8) == 0;
+        }
+        return (this.f١٤٨٩١ & 8) == 0 && this.f١٤٨٨٦.f١٤٨٣٤.isVisible();
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.UnsupportedOperationException */
+    public final MenuItem setActionProvider(ActionProvider actionProvider) throws UnsupportedOperationException {
+        throw new UnsupportedOperationException("This is not supported, use MenuItemCompat.setActionProvider()");
+    }
+
+    public final MenuItem setActionView(View view) {
+        int i;
+        this.f١٤٨٨٧ = view;
+        this.f١٤٨٨٦ = null;
+        if (view != null && view.getId() == -1 && (i = this.f١٤٨٧١) > 0) {
+            view.setId(i);
+        }
+        MenuC٤٣٣٥ r3 = this.f١٤٨٧٣;
+        r3.f١٤٩٤٣ = true;
+        r3.m١١٥٥٩(true);
+        return this;
+    }
+
+    public final MenuItem setAlphabeticShortcut(char c) {
+        if (this.f١٤٨٨٩ == c) {
+            return this;
+        }
+        this.f١٤٨٨٩ = Character.toLowerCase(c);
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    public final MenuItem setCheckable(boolean z) {
+        int i = this.f١٤٨٩١;
+        int i2 = (z ? 1 : 0) | (i & (-2));
+        this.f١٤٨٩١ = i2;
+        if (i != i2) {
+            this.f١٤٨٧٣.m١١٥٥٩(false);
+        }
+        return this;
+    }
+
+    public final MenuItem setChecked(boolean z) {
+        int i = this.f١٤٨٩١;
+        if ((i & 4) == 0) {
+            int i2 = (i & (-3)) | (z ? 2 : 0);
+            this.f١٤٨٩١ = i2;
+            if (i != i2) {
+                this.f١٤٨٧٣.m١١٥٥٩(false);
+            }
+            return this;
+        }
+        MenuC٤٣٣٥ r10 = this.f١٤٨٧٣;
+        r10.getClass();
+        ArrayList arrayList = r10.f١٤٩٣٦;
+        int size = arrayList.size();
+        r10.m١١٥٦٩();
+        for (int i3 = 0; i3 < size; i3++) {
+            C٤٣٢٥ r5 = (C٤٣٢٥) arrayList.get(i3);
+            if (r5.f١٤٨٨٥ == this.f١٤٨٨٥ && (r5.f١٤٨٩١ & 4) != 0 && r5.isCheckable()) {
+                boolean z2 = r5 == this;
+                int i4 = r5.f١٤٨٩١;
+                int i5 = (z2 ? 2 : 0) | (i4 & (-3));
+                r5.f١٤٨٩١ = i5;
+                if (i4 != i5) {
+                    r5.f١٤٨٧٣.m١١٥٥٩(false);
+                }
+            }
+        }
+        r10.m١١٥٥٥();
+        return this;
+    }
+
+    public final /* bridge */ /* synthetic */ MenuItem setContentDescription(CharSequence charSequence) {
+        mo١١٥١٦setContentDescription(charSequence);
+        return this;
+    }
+
+    public final MenuItem setEnabled(boolean z) {
+        if (z) {
+            this.f١٤٨٩١ |= 16;
+        } else {
+            this.f١٤٨٩١ &= -17;
+        }
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    public final MenuItem setIcon(Drawable drawable) {
+        this.f١٤٨٦٩ = 0;
+        this.f١٤٨٧٩ = drawable;
+        this.f١٤٨٨٨ = true;
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final MenuItem setIconTintList(ColorStateList colorStateList) {
+        this.f١٤٨٧٢ = colorStateList;
+        this.f١٤٨٦٥ = true;
+        this.f١٤٨٨٨ = true;
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final MenuItem setIconTintMode(PorterDuff.Mode mode) {
+        this.f١٤٨٨٤ = mode;
+        this.f١٤٨٧٠ = true;
+        this.f١٤٨٨٨ = true;
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    public final MenuItem setIntent(Intent intent) {
+        this.f١٤٨٨٢ = intent;
+        return this;
+    }
+
+    public final MenuItem setNumericShortcut(char c) {
+        if (this.f١٤٨٩٢ == c) {
+            return this;
+        }
+        this.f١٤٨٩٢ = c;
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    public final MenuItem setOnActionExpandListener(MenuItem.OnActionExpandListener onActionExpandListener) {
+        this.f١٤٨٧٦ = onActionExpandListener;
+        return this;
+    }
+
+    public final MenuItem setOnMenuItemClickListener(MenuItem.OnMenuItemClickListener onMenuItemClickListener) {
+        this.f١٤٨٧٤ = onMenuItemClickListener;
+        return this;
+    }
+
+    public final MenuItem setShortcut(char c, char c2) {
+        this.f١٤٨٩٢ = c;
+        this.f١٤٨٨٩ = Character.toLowerCase(c2);
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public final void setShowAsAction(int i) throws IllegalArgumentException {
+        int i2 = i & 3;
+        if (i2 != 0 && i2 != 1 && i2 != 2) {
+            throw new IllegalArgumentException("SHOW_AS_ACTION_ALWAYS, SHOW_AS_ACTION_IF_ROOM, and SHOW_AS_ACTION_NEVER are mutually exclusive.");
+        }
+        this.f١٤٨٨١ = i;
+        MenuC٤٣٣٥ r4 = this.f١٤٨٧٣;
+        r4.f١٤٩٤٣ = true;
+        r4.m١١٥٥٩(true);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public final MenuItem setShowAsActionFlags(int i) throws IllegalArgumentException {
+        setShowAsAction(i);
+        return this;
+    }
+
+    public final MenuItem setTitle(CharSequence charSequence) {
+        this.f١٤٨٦٧ = charSequence;
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        SubMenuC٤٣٢٢ r0 = this.f١٤٨٦٤;
+        if (r0 != null) {
+            r0.setHeaderTitle(charSequence);
+        }
+        return this;
+    }
+
+    public final MenuItem setTitleCondensed(CharSequence charSequence) {
+        this.f١٤٨٦٨ = charSequence;
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    public final /* bridge */ /* synthetic */ MenuItem setTooltipText(CharSequence charSequence) {
+        mo١١٥١٧setTooltipText(charSequence);
+        return this;
+    }
+
+    public final MenuItem setVisible(boolean z) {
+        int i = this.f١٤٨٩١;
+        int i2 = (z ? 0 : 8) | (i & (-9));
+        this.f١٤٨٩١ = i2;
+        if (i != i2) {
+            MenuC٤٣٣٥ r3 = this.f١٤٨٧٣;
+            r3.f١٤٩٥٦ = true;
+            r3.m١١٥٥٩(true);
+        }
+        return this;
+    }
+
+    public final String toString() {
+        CharSequence charSequence = this.f١٤٨٦٧;
+        if (charSequence != null) {
+            return charSequence.toString();
+        }
+        return null;
+    }
+
+    /* JADX INFO: renamed from: इॡॵग, reason: contains not printable characters */
+    public final boolean m١١٥١٨() {
+        ActionProviderVisibilityListenerC٤٣١٥ r0;
+        if ((this.f١٤٨٨١ & 8) != 0) {
+            if (this.f١٤٨٨٧ == null && (r0 = this.f١٤٨٨٦) != null) {
+                this.f١٤٨٨٧ = r0.f١٤٨٣٤.onCreateActionView(this);
+            }
+            if (this.f١٤٨٨٧ != null) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /* JADX INFO: renamed from: ईॽॺड, reason: contains not printable characters */
+    public final void m١١٥١٩(boolean z) {
+        if (z) {
+            this.f١٤٨٩١ |= 32;
+        } else {
+            this.f١٤٨٩١ &= -33;
+        }
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final InterfaceMenuItemC٣٠١٥ mo١١٥٢٠(ActionProviderVisibilityListenerC٤٣١٥ r2) {
+        this.f١٤٨٨٧ = null;
+        this.f١٤٨٨٦ = r2;
+        this.f١٤٨٧٣.m١١٥٥٩(true);
+        ActionProviderVisibilityListenerC٤٣١٥ r3 = this.f١٤٨٨٦;
+        if (r3 != null) {
+            r3.f١٤٨٣٢ = new C٤٠٨٩(this);
+            r3.f١٤٨٣٤.setVisibilityListener(r3);
+        }
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final ActionProviderVisibilityListenerC٤٣١٥ mo١١٥٢١() {
+        return this.f١٤٨٨٦;
+    }
+
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public final Drawable m١١٥٢٢(Drawable drawable) {
+        if (drawable != null && this.f١٤٨٨٨ && (this.f١٤٨٦٥ || this.f١٤٨٧٠)) {
+            drawable = drawable.mutate();
+            if (this.f١٤٨٦٥) {
+                AbstractC٣٧٢٨.m١٠٦٢٩(drawable, this.f١٤٨٧٢);
+            }
+            if (this.f١٤٨٧٠) {
+                AbstractC٣٧٢٨.m١٠٦٢٦(drawable, this.f١٤٨٨٤);
+            }
+            this.f١٤٨٨٨ = false;
+        }
+        return drawable;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    /* JADX INFO: renamed from: setContentDescription, reason: contains not printable characters */
+    public final InterfaceMenuItemC٣٠١٥ mo١١٥١٦setContentDescription(CharSequence charSequence) {
+        this.f١٤٨٨٠ = charSequence;
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    /* JADX INFO: renamed from: setTooltipText, reason: contains not printable characters */
+    public final InterfaceMenuItemC٣٠١٥ mo١١٥١٧setTooltipText(CharSequence charSequence) {
+        this.f١٤٨٧٨ = charSequence;
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final MenuItem setAlphabeticShortcut(char c, int i) {
+        if (this.f١٤٨٨٩ == c && this.f١٤٨٧٥ == i) {
+            return this;
+        }
+        this.f١٤٨٨٩ = Character.toLowerCase(c);
+        this.f١٤٨٧٥ = KeyEvent.normalizeMetaState(i);
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final MenuItem setNumericShortcut(char c, int i) {
+        if (this.f١٤٨٩٢ == c && this.f١٤٨٨٣ == i) {
+            return this;
+        }
+        this.f١٤٨٩٢ = c;
+        this.f١٤٨٨٣ = KeyEvent.normalizeMetaState(i);
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    @Override // p١٠٩.InterfaceMenuItemC٣٠١٥
+    public final MenuItem setShortcut(char c, char c2, int i, int i2) {
+        this.f١٤٨٩٢ = c;
+        this.f١٤٨٨٣ = KeyEvent.normalizeMetaState(i);
+        this.f١٤٨٨٩ = Character.toLowerCase(c2);
+        this.f١٤٨٧٥ = KeyEvent.normalizeMetaState(i2);
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    public final MenuItem setIcon(int i) {
+        this.f١٤٨٧٩ = null;
+        this.f١٤٨٦٩ = i;
+        this.f١٤٨٨٨ = true;
+        this.f١٤٨٧٣.m١١٥٥٩(false);
+        return this;
+    }
+
+    public final MenuItem setTitle(int i) {
+        setTitle((CharSequence) this.f١٤٨٧٣.f١٤٩٣٩.getString(i));
+        return this;
+    }
+
+    public final MenuItem setActionView(int i) {
+        int i2;
+        Context context = this.f١٤٨٧٣.f١٤٩٣٩;
+        View viewInflate = LayoutInflater.from(context).inflate(i, new LinearLayout(context), false);
+        this.f١٤٨٨٧ = viewInflate;
+        this.f١٤٨٨٦ = null;
+        if (viewInflate != null && viewInflate.getId() == -1 && (i2 = this.f١٤٨٧١) > 0) {
+            viewInflate.setId(i2);
+        }
+        MenuC٤٣٣٥ r4 = this.f١٤٨٧٣;
+        r4.f١٤٩٤٣ = true;
+        r4.m١١٥٥٩(true);
+        return this;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/C٤٣٢٨.java
+// ============================================================================
+package p٣٥٣;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.BaseAdapter;
+import androidx.appcompat.view.menu.ListMenuItemView;
+import java.util.ArrayList;
+
+/* JADX INFO: renamed from: ॿशऔठ.रझॵऋ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class C٤٣٢٨ extends BaseAdapter {
+
+    /* JADX INFO: renamed from: छकवध, reason: contains not printable characters */
+    public final LayoutInflater f١٤٨٩٦;
+
+    /* JADX INFO: renamed from: थछबॼ, reason: contains not printable characters */
+    public final int f١٤٨٩٧;
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final MenuC٤٣٣٥ f١٤٨٩٨;
+
+    /* JADX INFO: renamed from: ळउॷठ, reason: contains not printable characters */
+    public boolean f١٤٨٩٩;
+
+    /* JADX INFO: renamed from: ॺटॸऎ, reason: contains not printable characters */
+    public final boolean f١٤٩٠٠;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public int f١٤٩٠١ = -1;
+
+    public C٤٣٢٨(MenuC٤٣٣٥ r2, LayoutInflater layoutInflater, boolean z, int i) {
+        this.f١٤٩٠٠ = z;
+        this.f١٤٨٩٦ = layoutInflater;
+        this.f١٤٨٩٨ = r2;
+        this.f١٤٨٩٧ = i;
+        m١١٥٢٣();
+    }
+
+    public final int getCount() {
+        ArrayList arrayList;
+        MenuC٤٣٣٥ r0 = this.f١٤٨٩٨;
+        if (this.f١٤٩٠٠) {
+            r0.m١١٥٦٦();
+            arrayList = r0.f١٤٩٥٣;
+        } else {
+            arrayList = r0.m١١٥٦٣();
+        }
+        return this.f١٤٩٠١ < 0 ? arrayList.size() : arrayList.size() - 1;
+    }
+
+    public final long getItemId(int i) {
+        return i;
+    }
+
+    public final View getView(int i, View view, ViewGroup viewGroup) {
+        boolean z = false;
+        if (view == null) {
+            view = this.f١٤٨٩٦.inflate(this.f١٤٨٩٧, viewGroup, false);
+        }
+        int i2 = getItem(i).f١٤٨٨٥;
+        int i3 = i - 1;
+        int i4 = i3 >= 0 ? getItem(i3).f١٤٨٨٥ : i2;
+        ListMenuItemView listMenuItemView = (ListMenuItemView) view;
+        if (this.f١٤٨٩٨.mo١١٥٥٤() && i2 != i4) {
+            z = true;
+        }
+        listMenuItemView.setGroupDividerEnabled(z);
+        InterfaceC٤٣٣٤ r8 = (InterfaceC٤٣٣٤) view;
+        if (this.f١٤٨٩٩) {
+            listMenuItemView.setForceShowIcon(true);
+        }
+        r8.mo١١٥٤٩(getItem(i));
+        return view;
+    }
+
+    public final void notifyDataSetChanged() {
+        m١١٥٢٣();
+        super.notifyDataSetChanged();
+    }
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final void m١١٥٢٣() {
+        MenuC٤٣٣٥ r0 = this.f١٤٨٩٨;
+        C٤٣٢٥ r1 = r0.f١٤٩٣٨;
+        if (r1 != null) {
+            r0.m١١٥٦٦();
+            ArrayList arrayList = r0.f١٤٩٥٣;
+            int size = arrayList.size();
+            for (int i = 0; i < size; i++) {
+                if (((C٤٣٢٥) arrayList.get(i)) == r1) {
+                    this.f١٤٩٠١ = i;
+                    return;
+                }
+            }
+        }
+        this.f١٤٩٠١ = -1;
+    }
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters and merged with bridge method [inline-methods] */
+    public final C٤٣٢٥ getItem(int i) {
+        ArrayList arrayList;
+        MenuC٤٣٣٥ r0 = this.f١٤٨٩٨;
+        if (this.f١٤٩٠٠) {
+            r0.m١١٥٦٦();
+            arrayList = r0.f١٤٩٥٣;
+        } else {
+            arrayList = r0.m١١٥٦٣();
+        }
+        int i2 = this.f١٤٩٠١;
+        if (i2 >= 0 && i >= i2) {
+            i++;
+        }
+        return (C٤٣٢٥) arrayList.get(i);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/C٤٣٣٠.java
+// ============================================================================
+package p٣٥٣;
+
+import android.content.Context;
+import android.graphics.Point;
+import android.graphics.Rect;
+import android.view.Display;
+import android.view.Gravity;
+import android.view.View;
+import android.view.WindowManager;
+
+/* JADX INFO: renamed from: ॿशऔठ.ऴइवम, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public class C٤٣٣٠ {
+
+    /* JADX INFO: renamed from: इॡॵग, reason: contains not printable characters */
+    public View f١٤٩٠٢;
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final Context f١٤٩٠٤;
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final boolean f١٤٩٠٦;
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public boolean f١٤٩٠٧;
+
+    /* JADX INFO: renamed from: ळउॷठ, reason: contains not printable characters */
+    public AbstractC٤٣٢٤ f١٤٩٠٨;
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final MenuC٤٣٣٥ f١٤٩٠٩;
+
+    /* JADX INFO: renamed from: ॺटॸऎ, reason: contains not printable characters */
+    public C٤٣١٨ f١٤٩١٠;
+
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public final int f١٤٩١١;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public InterfaceC٤٣١٢ f١٤٩١٢;
+
+    /* JADX INFO: renamed from: ईॽॺड, reason: contains not printable characters */
+    public int f١٤٩٠٣ = 8388611;
+
+    /* JADX INFO: renamed from: छकवध, reason: contains not printable characters */
+    public final C٤٣١٨ f١٤٩٠٥ = new C٤٣١٨(this);
+
+    public C٤٣٣٠(int i, Context context, View view, MenuC٤٣٣٥ r5, boolean z) {
+        this.f١٤٩٠٤ = context;
+        this.f١٤٩٠٩ = r5;
+        this.f١٤٩٠٢ = view;
+        this.f١٤٩٠٦ = z;
+        this.f١٤٩١١ = i;
+    }
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final AbstractC٤٣٢٤ m١١٥٢٦() {
+        AbstractC٤٣٢٤ r0;
+        if (this.f١٤٩٠٨ == null) {
+            Context context = this.f١٤٩٠٤;
+            Display defaultDisplay = ((WindowManager) context.getSystemService("window")).getDefaultDisplay();
+            Point point = new Point();
+            defaultDisplay.getRealSize(point);
+            if (Math.min(point.x, point.y) >= context.getResources().getDimensionPixelSize(2131165206)) {
+                r0 = new ViewOnKeyListenerC٤٣٣٦(context, this.f١٤٩٠٢, this.f١٤٩١١, this.f١٤٩٠٦);
+            } else {
+                View view = this.f١٤٩٠٢;
+                Context context2 = this.f١٤٩٠٤;
+                boolean z = this.f١٤٩٠٦;
+                r0 = new ViewOnKeyListenerC٤٣٣٢(this.f١٤٩١١, context2, view, this.f١٤٩٠٩, z);
+            }
+            r0.mo١١٥٨٣(this.f١٤٩٠٩);
+            r0.mo١١٥٨٢(this.f١٤٩٠٥);
+            r0.mo١١٥٧٩(this.f١٤٩٠٢);
+            r0.mo١١٥٨١(this.f١٤٩١٢);
+            r0.mo١١٥٧٣(this.f١٤٩٠٧);
+            r0.mo١١٥٨٠(this.f١٤٩٠٣);
+            this.f١٤٩٠٨ = r0;
+        }
+        return this.f١٤٩٠٨;
+    }
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public void mo١١٥٢٧() {
+        this.f١٤٩٠٨ = null;
+        C٤٣١٨ r0 = this.f١٤٩١٠;
+        if (r0 != null) {
+            r0.onDismiss();
+        }
+    }
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final boolean m١١٥٢٨() {
+        AbstractC٤٣٢٤ r0 = this.f١٤٩٠٨;
+        return r0 != null && r0.mo١١٥٧٧();
+    }
+
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public final void m١١٥٢٩(int i, int i2, boolean z, boolean z2) {
+        AbstractC٤٣٢٤ r0 = m١١٥٢٦();
+        r0.mo١١٥٧٨(z2);
+        if (z) {
+            if ((Gravity.getAbsoluteGravity(this.f١٤٩٠٣, this.f١٤٩٠٢.getLayoutDirection()) & 7) == 5) {
+                i -= this.f١٤٩٠٢.getWidth();
+            }
+            r0.mo١١٥٨٤(i);
+            r0.mo١١٥٨٥(i2);
+            int i3 = (int) ((this.f١٤٩٠٤.getResources().getDisplayMetrics().density * 48.0f) / 2.0f);
+            r0.f١٤٨٦٣ = new Rect(i - i3, i2 - i3, i + i3, i2 + i3);
+        }
+        r0.mo١١٥٧٥();
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/DialogInterfaceOnKeyListenerC٤٣٢١.java
+// ============================================================================
+package p٣٥٣;
+
+import android.content.DialogInterface;
+import android.view.KeyEvent;
+import android.view.View;
+import android.view.Window;
+import p٠٢٠.DialogInterfaceC٢٤٨٨;
+
+/* JADX INFO: renamed from: ॿशऔठ.छकवध, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class DialogInterfaceOnKeyListenerC٤٣٢١ implements DialogInterface.OnKeyListener, DialogInterface.OnClickListener, DialogInterface.OnDismissListener, InterfaceC٤٣١٢ {
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public SubMenuC٤٣٢٢ f١٤٨٥٥;
+
+    /* JADX INFO: renamed from: ळउॷठ, reason: contains not printable characters */
+    public C٤٣١٤ f١٤٨٥٦;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public DialogInterfaceC٢٤٨٨ f١٤٨٥٧;
+
+    public final void onClick(DialogInterface dialogInterface, int i) {
+        C٤٣١٤ r3 = this.f١٤٨٥٦;
+        if (r3.f١٤٨٢٧ == null) {
+            r3.f١٤٨٢٧ = new C٤٣١٣(r3);
+        }
+        this.f١٤٨٥٥.m١١٥٦٤(r3.f١٤٨٢٧.getItem(i), null, 0);
+    }
+
+    public final void onDismiss(DialogInterface dialogInterface) {
+        this.f١٤٨٥٦.mo١١٥٨٦(this.f١٤٨٥٥, true);
+    }
+
+    public final boolean onKey(DialogInterface dialogInterface, int i, KeyEvent keyEvent) {
+        Window window;
+        View decorView;
+        KeyEvent.DispatcherState keyDispatcherState;
+        View decorView2;
+        KeyEvent.DispatcherState keyDispatcherState2;
+        SubMenuC٤٣٢٢ r0 = this.f١٤٨٥٥;
+        if (i == 82 || i == 4) {
+            if (keyEvent.getAction() == 0 && keyEvent.getRepeatCount() == 0) {
+                Window window2 = this.f١٤٨٥٧.getWindow();
+                if (window2 != null && (decorView2 = window2.getDecorView()) != null && (keyDispatcherState2 = decorView2.getKeyDispatcherState()) != null) {
+                    keyDispatcherState2.startTracking(keyEvent, this);
+                    return true;
+                }
+            } else if (keyEvent.getAction() == 1 && !keyEvent.isCanceled() && (window = this.f١٤٨٥٧.getWindow()) != null && (decorView = window.getDecorView()) != null && (keyDispatcherState = decorView.getKeyDispatcherState()) != null && keyDispatcherState.isTracking(keyEvent)) {
+                r0.m١١٥٦١(true);
+                dialogInterface.dismiss();
+                return true;
+            }
+        }
+        return r0.performShortcut(i, keyEvent, 0);
+    }
+
+    @Override // p٣٥٣.InterfaceC٤٣١٢
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final boolean mo١١٤٩٢(MenuC٤٣٣٥ r1) {
+        return false;
+    }
+
+    @Override // p٣٥٣.InterfaceC٤٣١٢
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final void mo١١٤٩٣(MenuC٤٣٣٥ r1, boolean z) {
+        DialogInterfaceC٢٤٨٨ r2;
+        if ((z || r1 == this.f١٤٨٥٥) && (r2 = this.f١٤٨٥٧) != null) {
+            r2.dismiss();
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/MenuC٤٣٢٧.java
+// ============================================================================
+package p٣٥٣;
+
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.Intent;
+import android.view.KeyEvent;
+import android.view.Menu;
+import android.view.MenuItem;
+import android.view.SubMenu;
+import androidx.collection.C٠٢٠٦;
+import org.bson.षग़य़ख;
+import p١٠٩.InterfaceMenuItemC٣٠١٥;
+
+/* JADX INFO: renamed from: ॿशऔठ.भधगप, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public class MenuC٤٣٢٧ extends षग़य़ख implements Menu {
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final MenuC٤٣٣٥ f١٤٨٩٥;
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public MenuC٤٣٢٧(Context context, MenuC٤٣٣٥ r2) throws IllegalArgumentException {
+        super(context);
+        if (r2 == null) {
+            throw new IllegalArgumentException("Wrapped Object can not be null.");
+        }
+        this.f١٤٨٩٥ = r2;
+    }
+
+    public final MenuItem add(CharSequence charSequence) {
+        return रझॵऋ(this.f١٤٨٩٥.m١١٥٥٦(0, 0, 0, charSequence));
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public final int addIntentOptions(int i, int i2, int i3, ComponentName componentName, Intent[] intentArr, Intent intent, int i4, MenuItem[] menuItemArr) throws IllegalArgumentException {
+        MenuItem[] menuItemArr2 = menuItemArr != null ? new MenuItem[menuItemArr.length] : null;
+        int iAddIntentOptions = this.f١٤٨٩٥.addIntentOptions(i, i2, i3, componentName, intentArr, intent, i4, menuItemArr2);
+        if (menuItemArr2 != null) {
+            int length = menuItemArr2.length;
+            for (int i5 = 0; i5 < length; i5++) {
+                menuItemArr[i5] = रझॵऋ(menuItemArr2[i5]);
+            }
+        }
+        return iAddIntentOptions;
+    }
+
+    public final SubMenu addSubMenu(CharSequence charSequence) {
+        return this.f١٤٨٩٥.addSubMenu(0, 0, 0, charSequence);
+    }
+
+    public final void clear() {
+        C٠٢٠٦ r0 = (C٠٢٠٦) ((षग़य़ख) this).षग़य़ख;
+        if (r0 != null) {
+            r0.clear();
+        }
+        this.f١٤٨٩٥.clear();
+    }
+
+    public final void close() {
+        this.f١٤٨٩٥.close();
+    }
+
+    public final MenuItem findItem(int i) {
+        return रझॵऋ(this.f١٤٨٩٥.findItem(i));
+    }
+
+    public final MenuItem getItem(int i) {
+        return रझॵऋ(this.f١٤٨٩٥.getItem(i));
+    }
+
+    public final boolean hasVisibleItems() {
+        return this.f١٤٨٩٥.hasVisibleItems();
+    }
+
+    public final boolean isShortcutKey(int i, KeyEvent keyEvent) {
+        return this.f١٤٨٩٥.isShortcutKey(i, keyEvent);
+    }
+
+    public final boolean performIdentifierAction(int i, int i2) {
+        return this.f١٤٨٩٥.performIdentifierAction(i, i2);
+    }
+
+    public final boolean performShortcut(int i, KeyEvent keyEvent, int i2) {
+        return this.f١٤٨٩٥.performShortcut(i, keyEvent, i2);
+    }
+
+    public final void removeGroup(int i) {
+        if (((C٠٢٠٦) ((षग़य़ख) this).षग़य़ख) != null) {
+            int i2 = 0;
+            while (true) {
+                C٠٢٠٦ r1 = (C٠٢٠٦) ((षग़य़ख) this).षग़य़ख;
+                if (i2 >= r1.f٧٢١) {
+                    break;
+                }
+                if (((InterfaceMenuItemC٣٠١٥) r1.m٥٣٤(i2)).getGroupId() == i) {
+                    ((C٠٢٠٦) ((षग़य़ख) this).षग़य़ख).mo١١٤٣٠(i2);
+                    i2--;
+                }
+                i2++;
+            }
+        }
+        this.f١٤٨٩٥.removeGroup(i);
+    }
+
+    public final void removeItem(int i) {
+        if (((C٠٢٠٦) ((षग़य़ख) this).षग़य़ख) != null) {
+            int i2 = 0;
+            while (true) {
+                C٠٢٠٦ r1 = (C٠٢٠٦) ((षग़य़ख) this).षग़य़ख;
+                if (i2 >= r1.f٧٢١) {
+                    break;
+                }
+                if (((InterfaceMenuItemC٣٠١٥) r1.m٥٣٤(i2)).getItemId() == i) {
+                    ((C٠٢٠٦) ((षग़य़ख) this).षग़य़ख).mo١١٤٣٠(i2);
+                    break;
+                }
+                i2++;
+            }
+        }
+        this.f١٤٨٩٥.removeItem(i);
+    }
+
+    public final void setGroupCheckable(int i, boolean z, boolean z2) {
+        this.f١٤٨٩٥.setGroupCheckable(i, z, z2);
+    }
+
+    public final void setGroupEnabled(int i, boolean z) {
+        this.f١٤٨٩٥.setGroupEnabled(i, z);
+    }
+
+    public final void setGroupVisible(int i, boolean z) {
+        this.f١٤٨٩٥.setGroupVisible(i, z);
+    }
+
+    public final void setQwertyMode(boolean z) {
+        this.f١٤٨٩٥.setQwertyMode(z);
+    }
+
+    public final int size() {
+        return this.f١٤٨٩٥.size();
+    }
+
+    public final SubMenu addSubMenu(int i) {
+        return this.f١٤٨٩٥.addSubMenu(i);
+    }
+
+    public final MenuItem add(int i) {
+        return रझॵऋ(this.f١٤٨٩٥.add(i));
+    }
+
+    public final SubMenu addSubMenu(int i, int i2, int i3, CharSequence charSequence) {
+        return this.f١٤٨٩٥.addSubMenu(i, i2, i3, charSequence);
+    }
+
+    public final MenuItem add(int i, int i2, int i3, CharSequence charSequence) {
+        return रझॵऋ(this.f١٤٨٩٥.m١١٥٥٦(i, i2, i3, charSequence));
+    }
+
+    public final SubMenu addSubMenu(int i, int i2, int i3, int i4) {
+        return this.f١٤٨٩٥.addSubMenu(i, i2, i3, i4);
+    }
+
+    public final MenuItem add(int i, int i2, int i3, int i4) {
+        return रझॵऋ(this.f١٤٨٩٥.add(i, i2, i3, i4));
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/MenuC٤٣٣٥.java
+// ============================================================================
+package p٣٥٣;
+
+import android.content.ActivityNotFoundException;
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.Intent;
+import android.content.pm.ActivityInfo;
+import android.content.pm.PackageManager;
+import android.content.pm.ResolveInfo;
+import android.content.res.Resources;
+import android.graphics.drawable.Drawable;
+import android.os.Build;
+import android.os.Bundle;
+import android.util.Log;
+import android.util.SparseArray;
+import android.view.KeyCharacterMap;
+import android.view.KeyEvent;
+import android.view.Menu;
+import android.view.MenuItem;
+import android.view.SubMenu;
+import android.view.View;
+import android.view.ViewConfiguration;
+import androidx.core.view.AbstractC٠٣٢١;
+import androidx.core.view.AbstractC٠٣٥٧;
+import java.lang.ref.WeakReference;
+import java.lang.reflect.Method;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.concurrent.CopyOnWriteArrayList;
+import p٢٨٤.AbstractC٣٨٦٨;
+
+/* JADX INFO: renamed from: ॿशऔठ.ॺटॸऎ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public class MenuC٤٣٣٥ implements Menu {
+
+    /* JADX INFO: renamed from: भधगप, reason: contains not printable characters */
+    public static final int[] f١٤٩٣٢ = {1, 4, 5, 3, 2, 0};
+
+    /* JADX INFO: renamed from: अधबह, reason: contains not printable characters */
+    public View f١٤٩٣٣;
+
+    /* JADX INFO: renamed from: इॡॵग, reason: contains not printable characters */
+    public InterfaceC٤٣٣٨ f١٤٩٣٥;
+
+    /* JADX INFO: renamed from: ईॽॺड, reason: contains not printable characters */
+    public final ArrayList f١٤٩٣٦;
+
+    /* JADX INFO: renamed from: ऍरछय, reason: contains not printable characters */
+    public CharSequence f١٤٩٣٧;
+
+    /* JADX INFO: renamed from: ओठउख, reason: contains not printable characters */
+    public C٤٣٢٥ f١٤٩٣٨;
+
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final Context f١٤٩٣٩;
+
+    /* JADX INFO: renamed from: ङछॿश, reason: contains not printable characters */
+    public Drawable f١٤٩٤١;
+
+    /* JADX INFO: renamed from: छकवध, reason: contains not printable characters */
+    public boolean f١٤٩٤٣;
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public boolean f١٤٩٤٤;
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final ArrayList f١٤٩٤٨;
+
+    /* JADX INFO: renamed from: ळउॷठ, reason: contains not printable characters */
+    public final ArrayList f١٤٩٤٩;
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final Resources f١٤٩٥١;
+
+    /* JADX INFO: renamed from: ॺटॸऎ, reason: contains not printable characters */
+    public final ArrayList f١٤٩٥٣;
+
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public final boolean f١٤٩٥٤;
+
+    /* JADX INFO: renamed from: ॿऋओह, reason: contains not printable characters */
+    public boolean f١٤٩٥٥;
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public boolean f١٤٩٥٦;
+
+    /* JADX INFO: renamed from: थछबॼ, reason: contains not printable characters */
+    public int f١٤٩٤٦ = 0;
+
+    /* JADX INFO: renamed from: छऎएध, reason: contains not printable characters */
+    public boolean f١٤٩٤٢ = false;
+
+    /* JADX INFO: renamed from: दॾउऑ, reason: contains not printable characters */
+    public boolean f١٤٩٤٧ = false;
+
+    /* JADX INFO: renamed from: ढऒॶख़, reason: contains not printable characters */
+    public boolean f١٤٩٤٥ = false;
+
+    /* JADX INFO: renamed from: घसथॼ, reason: contains not printable characters */
+    public boolean f١٤٩٤٠ = false;
+
+    /* JADX INFO: renamed from: ऴइवम, reason: contains not printable characters */
+    public final ArrayList f١٤٩٥٠ = new ArrayList();
+
+    /* JADX INFO: renamed from: अरचॶ, reason: contains not printable characters */
+    public final CopyOnWriteArrayList f١٤٩٣٤ = new CopyOnWriteArrayList();
+
+    /* JADX INFO: renamed from: फ़घझओ, reason: contains not printable characters */
+    public boolean f١٤٩٥٢ = false;
+
+    public MenuC٤٣٣٥(Context context) {
+        boolean z;
+        boolean z2 = false;
+        this.f١٤٩٣٩ = context;
+        Resources resources = context.getResources();
+        this.f١٤٩٥١ = resources;
+        this.f١٤٩٣٦ = new ArrayList();
+        this.f١٤٩٤٨ = new ArrayList();
+        this.f١٤٩٥٦ = true;
+        this.f١٤٩٤٩ = new ArrayList();
+        this.f١٤٩٥٣ = new ArrayList();
+        this.f١٤٩٤٣ = true;
+        if (resources.getConfiguration().keyboard != 1) {
+            ViewConfiguration viewConfiguration = ViewConfiguration.get(context);
+            Method method = AbstractC٠٣٢١.f١٠١٧;
+            if (Build.VERSION.SDK_INT >= 28) {
+                z = AbstractC٠٣٥٧.m١٠٥٥(viewConfiguration);
+            } else {
+                Resources resources2 = context.getResources();
+                int identifier = resources2.getIdentifier("config_showMenuShortcutsWhenKeyboardPresent", "bool", "android");
+                z = identifier != 0 && resources2.getBoolean(identifier);
+            }
+            if (z) {
+                z2 = true;
+            }
+        }
+        this.f١٤٩٥٤ = z2;
+    }
+
+    public final MenuItem add(CharSequence charSequence) {
+        return m١١٥٥٦(0, 0, 0, charSequence);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public final int addIntentOptions(int i, int i2, int i3, ComponentName componentName, Intent[] intentArr, Intent intent, int i4, MenuItem[] menuItemArr) throws IllegalArgumentException {
+        int i5;
+        PackageManager packageManager = this.f١٤٩٣٩.getPackageManager();
+        List listQueryIntentActivityOptions = packageManager.queryIntentActivityOptions(componentName, intentArr, intent, 0);
+        int size = listQueryIntentActivityOptions != null ? listQueryIntentActivityOptions.size() : 0;
+        if ((i4 & 1) == 0) {
+            removeGroup(i);
+        }
+        for (int i6 = 0; i6 < size; i6++) {
+            ResolveInfo resolveInfo = (ResolveInfo) listQueryIntentActivityOptions.get(i6);
+            int i7 = resolveInfo.specificIndex;
+            Intent intent2 = new Intent(i7 < 0 ? intent : intentArr[i7]);
+            ActivityInfo activityInfo = resolveInfo.activityInfo;
+            intent2.setComponent(new ComponentName(activityInfo.applicationInfo.packageName, activityInfo.name));
+            C٤٣٢٥ r4 = m١١٥٥٦(i, i2, i3, resolveInfo.loadLabel(packageManager));
+            r4.setIcon(resolveInfo.loadIcon(packageManager));
+            r4.f١٤٨٨٢ = intent2;
+            if (menuItemArr != null && (i5 = resolveInfo.specificIndex) >= 0) {
+                menuItemArr[i5] = r4;
+            }
+        }
+        return size;
+    }
+
+    public final SubMenu addSubMenu(CharSequence charSequence) {
+        return addSubMenu(0, 0, 0, charSequence);
+    }
+
+    public final void clear() {
+        C٤٣٢٥ r0 = this.f١٤٩٣٨;
+        if (r0 != null) {
+            mo١١٥٧١(r0);
+        }
+        this.f١٤٩٣٦.clear();
+        m١١٥٥٩(true);
+    }
+
+    public final void clearHeader() {
+        this.f١٤٩٤١ = null;
+        this.f١٤٩٣٧ = null;
+        this.f١٤٩٣٣ = null;
+        m١١٥٥٩(false);
+    }
+
+    public final void close() {
+        m١١٥٦١(true);
+    }
+
+    public final MenuItem findItem(int i) {
+        MenuItem menuItemFindItem;
+        ArrayList arrayList = this.f١٤٩٣٦;
+        int size = arrayList.size();
+        for (int i2 = 0; i2 < size; i2++) {
+            C٤٣٢٥ r3 = (C٤٣٢٥) arrayList.get(i2);
+            if (r3.f١٤٨٧١ == i) {
+                return r3;
+            }
+            if (r3.hasSubMenu() && (menuItemFindItem = r3.f١٤٨٦٤.findItem(i)) != null) {
+                return menuItemFindItem;
+            }
+        }
+        return null;
+    }
+
+    public final MenuItem getItem(int i) {
+        return (MenuItem) this.f١٤٩٣٦.get(i);
+    }
+
+    public final boolean hasVisibleItems() {
+        if (this.f١٤٩٥٥) {
+            return true;
+        }
+        ArrayList arrayList = this.f١٤٩٣٦;
+        int size = arrayList.size();
+        for (int i = 0; i < size; i++) {
+            if (((C٤٣٢٥) arrayList.get(i)).isVisible()) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public final boolean isShortcutKey(int i, KeyEvent keyEvent) {
+        return m١١٥٦٥(i, keyEvent) != null;
+    }
+
+    public final boolean performIdentifierAction(int i, int i2) {
+        return m١١٥٦٤(findItem(i), null, i2);
+    }
+
+    public final boolean performShortcut(int i, KeyEvent keyEvent, int i2) {
+        C٤٣٢٥ r1 = m١١٥٦٥(i, keyEvent);
+        boolean z = r1 != null ? m١١٥٦٤(r1, null, i2) : false;
+        if ((i2 & 2) != 0) {
+            m١١٥٦١(true);
+        }
+        return z;
+    }
+
+    public final void removeGroup(int i) {
+        ArrayList arrayList = this.f١٤٩٣٦;
+        int size = arrayList.size();
+        int i2 = 0;
+        int i3 = 0;
+        while (true) {
+            if (i3 >= size) {
+                i3 = -1;
+                break;
+            } else if (((C٤٣٢٥) arrayList.get(i3)).f١٤٨٨٥ == i) {
+                break;
+            } else {
+                i3++;
+            }
+        }
+        if (i3 >= 0) {
+            int size2 = arrayList.size() - i3;
+            while (true) {
+                int i4 = i2 + 1;
+                if (i2 >= size2 || ((C٤٣٢٥) arrayList.get(i3)).f١٤٨٨٥ != i) {
+                    break;
+                }
+                if (i3 >= 0) {
+                    ArrayList arrayList2 = this.f١٤٩٣٦;
+                    if (i3 < arrayList2.size()) {
+                        arrayList2.remove(i3);
+                    }
+                }
+                i2 = i4;
+            }
+            m١١٥٥٩(true);
+        }
+    }
+
+    public final void removeItem(int i) {
+        ArrayList arrayList = this.f١٤٩٣٦;
+        int size = arrayList.size();
+        int i2 = 0;
+        while (true) {
+            if (i2 >= size) {
+                i2 = -1;
+                break;
+            } else if (((C٤٣٢٥) arrayList.get(i2)).f١٤٨٧١ == i) {
+                break;
+            } else {
+                i2++;
+            }
+        }
+        if (i2 >= 0) {
+            ArrayList arrayList2 = this.f١٤٩٣٦;
+            if (i2 >= arrayList2.size()) {
+                return;
+            }
+            arrayList2.remove(i2);
+            m١١٥٥٩(true);
+        }
+    }
+
+    public final void setGroupCheckable(int i, boolean z, boolean z2) {
+        ArrayList arrayList = this.f١٤٩٣٦;
+        int size = arrayList.size();
+        for (int i2 = 0; i2 < size; i2++) {
+            C٤٣٢٥ r4 = (C٤٣٢٥) arrayList.get(i2);
+            if (r4.f١٤٨٨٥ == i) {
+                r4.f١٤٨٩١ = (r4.f١٤٨٩١ & (-5)) | (z2 ? 4 : 0);
+                r4.setCheckable(z);
+            }
+        }
+    }
+
+    public void setGroupDividerEnabled(boolean z) {
+        this.f١٤٩٥٢ = z;
+    }
+
+    public final void setGroupEnabled(int i, boolean z) {
+        ArrayList arrayList = this.f١٤٩٣٦;
+        int size = arrayList.size();
+        for (int i2 = 0; i2 < size; i2++) {
+            C٤٣٢٥ r3 = (C٤٣٢٥) arrayList.get(i2);
+            if (r3.f١٤٨٨٥ == i) {
+                r3.setEnabled(z);
+            }
+        }
+    }
+
+    public final void setGroupVisible(int i, boolean z) {
+        ArrayList arrayList = this.f١٤٩٣٦;
+        int size = arrayList.size();
+        boolean z2 = false;
+        for (int i2 = 0; i2 < size; i2++) {
+            C٤٣٢٥ r6 = (C٤٣٢٥) arrayList.get(i2);
+            if (r6.f١٤٨٨٥ == i) {
+                int i3 = r6.f١٤٨٩١;
+                int i4 = (i3 & (-9)) | (z ? 0 : 8);
+                r6.f١٤٨٩١ = i4;
+                if (i3 != i4) {
+                    z2 = true;
+                }
+            }
+        }
+        if (z2) {
+            m١١٥٥٩(true);
+        }
+    }
+
+    public void setQwertyMode(boolean z) {
+        this.f١٤٩٤٤ = z;
+        m١١٥٥٩(false);
+    }
+
+    public final int size() {
+        return this.f١٤٩٣٦.size();
+    }
+
+    /* JADX INFO: renamed from: अधबह, reason: contains not printable characters */
+    public boolean mo١١٥٥٠() {
+        return this.f١٤٩٥٤;
+    }
+
+    /* JADX INFO: renamed from: अरचॶ, reason: contains not printable characters */
+    public final void m١١٥٥١(int i, CharSequence charSequence, int i2, Drawable drawable, View view) {
+        if (view != null) {
+            this.f١٤٩٣٣ = view;
+            this.f١٤٩٣٧ = null;
+            this.f١٤٩٤١ = null;
+        } else {
+            if (i > 0) {
+                this.f١٤٩٣٧ = this.f١٤٩٥١.getText(i);
+            } else if (charSequence != null) {
+                this.f١٤٩٣٧ = charSequence;
+            }
+            if (i2 > 0) {
+                this.f١٤٩٤١ = AbstractC٣٨٦٨.getDrawable(this.f١٤٩٣٩, i2);
+            } else if (drawable != null) {
+                this.f١٤٩٤١ = drawable;
+            }
+            this.f١٤٩٣٣ = null;
+        }
+        m١١٥٥٩(false);
+    }
+
+    /* JADX INFO: renamed from: इॡॵग, reason: contains not printable characters */
+    public boolean mo١١٥٥٢(MenuC٤٣٣٥ r2, MenuItem menuItem) {
+        InterfaceC٤٣٣٨ r0 = this.f١٤٩٣٥;
+        return r0 != null && r0.mo١١٥٩٢(r2, menuItem);
+    }
+
+    /* JADX INFO: renamed from: ईॽॺड, reason: contains not printable characters */
+    public boolean mo١١٥٥٣(C٤٣٢٥ r6) {
+        CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList = this.f١٤٩٣٤;
+        boolean z = false;
+        if (copyOnWriteArrayList.isEmpty()) {
+            return false;
+        }
+        m١١٥٦٩();
+        for (WeakReference weakReference : copyOnWriteArrayList) {
+            InterfaceC٤٣١٦ r4 = (InterfaceC٤٣١٦) weakReference.get();
+            if (r4 != null) {
+                z = r4.mo١١٥١٢(r6);
+                if (z) {
+                    break;
+                }
+            } else {
+                copyOnWriteArrayList.remove(weakReference);
+            }
+        }
+        m١١٥٥٥();
+        if (z) {
+            this.f١٤٩٣٨ = r6;
+        }
+        return z;
+    }
+
+    /* JADX INFO: renamed from: ऍरछय, reason: contains not printable characters */
+    public boolean mo١١٥٥٤() {
+        return this.f١٤٩٥٢;
+    }
+
+    /* JADX INFO: renamed from: ओठउख, reason: contains not printable characters */
+    public final void m١١٥٥٥() {
+        this.f١٤٩٤٢ = false;
+        if (this.f١٤٩٤٧) {
+            this.f١٤٩٤٧ = false;
+            m١١٥٥٩(this.f١٤٩٤٥);
+        }
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    /* JADX INFO: renamed from: ओथऱछ, reason: contains not printable characters */
+    public final C٤٣٢٥ m١١٥٥٦(int i, int i2, int i3, CharSequence charSequence) throws IllegalArgumentException {
+        int i4;
+        int i5 = ((-65536) & i3) >> 16;
+        if (i5 < 0 || i5 >= 6) {
+            throw new IllegalArgumentException("order does not contain a valid category.");
+        }
+        int i6 = (f١٤٩٣٢[i5] << 16) | (65535 & i3);
+        C٤٣٢٥ r2 = new C٤٣٢٥(this, i, i2, i3, i6, charSequence, this.f١٤٩٤٦);
+        ArrayList arrayList = this.f١٤٩٣٦;
+        for (int size = arrayList.size() - 1; size >= 0; size--) {
+            if (((C٤٣٢٥) arrayList.get(size)).f١٤٨٩٠ <= i6) {
+                i4 = size + 1;
+                arrayList.add(i4, r2);
+                m١١٥٥٩(true);
+                return r2;
+            }
+        }
+        i4 = 0;
+        arrayList.add(i4, r2);
+        m١١٥٥٩(true);
+        return r2;
+    }
+
+    /* JADX INFO: renamed from: घसथॼ, reason: contains not printable characters */
+    public final void m١١٥٥٧(Bundle bundle) {
+        MenuItem menuItemFindItem;
+        if (bundle == null) {
+            return;
+        }
+        SparseArray sparseParcelableArray = bundle.getSparseParcelableArray(mo١١٥٧٠());
+        int size = this.f١٤٩٣٦.size();
+        for (int i = 0; i < size; i++) {
+            MenuItem item = getItem(i);
+            View actionView = item.getActionView();
+            if (actionView != null && actionView.getId() != -1) {
+                actionView.restoreHierarchyState(sparseParcelableArray);
+            }
+            if (item.hasSubMenu()) {
+                ((SubMenuC٤٣٢٢) item.getSubMenu()).m١١٥٥٧(bundle);
+            }
+        }
+        int i2 = bundle.getInt("android:menu:expandedactionview");
+        if (i2 <= 0 || (menuItemFindItem = findItem(i2)) == null) {
+            return;
+        }
+        menuItemFindItem.expandActionView();
+    }
+
+    /* JADX INFO: renamed from: ङछॿश, reason: contains not printable characters */
+    public boolean mo١١٥٥٨() {
+        return this.f١٤٩٤٤;
+    }
+
+    /* JADX INFO: renamed from: छऎएध, reason: contains not printable characters */
+    public final void m١١٥٥٩(boolean z) {
+        if (this.f١٤٩٤٢) {
+            this.f١٤٩٤٧ = true;
+            if (z) {
+                this.f١٤٩٤٥ = true;
+                return;
+            }
+            return;
+        }
+        if (z) {
+            this.f١٤٩٥٦ = true;
+            this.f١٤٩٤٣ = true;
+        }
+        CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList = this.f١٤٩٣٤;
+        if (copyOnWriteArrayList.isEmpty()) {
+            return;
+        }
+        m١١٥٦٩();
+        for (WeakReference weakReference : copyOnWriteArrayList) {
+            InterfaceC٤٣١٦ r2 = (InterfaceC٤٣١٦) weakReference.get();
+            if (r2 == null) {
+                copyOnWriteArrayList.remove(weakReference);
+            } else {
+                r2.mo١١٥٧٤();
+            }
+        }
+        m١١٥٥٥();
+    }
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final void m١١٥٦١(boolean z) {
+        if (this.f١٤٩٤٠) {
+            return;
+        }
+        this.f١٤٩٤٠ = true;
+        CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList = this.f١٤٩٣٤;
+        for (WeakReference weakReference : copyOnWriteArrayList) {
+            InterfaceC٤٣١٦ r3 = (InterfaceC٤٣١٦) weakReference.get();
+            if (r3 == null) {
+                copyOnWriteArrayList.remove(weakReference);
+            } else {
+                r3.mo١١٥٨٦(this, z);
+            }
+        }
+        this.f١٤٩٤٠ = false;
+    }
+
+    /* JADX INFO: renamed from: ढऒॶख़, reason: contains not printable characters */
+    public final void m١١٥٦٢(InterfaceC٤٣١٦ r5) {
+        CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList = this.f١٤٩٣٤;
+        for (WeakReference weakReference : copyOnWriteArrayList) {
+            InterfaceC٤٣١٦ r3 = (InterfaceC٤٣١٦) weakReference.get();
+            if (r3 == null || r3 == r5) {
+                copyOnWriteArrayList.remove(weakReference);
+            }
+        }
+    }
+
+    /* JADX INFO: renamed from: थछबॼ, reason: contains not printable characters */
+    public final ArrayList m١١٥٦٣() {
+        boolean z = this.f١٤٩٥٦;
+        ArrayList arrayList = this.f١٤٩٤٨;
+        if (!z) {
+            return arrayList;
+        }
+        arrayList.clear();
+        ArrayList arrayList2 = this.f١٤٩٣٦;
+        int size = arrayList2.size();
+        for (int i = 0; i < size; i++) {
+            C٤٣٢٥ r5 = (C٤٣٢٥) arrayList2.get(i);
+            if (r5.isVisible()) {
+                arrayList.add(r5);
+            }
+        }
+        this.f١٤٩٥٦ = false;
+        this.f١٤٩٤٣ = true;
+        return arrayList;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:11:0x0018  */
+    /* JADX WARN: Code duplicated, block: B:32:0x0051  */
+    /* JADX WARN: Code duplicated, block: B:35:0x0058  */
+    /* JADX WARN: Code duplicated, block: B:37:0x005f  */
+    /* JADX WARN: Code duplicated, block: B:38:0x0064  */
+    /* JADX WARN: Code duplicated, block: B:45:0x0075  */
+    /* JADX WARN: Code duplicated, block: B:47:0x0079  */
+    /* JADX WARN: Code duplicated, block: B:50:0x0082  */
+    /* JADX WARN: Code duplicated, block: B:53:0x0094  */
+    /* JADX WARN: Code duplicated, block: B:57:0x00a4 A[DONT_INVERT] */
+    /* JADX WARN: Code duplicated, block: B:58:0x00a6  */
+    /* JADX WARN: Code duplicated, block: B:62:0x00b4  */
+    /* JADX WARN: Code duplicated, block: B:69:0x00d0  */
+    /* JADX WARN: Code duplicated, block: B:75:0x00c6 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:76:0x00c8 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:77:0x00c2 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:79:0x00ae A[SYNTHETIC] */
+    /* JADX INFO: renamed from: दॾउऑ, reason: contains not printable characters */
+    public final boolean m١١٥٦٤(MenuItem menuItem, InterfaceC٤٣١٦ r8, int i) {
+        ActionProviderVisibilityListenerC٤٣١٥ r1;
+        boolean zExpandActionView;
+        ActionProviderVisibilityListenerC٤٣١٥ r3;
+        boolean z;
+        SubMenuC٤٣٢٢ r7;
+        CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList;
+        InterfaceC٤٣١٦ r4;
+        C٤٣٢٥ r9 = (C٤٣٢٥) menuItem;
+        boolean z2 = false;
+        if (r9 == null || !r9.isEnabled()) {
+            return false;
+        }
+        MenuItem.OnMenuItemClickListener onMenuItemClickListener = r9.f١٤٨٧٤;
+        if (onMenuItemClickListener == null || !onMenuItemClickListener.onMenuItemClick(r9)) {
+            MenuC٤٣٣٥ r2 = r9.f١٤٨٧٣;
+            if (r2.mo١١٥٥٢(r2, r9)) {
+                zExpandActionView = true;
+            } else {
+                Intent intent = r9.f١٤٨٨٢;
+                if (intent != null) {
+                    try {
+                        r2.f١٤٩٣٩.startActivity(intent);
+                    } catch (ActivityNotFoundException e) {
+                        Log.e("MenuItemImpl", "Can't find activity to handle intent; ignoring", e);
+                        r1 = r9.f١٤٨٨٦;
+                        if (r1 == null) {
+                        }
+                        zExpandActionView = false;
+                        r3 = r9.f١٤٨٨٦;
+                        if (r3 == null) {
+                            z = false;
+                        } else {
+                            z = false;
+                        }
+                        if (r9.m١١٥١٨()) {
+                            zExpandActionView |= r9.expandActionView();
+                            if (zExpandActionView) {
+                                m١١٥٦١(true);
+                            }
+                        } else if (r9.hasSubMenu()) {
+                            if ((i & 4) == 0) {
+                                m١١٥٦١(false);
+                            }
+                            if (!r9.hasSubMenu()) {
+                                SubMenuC٤٣٢٢ r10 = new SubMenuC٤٣٢٢(this.f١٤٩٣٩, this, r9);
+                                r9.f١٤٨٦٤ = r10;
+                                r10.setHeaderTitle(r9.f١٤٨٦٧);
+                            }
+                            r7 = r9.f١٤٨٦٤;
+                            if (z) {
+                                MenuItemC٤٣٢٦ r11 = r3.f١٤٨٣٣;
+                                r3.f١٤٨٣٤.onPrepareSubMenu(r7);
+                            }
+                            copyOnWriteArrayList = this.f١٤٩٣٤;
+                            if (!copyOnWriteArrayList.isEmpty()) {
+                                if (r8 != null) {
+                                }
+                                for (WeakReference weakReference : copyOnWriteArrayList) {
+                                    r4 = (InterfaceC٤٣١٦) weakReference.get();
+                                    if (r4 == null) {
+                                        copyOnWriteArrayList.remove(weakReference);
+                                    } else if (!z2) {
+                                        z2 = r4.mo١١٥٨٧(r7);
+                                    }
+                                }
+                            }
+                            zExpandActionView |= z2;
+                            if (!zExpandActionView) {
+                                m١١٥٦١(true);
+                            }
+                        } else {
+                            if ((i & 4) == 0) {
+                                m١١٥٦١(false);
+                            }
+                            if (!r9.hasSubMenu()) {
+                                SubMenuC٤٣٢٢ r12 = new SubMenuC٤٣٢٢(this.f١٤٩٣٩, this, r9);
+                                r9.f١٤٨٦٤ = r12;
+                                r12.setHeaderTitle(r9.f١٤٨٦٧);
+                            }
+                            r7 = r9.f١٤٨٦٤;
+                            if (z) {
+                                MenuItemC٤٣٢٦ r13 = r3.f١٤٨٣٣;
+                                r3.f١٤٨٣٤.onPrepareSubMenu(r7);
+                            }
+                            copyOnWriteArrayList = this.f١٤٩٣٤;
+                            if (!copyOnWriteArrayList.isEmpty()) {
+                                z2 = r8 != null ? r8.mo١١٥٨٧(r7) : false;
+                                while (r8.hasNext()) {
+                                    r4 = (InterfaceC٤٣١٦) weakReference.get();
+                                    if (r4 == null) {
+                                        copyOnWriteArrayList.remove(weakReference);
+                                    } else if (!z2) {
+                                        z2 = r4.mo١١٥٨٧(r7);
+                                    }
+                                }
+                            }
+                            zExpandActionView |= z2;
+                            if (!zExpandActionView) {
+                                m١١٥٦١(true);
+                            }
+                        }
+                        return zExpandActionView;
+                    }
+                    zExpandActionView = true;
+                } else {
+                    r1 = r9.f١٤٨٨٦;
+                    if (r1 == null && r1.f١٤٨٣٤.onPerformDefaultAction()) {
+                        zExpandActionView = true;
+                    } else {
+                        zExpandActionView = false;
+                    }
+                }
+            }
+        } else {
+            zExpandActionView = true;
+        }
+        r3 = r9.f١٤٨٨٦;
+        if (r3 == null && r3.f١٤٨٣٤.hasSubMenu()) {
+            z = true;
+        } else {
+            z = false;
+        }
+        if (r9.m١١٥١٨()) {
+            zExpandActionView |= r9.expandActionView();
+            if (zExpandActionView) {
+                m١١٥٦١(true);
+            }
+        } else if (r9.hasSubMenu() || z) {
+            if ((i & 4) == 0) {
+                m١١٥٦١(false);
+            }
+            if (!r9.hasSubMenu()) {
+                SubMenuC٤٣٢٢ r14 = new SubMenuC٤٣٢٢(this.f١٤٩٣٩, this, r9);
+                r9.f١٤٨٦٤ = r14;
+                r14.setHeaderTitle(r9.f١٤٨٦٧);
+            }
+            r7 = r9.f١٤٨٦٤;
+            if (z) {
+                MenuItemC٤٣٢٦ r15 = r3.f١٤٨٣٣;
+                r3.f١٤٨٣٤.onPrepareSubMenu(r7);
+            }
+            copyOnWriteArrayList = this.f١٤٩٣٤;
+            if (!copyOnWriteArrayList.isEmpty()) {
+                if (r8 != null) {
+                }
+                while (r8.hasNext()) {
+                    r4 = (InterfaceC٤٣١٦) weakReference.get();
+                    if (r4 == null) {
+                        copyOnWriteArrayList.remove(weakReference);
+                    } else if (!z2) {
+                        z2 = r4.mo١١٥٨٧(r7);
+                    }
+                }
+            }
+            zExpandActionView |= z2;
+            if (!zExpandActionView) {
+                m١١٥٦١(true);
+            }
+        } else if ((i & 1) == 0) {
+            m١١٥٦١(true);
+        }
+        return zExpandActionView;
+    }
+
+    /* JADX INFO: renamed from: रझॵऋ, reason: contains not printable characters */
+    public final C٤٣٢٥ m١١٥٦٥(int i, KeyEvent keyEvent) {
+        ArrayList arrayList = this.f١٤٩٥٠;
+        arrayList.clear();
+        m١١٥٧٢(arrayList, i, keyEvent);
+        if (arrayList.isEmpty()) {
+            return null;
+        }
+        int metaState = keyEvent.getMetaState();
+        KeyCharacterMap.KeyData keyData = new KeyCharacterMap.KeyData();
+        keyEvent.getKeyData(keyData);
+        int size = arrayList.size();
+        if (size == 1) {
+            return (C٤٣٢٥) arrayList.get(0);
+        }
+        boolean z = mo١١٥٥٨();
+        for (int i2 = 0; i2 < size; i2++) {
+            C٤٣٢٥ r6 = (C٤٣٢٥) arrayList.get(i2);
+            char c = z ? r6.f١٤٨٨٩ : r6.f١٤٨٩٢;
+            char[] cArr = keyData.meta;
+            if ((c == cArr[0] && (metaState & 2) == 0) || ((c == cArr[2] && (metaState & 2) != 0) || (z && c == '\b' && i == 67))) {
+                return r6;
+            }
+        }
+        return null;
+    }
+
+    /* JADX INFO: renamed from: ळउॷठ, reason: contains not printable characters */
+    public final void m١١٥٦٦() {
+        ArrayList arrayList = m١١٥٦٣();
+        if (this.f١٤٩٤٣) {
+            CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList = this.f١٤٩٣٤;
+            boolean z = false;
+            for (WeakReference weakReference : copyOnWriteArrayList) {
+                InterfaceC٤٣١٦ r6 = (InterfaceC٤٣١٦) weakReference.get();
+                if (r6 == null) {
+                    copyOnWriteArrayList.remove(weakReference);
+                } else {
+                    z |= r6.mo١١٥٨٨();
+                }
+            }
+            ArrayList arrayList2 = this.f١٤٩٤٩;
+            ArrayList arrayList3 = this.f١٤٩٥٣;
+            if (z) {
+                arrayList2.clear();
+                arrayList3.clear();
+                int size = arrayList.size();
+                for (int i = 0; i < size; i++) {
+                    C٤٣٢٥ r7 = (C٤٣٢٥) arrayList.get(i);
+                    if ((r7.f١٤٨٩١ & 32) == 32) {
+                        arrayList2.add(r7);
+                    } else {
+                        arrayList3.add(r7);
+                    }
+                }
+            } else {
+                arrayList2.clear();
+                arrayList3.clear();
+                arrayList3.addAll(m١١٥٦٣());
+            }
+            this.f١٤٩٤٣ = false;
+        }
+    }
+
+    /* JADX INFO: renamed from: ऴइवम, reason: contains not printable characters */
+    public final void m١١٥٦٧(Bundle bundle) {
+        int size = this.f١٤٩٣٦.size();
+        SparseArray sparseArray = null;
+        for (int i = 0; i < size; i++) {
+            MenuItem item = getItem(i);
+            View actionView = item.getActionView();
+            if (actionView != null && actionView.getId() != -1) {
+                if (sparseArray == null) {
+                    sparseArray = new SparseArray();
+                }
+                actionView.saveHierarchyState(sparseArray);
+                if (item.isActionViewExpanded()) {
+                    bundle.putInt("android:menu:expandedactionview", item.getItemId());
+                }
+            }
+            if (item.hasSubMenu()) {
+                ((SubMenuC٤٣٢٢) item.getSubMenu()).m١١٥٦٧(bundle);
+            }
+        }
+        if (sparseArray != null) {
+            bundle.putSparseParcelableArray(mo١١٥٧٠(), sparseArray);
+        }
+    }
+
+    /* JADX INFO: renamed from: षग़य़ख, reason: contains not printable characters */
+    public final void m١١٥٦٨(InterfaceC٤٣١٦ r3, Context context) {
+        this.f١٤٩٣٤.add(new WeakReference(r3));
+        r3.mo١١٥٠٨(context, this);
+        this.f١٤٩٤٣ = true;
+    }
+
+    /* JADX INFO: renamed from: फ़घझओ, reason: contains not printable characters */
+    public final void m١١٥٦٩() {
+        if (this.f١٤٩٤٢) {
+            return;
+        }
+        this.f١٤٩٤٢ = true;
+        this.f١٤٩٤٧ = false;
+        this.f١٤٩٤٥ = false;
+    }
+
+    /* JADX INFO: renamed from: ॺटॸऎ, reason: contains not printable characters */
+    public String mo١١٥٧٠() {
+        return "android:menu:actionviewstates";
+    }
+
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public boolean mo١١٥٧١(C٤٣٢٥ r6) {
+        CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList = this.f١٤٩٣٤;
+        boolean z = false;
+        if (!copyOnWriteArrayList.isEmpty() && this.f١٤٩٣٨ == r6) {
+            m١١٥٦٩();
+            for (WeakReference weakReference : copyOnWriteArrayList) {
+                InterfaceC٤٣١٦ r4 = (InterfaceC٤٣١٦) weakReference.get();
+                if (r4 != null) {
+                    z = r4.mo١١٥١٣(r6);
+                    if (z) {
+                        break;
+                    }
+                } else {
+                    copyOnWriteArrayList.remove(weakReference);
+                }
+            }
+            m١١٥٥٥();
+            if (z) {
+                this.f١٤٩٣٨ = null;
+            }
+        }
+        return z;
+    }
+
+    /* JADX INFO: renamed from: ॿशऔठ, reason: contains not printable characters */
+    public final void m١١٥٧٢(ArrayList arrayList, int i, KeyEvent keyEvent) {
+        boolean z = mo١١٥٥٨();
+        int modifiers = keyEvent.getModifiers();
+        KeyCharacterMap.KeyData keyData = new KeyCharacterMap.KeyData();
+        if (keyEvent.getKeyData(keyData) || i == 67) {
+            ArrayList arrayList2 = this.f١٤٩٣٦;
+            int size = arrayList2.size();
+            for (int i2 = 0; i2 < size; i2++) {
+                C٤٣٢٥ r12 = (C٤٣٢٥) arrayList2.get(i2);
+                if (r12.hasSubMenu()) {
+                    r12.f١٤٨٦٤.m١١٥٧٢(arrayList, i, keyEvent);
+                }
+                char c = z ? r12.f١٤٨٨٩ : r12.f١٤٨٩٢;
+                if ((modifiers & 69647) == ((z ? r12.f١٤٨٧٥ : r12.f١٤٨٨٣) & 69647) && c != 0) {
+                    char[] cArr = keyData.meta;
+                    if ((c == cArr[0] || c == cArr[2] || (z && c == '\b' && i == 67)) && r12.isEnabled()) {
+                        arrayList.add(r12);
+                    }
+                }
+            }
+        }
+    }
+
+    public final MenuItem add(int i) {
+        return m١١٥٥٦(0, 0, 0, this.f١٤٩٥١.getString(i));
+    }
+
+    public final SubMenu addSubMenu(int i) {
+        return addSubMenu(0, 0, 0, (CharSequence) this.f١٤٩٥١.getString(i));
+    }
+
+    public final MenuItem add(int i, int i2, int i3, CharSequence charSequence) {
+        return m١١٥٥٦(i, i2, i3, charSequence);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public final SubMenu addSubMenu(int i, int i2, int i3, CharSequence charSequence) throws IllegalArgumentException {
+        C٤٣٢٥ r1 = m١١٥٥٦(i, i2, i3, charSequence);
+        SubMenuC٤٣٢٢ r2 = new SubMenuC٤٣٢٢(this.f١٤٩٣٩, this, r1);
+        r1.f١٤٨٦٤ = r2;
+        r2.setHeaderTitle(r1.f١٤٨٦٧);
+        return r2;
+    }
+
+    public final MenuItem add(int i, int i2, int i3, int i4) {
+        return m١١٥٥٦(i, i2, i3, this.f١٤٩٥١.getString(i4));
+    }
+
+    public final SubMenu addSubMenu(int i, int i2, int i3, int i4) {
+        return addSubMenu(i, i2, i3, (CharSequence) this.f١٤٩٥١.getString(i4));
+    }
+
+    /* JADX INFO: renamed from: छकवध, reason: contains not printable characters */
+    public MenuC٤٣٣٥ mo١١٥٦٠() {
+        return this;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/MenuItemC٤٣٢٦.java
+// ============================================================================
+package p٣٥٣;
+
+import android.content.Context;
+import android.content.Intent;
+import android.content.res.ColorStateList;
+import android.graphics.PorterDuff;
+import android.graphics.drawable.Drawable;
+import android.view.ActionProvider;
+import android.view.CollapsibleActionView;
+import android.view.ContextMenu;
+import android.view.MenuItem;
+import android.view.SubMenu;
+import android.view.View;
+import java.lang.reflect.Method;
+import org.bson.षग़य़ख;
+import p١٠٩.InterfaceMenuItemC٣٠١٥;
+
+/* JADX INFO: renamed from: ॿशऔठ.दॾउऑ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class MenuItemC٤٣٢٦ extends षग़य़ख implements MenuItem {
+
+    /* JADX INFO: renamed from: ञड़ख़ॡ, reason: contains not printable characters */
+    public final InterfaceMenuItemC٣٠١٥ f١٤٨٩٣;
+
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public Method f١٤٨٩٤;
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public MenuItemC٤٣٢٦(Context context, InterfaceMenuItemC٣٠١٥ r2) throws IllegalArgumentException {
+        super(context);
+        if (r2 == null) {
+            throw new IllegalArgumentException("Wrapped Object can not be null.");
+        }
+        this.f١٤٨٩٣ = r2;
+    }
+
+    public final boolean collapseActionView() {
+        return this.f١٤٨٩٣.collapseActionView();
+    }
+
+    public final boolean expandActionView() {
+        return this.f١٤٨٩٣.expandActionView();
+    }
+
+    public final ActionProvider getActionProvider() {
+        ActionProviderVisibilityListenerC٤٣١٥ r0 = this.f١٤٨٩٣.mo١١٥٢١();
+        if (r0 != null) {
+            return r0.f١٤٨٣٤;
+        }
+        return null;
+    }
+
+    public final View getActionView() {
+        C٤٣١٩ actionView = this.f١٤٨٩٣.getActionView();
+        return actionView instanceof C٤٣١٩ ? actionView.f١٤٨٥٢ : actionView;
+    }
+
+    public final int getAlphabeticModifiers() {
+        return this.f١٤٨٩٣.getAlphabeticModifiers();
+    }
+
+    public final char getAlphabeticShortcut() {
+        return this.f١٤٨٩٣.getAlphabeticShortcut();
+    }
+
+    public final CharSequence getContentDescription() {
+        return this.f١٤٨٩٣.getContentDescription();
+    }
+
+    public final int getGroupId() {
+        return this.f١٤٨٩٣.getGroupId();
+    }
+
+    public final Drawable getIcon() {
+        return this.f١٤٨٩٣.getIcon();
+    }
+
+    public final ColorStateList getIconTintList() {
+        return this.f١٤٨٩٣.getIconTintList();
+    }
+
+    public final PorterDuff.Mode getIconTintMode() {
+        return this.f١٤٨٩٣.getIconTintMode();
+    }
+
+    public final Intent getIntent() {
+        return this.f١٤٨٩٣.getIntent();
+    }
+
+    public final int getItemId() {
+        return this.f١٤٨٩٣.getItemId();
+    }
+
+    public final ContextMenu.ContextMenuInfo getMenuInfo() {
+        return this.f١٤٨٩٣.getMenuInfo();
+    }
+
+    public final int getNumericModifiers() {
+        return this.f١٤٨٩٣.getNumericModifiers();
+    }
+
+    public final char getNumericShortcut() {
+        return this.f١٤٨٩٣.getNumericShortcut();
+    }
+
+    public final int getOrder() {
+        return this.f١٤٨٩٣.getOrder();
+    }
+
+    public final SubMenu getSubMenu() {
+        return this.f١٤٨٩٣.getSubMenu();
+    }
+
+    public final CharSequence getTitle() {
+        return this.f١٤٨٩٣.getTitle();
+    }
+
+    public final CharSequence getTitleCondensed() {
+        return this.f١٤٨٩٣.getTitleCondensed();
+    }
+
+    public final CharSequence getTooltipText() {
+        return this.f١٤٨٩٣.getTooltipText();
+    }
+
+    public final boolean hasSubMenu() {
+        return this.f١٤٨٩٣.hasSubMenu();
+    }
+
+    public final boolean isActionViewExpanded() {
+        return this.f١٤٨٩٣.isActionViewExpanded();
+    }
+
+    public final boolean isCheckable() {
+        return this.f١٤٨٩٣.isCheckable();
+    }
+
+    public final boolean isChecked() {
+        return this.f١٤٨٩٣.isChecked();
+    }
+
+    public final boolean isEnabled() {
+        return this.f١٤٨٩٣.isEnabled();
+    }
+
+    public final boolean isVisible() {
+        return this.f١٤٨٩٣.isVisible();
+    }
+
+    public final MenuItem setActionProvider(ActionProvider actionProvider) {
+        ActionProviderVisibilityListenerC٤٣١٥ r0 = new ActionProviderVisibilityListenerC٤٣١٥(this, actionProvider);
+        if (actionProvider == null) {
+            r0 = null;
+        }
+        this.f١٤٨٩٣.mo١١٥٢٠(r0);
+        return this;
+    }
+
+    public final MenuItem setActionView(View view) {
+        if (view instanceof CollapsibleActionView) {
+            view = new C٤٣١٩(view);
+        }
+        this.f١٤٨٩٣.setActionView(view);
+        return this;
+    }
+
+    public final MenuItem setAlphabeticShortcut(char c) {
+        this.f١٤٨٩٣.setAlphabeticShortcut(c);
+        return this;
+    }
+
+    public final MenuItem setCheckable(boolean z) {
+        this.f١٤٨٩٣.setCheckable(z);
+        return this;
+    }
+
+    public final MenuItem setChecked(boolean z) {
+        this.f١٤٨٩٣.setChecked(z);
+        return this;
+    }
+
+    public final MenuItem setContentDescription(CharSequence charSequence) {
+        this.f١٤٨٩٣.mo١١٥١٦setContentDescription(charSequence);
+        return this;
+    }
+
+    public final MenuItem setEnabled(boolean z) {
+        this.f١٤٨٩٣.setEnabled(z);
+        return this;
+    }
+
+    public final MenuItem setIcon(Drawable drawable) {
+        this.f١٤٨٩٣.setIcon(drawable);
+        return this;
+    }
+
+    public final MenuItem setIconTintList(ColorStateList colorStateList) {
+        this.f١٤٨٩٣.setIconTintList(colorStateList);
+        return this;
+    }
+
+    public final MenuItem setIconTintMode(PorterDuff.Mode mode) {
+        this.f١٤٨٩٣.setIconTintMode(mode);
+        return this;
+    }
+
+    public final MenuItem setIntent(Intent intent) {
+        this.f١٤٨٩٣.setIntent(intent);
+        return this;
+    }
+
+    public final MenuItem setNumericShortcut(char c) {
+        this.f١٤٨٩٣.setNumericShortcut(c);
+        return this;
+    }
+
+    public final MenuItem setOnActionExpandListener(MenuItem.OnActionExpandListener onActionExpandListener) {
+        this.f١٤٨٩٣.setOnActionExpandListener(onActionExpandListener != null ? new MenuItemOnActionExpandListenerC٤٣١١(this, onActionExpandListener) : null);
+        return this;
+    }
+
+    public final MenuItem setOnMenuItemClickListener(MenuItem.OnMenuItemClickListener onMenuItemClickListener) {
+        this.f١٤٨٩٣.setOnMenuItemClickListener(onMenuItemClickListener != null ? new MenuItemOnMenuItemClickListenerC٤٣٢٠(this, onMenuItemClickListener) : null);
+        return this;
+    }
+
+    public final MenuItem setShortcut(char c, char c2) {
+        this.f١٤٨٩٣.setShortcut(c, c2);
+        return this;
+    }
+
+    public final void setShowAsAction(int i) {
+        this.f١٤٨٩٣.setShowAsAction(i);
+    }
+
+    public final MenuItem setShowAsActionFlags(int i) {
+        this.f١٤٨٩٣.setShowAsActionFlags(i);
+        return this;
+    }
+
+    public final MenuItem setTitle(CharSequence charSequence) {
+        this.f١٤٨٩٣.setTitle(charSequence);
+        return this;
+    }
+
+    public final MenuItem setTitleCondensed(CharSequence charSequence) {
+        this.f١٤٨٩٣.setTitleCondensed(charSequence);
+        return this;
+    }
+
+    public final MenuItem setTooltipText(CharSequence charSequence) {
+        this.f١٤٨٩٣.mo١١٥١٧setTooltipText(charSequence);
+        return this;
+    }
+
+    public final MenuItem setVisible(boolean z) {
+        return this.f١٤٨٩٣.setVisible(z);
+    }
+
+    public final MenuItem setAlphabeticShortcut(char c, int i) {
+        this.f١٤٨٩٣.setAlphabeticShortcut(c, i);
+        return this;
+    }
+
+    public final MenuItem setIcon(int i) {
+        this.f١٤٨٩٣.setIcon(i);
+        return this;
+    }
+
+    public final MenuItem setNumericShortcut(char c, int i) {
+        this.f١٤٨٩٣.setNumericShortcut(c, i);
+        return this;
+    }
+
+    public final MenuItem setShortcut(char c, char c2, int i, int i2) {
+        this.f١٤٨٩٣.setShortcut(c, c2, i, i2);
+        return this;
+    }
+
+    public final MenuItem setTitle(int i) {
+        this.f١٤٨٩٣.setTitle(i);
+        return this;
+    }
+
+    public final MenuItem setActionView(int i) {
+        InterfaceMenuItemC٣٠١٥ r0 = this.f١٤٨٩٣;
+        r0.setActionView(i);
+        View actionView = r0.getActionView();
+        if (actionView instanceof CollapsibleActionView) {
+            r0.setActionView(new C٤٣١٩(actionView));
+        }
+        return this;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: p٣٥٣/SubMenuC٤٣٢٢.java
+// ============================================================================
+package p٣٥٣;
+
+import android.content.Context;
+import android.graphics.drawable.Drawable;
+import android.view.MenuItem;
+import android.view.SubMenu;
+import android.view.View;
+import p١٥٢.AbstractC٣١٩٠;
+
+/* JADX INFO: renamed from: ॿशऔठ.जरॽऎ, reason: contains not printable characters */
+/* JADX INFO: compiled from: proguard-dic-5.txt */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268292897/_staging/jadx_dex_extract_0/classes.dex */
+public final class SubMenuC٤٣٢٢ extends MenuC٤٣٣٥ implements SubMenu {
+
+    /* JADX INFO: renamed from: सग़मब, reason: contains not printable characters */
+    public final C٤٣٢٥ f١٤٨٥٨;
+
+    /* JADX INFO: renamed from: ड़ॴतॿ, reason: contains not printable characters */
+    public final MenuC٤٣٣٥ f١٤٨٥٩;
+
+    public SubMenuC٤٣٢٢(Context context, MenuC٤٣٣٥ r2, C٤٣٢٥ r3) {
+        super(context);
+        this.f١٤٨٥٩ = r2;
+        this.f١٤٨٥٨ = r3;
+    }
+
+    public final MenuItem getItem() {
+        return this.f١٤٨٥٨;
+    }
+
+    @Override // p٣٥٣.MenuC٤٣٣٥
+    public final void setGroupDividerEnabled(boolean z) {
+        this.f١٤٨٥٩.setGroupDividerEnabled(z);
+    }
+
+    public final SubMenu setHeaderIcon(Drawable drawable) {
+        m١١٥٥١(0, null, 0, drawable, null);
+        return this;
+    }
+
+    public final SubMenu setHeaderTitle(CharSequence charSequence) {
+        m١١٥٥١(0, charSequence, 0, null, null);
+        return this;
+    }
+
+    public final SubMenu setHeaderView(View view) {
+        m١١٥٥١(0, null, 0, null, view);
+        return this;
+    }
+
+    public final SubMenu setIcon(Drawable drawable) {
+        this.f١٤٨٥٨.setIcon(drawable);
+        return this;
+    }
+
+    @Override // p٣٥٣.MenuC٤٣٣٥
+    public final void setQwertyMode(boolean z) {
+        this.f١٤٨٥٩.setQwertyMode(z);
+    }
+
+    @Override // p٣٥٣.MenuC٤٣٣٥
+    /* JADX INFO: renamed from: अधबह, reason: contains not printable characters */
+    public final boolean mo١١٥٥٠() {
+        return this.f١٤٨٥٩.mo١١٥٥٠();
+    }
+
+    @Override // p٣٥٣.MenuC٤٣٣٥
+    /* JADX INFO: renamed from: इॡॵग, reason: contains not printable characters */
+    public final boolean mo١١٥٥٢(MenuC٤٣٣٥ r2, MenuItem menuItem) {
+        return super.mo١١٥٥٢(r2, menuItem) || this.f١٤٨٥٩.mo١١٥٥٢(r2, menuItem);
+    }
+
+    @Override // p٣٥٣.MenuC٤٣٣٥
+    /* JADX INFO: renamed from: ईॽॺड, reason: contains not printable characters */
+    public final boolean mo١١٥٥٣(C٤٣٢٥ r2) {
+        return this.f١٤٨٥٩.mo١١٥٥٣(r2);
+    }
+
+    @Override // p٣٥٣.MenuC٤٣٣٥
+    /* JADX INFO: renamed from: ऍरछय, reason: contains not printable characters */
+    public final boolean mo١١٥٥٤() {
+        return this.f١٤٨٥٩.mo١١٥٥٤();
+    }
+
+    @Override // p٣٥٣.MenuC٤٣٣٥
+    /* JADX INFO: renamed from: ङछॿश, reason: contains not printable characters */
+    public final boolean mo١١٥٥٨() {
+        return this.f١٤٨٥٩.mo١١٥٥٨();
+    }
+
+    @Override // p٣٥٣.MenuC٤٣٣٥
+    /* JADX INFO: renamed from: छकवध, reason: contains not printable characters */
+    public final MenuC٤٣٣٥ mo١١٥٦٠() {
+        return this.f١٤٨٥٩.mo١١٥٦٠();
+    }
+
+    @Override // p٣٥٣.MenuC٤٣٣٥
+    /* JADX INFO: renamed from: ॺटॸऎ, reason: contains not printable characters */
+    public final String mo١١٥٧٠() {
+        C٤٣٢٥ r0 = this.f١٤٨٥٨;
+        int i = r0 != null ? r0.f١٤٨٧١ : 0;
+        if (i == 0) {
+            return null;
+        }
+        return AbstractC٣١٩٠.m٩٧٨٤("android:menu:actionviewstates:", i);
+    }
+
+    @Override // p٣٥٣.MenuC٤٣٣٥
+    /* JADX INFO: renamed from: ॺलऎऑ, reason: contains not printable characters */
+    public final boolean mo١١٥٧١(C٤٣٢٥ r2) {
+        return this.f١٤٨٥٩.mo١١٥٧١(r2);
+    }
+
+    public final SubMenu setHeaderIcon(int i) {
+        m١١٥٥١(0, null, i, null, null);
+        return this;
+    }
+
+    public final SubMenu setHeaderTitle(int i) {
+        m١١٥٥١(i, null, 0, null, null);
+        return this;
+    }
+
+    public final SubMenu setIcon(int i) {
+        this.f١٤٨٥٨.setIcon(i);
+        return this;
+    }
+}

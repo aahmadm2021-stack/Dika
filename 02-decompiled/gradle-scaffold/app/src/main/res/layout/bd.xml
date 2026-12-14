@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/af9"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_room_finished_0"
+    android:fillViewport="true"
+    android:overScrollMode="never">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:background="@mipmap/ok">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/as"
+        android:contentDescription="@null" />
+    <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+        android:id="@id/eb"
+        android:layout_width="@dimen/lv"
+        android:layout_height="@dimen/lv"
+        android:layout_marginTop="@dimen/fu"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="ani"
+        app:layout_constraintStart_toStartOf="ani"
+        app:layout_constraintTop_toTopOf="ani" />
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:id="@id/g6"
+        android:layout_width="@dimen/lv"
+        android:layout_height="@dimen/lv"
+        app:d_radius="@dimen/kc"
+        app:drawableType="avb"
+        app:layout_constraintCircle="@id/eb"
+        app:solidColor="@color/a8t"
+        app:strikeColor="@color/a4m"
+        app:strikeWidth="@dimen/h4" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/all"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/g8"
+        android:textColor="@color/a9t"
+        android:layout_marginTop="@dimen/g8"
+        android:maxLength="11"
+        android:drawablePadding="5dp"
+        app:layout_constraintEnd_toEndOf="ani"
+        app:layout_constraintStart_toStartOf="ani"
+        app:layout_constraintTop_toBottomOf="@id/eb" />
+    <com.tongdaxing.erban.libcommon.widget.image.RtlImageView
+        android:layout_width="@dimen/iz"
+        android:layout_height="@dimen/em"
+        android:src="@mipmap/s6"
+        android:contentDescription="@null"
+        app:layout_constraintBottom_toBottomOf="@id/tv_title"
+        app:layout_constraintEnd_toStartOf="@id/tv_title"
+        app:layout_constraintTop_toTopOf="@id/tv_title" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/tv_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/hu"
+        android:textColor="@color/a9t"
+        android:gravity="center_horizontal"
+        android:padding="@dimen/en"
+        android:layout_marginLeft="@dimen/k_"
+        android:layout_marginTop="@dimen/gm"
+        android:layout_marginRight="@dimen/k_"
+        android:layout_marginBottom="@dimen/k_"
+        android:text="@string/ay0"
+        android:layout_marginHorizontal="@dimen/k_"
+        app:layout_constraintEnd_toEndOf="ani"
+        app:layout_constraintStart_toStartOf="ani"
+        app:layout_constraintTop_toBottomOf="@id/all"
+        app:layout_constraintWidth_max="bgo" />
+    <com.tongdaxing.erban.libcommon.widget.image.RtlImageView
+        android:layout_width="@dimen/iz"
+        android:layout_height="@dimen/em"
+        android:src="@mipmap/s7"
+        android:contentDescription="@null"
+        app:layout_constraintBottom_toBottomOf="@id/tv_title"
+        app:layout_constraintStart_toEndOf="@id/tv_title"
+        app:layout_constraintTop_toTopOf="@id/tv_title" />
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:id="@id/a20"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/kn"
+        android:textSize="@dimen/fp"
+        android:textColor="@color/a9t"
+        android:gravity="center"
+        android:layout_marginLeft="@dimen/k_"
+        android:layout_marginTop="@dimen/k2"
+        android:layout_marginRight="@dimen/k_"
+        android:text="@string/a72"
+        android:layout_marginHorizontal="@dimen/k_"
+        app:angle="af"
+        app:d_radius="@dimen/i1"
+        app:drawableType="avb"
+        app:iconGravity="b0i"
+        app:layout_constraintEnd_toEndOf="ani"
+        app:layout_constraintStart_toStartOf="ani"
+        app:layout_constraintTop_toBottomOf="@id/tv_title"
+        app:solidColor="@color/a4m" />
+    <com.juxiao.androidx.widget.DrawableTextView
+        android:id="@id/an1"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/kn"
+        android:textSize="@dimen/fp"
+        android:textColor="@color/a9t"
+        android:gravity="center"
+        android:layout_marginLeft="@dimen/k_"
+        android:layout_marginTop="@dimen/io"
+        android:layout_marginRight="@dimen/k_"
+        android:text="@string/a8"
+        android:layout_marginHorizontal="@dimen/k_"
+        app:d_radius="@dimen/i1"
+        app:drawableType="avb"
+        app:layout_constraintEnd_toEndOf="ani"
+        app:layout_constraintStart_toStartOf="ani"
+        app:layout_constraintTop_toBottomOf="@id/a20"
+        app:solidColor="@color/a8t"
+        app:strikeColor="@color/a9t"
+        app:strikeWidth="@dimen/em" />
+    <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+        android:id="@id/nu"
+        android:layout_width="@dimen/hu"
+        android:layout_height="@dimen/hu"
+        android:layout_marginTop="@dimen/l7"
+        android:src="@drawable/fi"
+        android:layout_marginEnd="@dimen/h5"
+        app:layout_constraintEnd_toEndOf="ani"
+        app:layout_constraintTop_toTopOf="ani" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/tv_more"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/g8"
+        android:textStyle="bold"
+        android:textColor="@color/a9t"
+        android:layout_marginTop="@dimen/l2"
+        android:text="@string/axz"
+        android:layout_marginStart="@dimen/h5"
+        app:layout_constraintStart_toStartOf="ani"
+        app:layout_constraintTop_toBottomOf="@id/an1" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="@dimen/fy"
+        android:paddingRight="@dimen/fy"
+        android:layout_marginTop="@dimen/f5"
+        android:paddingHorizontal="@dimen/fy"
+        app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+        app:layout_constraintTop_toBottomOf="@id/tv_more"
+        app:spanCount="2" />
+    <androidx.constraintlayout.widget.Group
+        android:id="@id/y3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="tv_more,recycler_view" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

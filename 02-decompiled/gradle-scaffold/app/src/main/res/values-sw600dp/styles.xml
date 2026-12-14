@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Styles extracted from resources.arsc (values-sw600dp: 1 entries) -->
+<resources>
+  <style name="wm" parent="g0">
+    <item name="a9c">mk</item>
+    <item name="a9p">vl</item>
+  </style>
+</resources>
