@@ -1,3 +1,0 @@
--keep class com.dika.mobile.** { *; }
--dontwarn kotlin.**
--dontwarn kotlinx.**

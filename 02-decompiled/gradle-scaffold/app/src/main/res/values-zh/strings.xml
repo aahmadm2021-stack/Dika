@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Extracted from resources.arsc (values-zh: 5 strings, 13523 R.* symbols mapped) -->
-<resources>
-  <string name="bv">Dika</string>
-  <string name="ko">No more data</string>
-  <string name="kp">load more failed</string>
-  <string name="kq">Loading…</string>
-  <string name="ra">标题</string>
-</resources>

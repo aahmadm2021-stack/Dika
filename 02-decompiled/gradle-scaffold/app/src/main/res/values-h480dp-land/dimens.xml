@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-  <dimen name="tv">0dp</dimen>
-  <dimen name="tx">22dp</dimen>
-  <dimen name="ty">48dp</dimen>
-  <dimen name="u2">48dp</dimen>
-  <dimen name="ud">168dp</dimen>
-  <dimen name="uf">0dp</dimen>
-</resources>
